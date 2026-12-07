@@ -44,6 +44,42 @@ Riavviare:
 sudo reboot
 ```
 
+## 2.1 Installazione automatizzata e diagnostica
+
+Il repository include lo script `scripts/install-ochin-nam.sh`, che automatizza l'installazione dell'overlay Device Tree.
+
+Dalla directory principale del repository eseguire:
+
+```bash
+sudo ./scripts/install-ochin-nam.sh
+```
+
+Lo script:
+- compila e installa l'overlay Device Tree;
+- salva una copia dell'overlay precedente, se presente;
+- verifica `config.txt` e aggiunge le direttive mancanti;
+- salva una copia di `config.txt` prima di modificarlo.
+
+Al termine dell'installazione riavviare il sistema:
+
+```bash
+sudo reboot
+```
+
+### Modalità diagnostica
+
+Dopo il riavvio, eseguire:
+
+```bash
+sudo ./scripts/install-ochin-nam.sh --check
+```
+
+La modalità diagnostica non modifica i file di sistema. Controlla I2C, schede ALSA e dispositivi di playback e capture.
+
+Nella scansione I2C, `UU` agli indirizzi `0x4a` e `0x4d` indica che i codec sono già gestiti dai driver del kernel: è normale.
+
+Lo script non installa i driver kernel, non compila PiPedal e non configura la selezione degli oscillatori MCLK del PCM5242.
+
 ## 3. Verificare I²C e ALSA
 
 Dopo il riavvio:
