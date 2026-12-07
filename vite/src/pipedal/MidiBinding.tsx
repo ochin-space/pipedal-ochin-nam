@@ -88,6 +88,7 @@ export default class MidiBinding {
 
     static LINEAR_CONTROL_TYPE:number = 0;
     static CIRCULAR_CONTROL_TYPE: number = 1;
+    static RELATIVE_CONTROL_TYPE: number = 2;
 
     linearControlType: number = MidiBinding.LINEAR_CONTROL_TYPE;
 

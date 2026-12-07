@@ -23,6 +23,7 @@ Based on PiPedal 2.0.111.
 - Separate ALSA input and output devices.
 - Individual ALSA PCM device enumeration.
 - Support for the custom I2S audio interface in the device selector.
+- Relative MIDI CC encoder support for Dial bindings.
 
 ## ALSA configuration
 
@@ -40,7 +41,7 @@ Full-duplex input and output operation has been tested.
 - [x] Separate ALSA input/output device support
 - [x] ALSA PCM enumeration
 - [ ] Device Tree overlay documentation
-- [ ] Relative MIDI encoder support
+- [x] Relative MIDI encoder support
 - [ ] Hardware controls integration
 - [ ] Installation guide
 
