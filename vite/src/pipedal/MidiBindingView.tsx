@@ -612,9 +612,15 @@ const MidiBindingView =
                                     >
                                         <MenuItem value={MidiBinding.LINEAR_CONTROL_TYPE}>Linear</MenuItem>
                                         <MenuItem value={MidiBinding.CIRCULAR_CONTROL_TYPE}>Rotary</MenuItem>
+                                        <MenuItem value={MidiBinding.RELATIVE_CONTROL_TYPE}>Relative encoder</MenuItem>
                                     </Select>
                                 </div>
                             )}
+                        {controlType === MidiControlType.Dial && midiBinding.bindingType === MidiBinding.BINDING_TYPE_CONTROL && midiBinding.linearControlType === MidiBinding.RELATIVE_CONTROL_TYPE && (
+                            <div className={classes.controlDiv}>
+                                <Typography display="inline">Relative CC: 63 = increase, 65 = decrease; other values ignored.</Typography>
+                            </div>
+                        )}
                         {showLinearRange && (
                             <div style={{ display: "flex", flexFlow: "row wrap", alignItems: "center" }}>
                                 <div className={classes.controlDiv}>
