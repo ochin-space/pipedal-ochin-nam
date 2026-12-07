@@ -34,7 +34,7 @@
 */
 
 #ifndef ENABLE_AUTO_UPDATE
-#define ENABLE_AUTO_UPDATE 1
+#define ENABLE_AUTO_UPDATE 0
 #endif
 #ifndef GITHUB_PROJECT
 #define GITHUB_PROJECT "rerdavies/pipedal"
