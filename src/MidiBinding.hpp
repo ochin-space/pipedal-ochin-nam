@@ -57,6 +57,7 @@ class MapFeature;
 
     const int LINEAR_CONTROL_TYPE = 0;
     const int  CIRCULAR_CONTROL_TYPE = 1;
+    const int  RELATIVE_CONTROL_TYPE = 2;
 
 
 

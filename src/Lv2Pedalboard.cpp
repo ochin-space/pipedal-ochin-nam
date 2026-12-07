@@ -18,6 +18,8 @@
 // CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 #include "pch.h"
+#include <algorithm>
+#include <cmath>
 #include "Lv2Pedalboard.hpp"
 #include "Lv2Effect.hpp"
 
@@ -932,8 +934,43 @@ void Lv2Pedalboard::OnMidiMessage(
                 case MidiControlType::Dial:
                 {
                     IEffect *pEffect = this->realtimeEffects[mapping.effectIndex];
-                    float range = mapping.midiBinding.calculateRange(value);
-                    float currentValue = mapping.pPortInfo->rangeToValue(range);
+                    float currentValue;
+                    if (mapping.midiBinding.bindingType() == BINDING_TYPE_CONTROL &&
+                        mapping.midiBinding.linearControlType() == RELATIVE_CONTROL_TYPE)
+                    {
+                        // Relative encoder protocol: 63 = +1, 65 = -1.
+                        // Other values are ignored.
+                        int steps = 0;
+                        if (value == 63) steps = 1;
+                        else if (value == 65) steps = -1;
+                        else break;
+
+                        float current = pEffect->GetControlValue(mapping.controlIndex);
+                        current = std::max(mapping.pPortInfo->min_value(),
+                            std::min(mapping.pPortInfo->max_value(), current));
+                        float normalized;
+                        if (mapping.pPortInfo->is_logarithmic() &&
+                            mapping.pPortInfo->min_value() > 0 &&
+                            mapping.pPortInfo->max_value() > mapping.pPortInfo->min_value())
+                        {
+                            normalized = std::log(current / mapping.pPortInfo->min_value()) /
+                                std::log(mapping.pPortInfo->max_value() / mapping.pPortInfo->min_value());
+                        }
+                        else
+                        {
+                            float span = mapping.pPortInfo->max_value() - mapping.pPortInfo->min_value();
+                            normalized = span > 0 ? (current - mapping.pPortInfo->min_value()) / span : 0;
+                        }
+                        // Each encoder step moves 0.1% of the normalized range.
+                        normalized += (float)steps * 0.001f;
+                        normalized = std::max(0.0f, std::min(1.0f, normalized));
+                        currentValue = mapping.pPortInfo->rangeToValue(normalized);
+                    }
+                    else
+                    {
+                        float range = mapping.midiBinding.calculateRange(value);
+                        currentValue = mapping.pPortInfo->rangeToValue(range);
+                    }
                     if (pEffect->GetControlValue(mapping.controlIndex) != currentValue)
                     {
                         this->SetControlValue(mapping.effectIndex, mapping.controlIndex, currentValue);
