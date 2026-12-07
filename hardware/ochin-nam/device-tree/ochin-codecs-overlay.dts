@@ -1,0 +1,113 @@
+/dts-v1/;
+/plugin/;
+
+/ {
+    compatible = "brcm,bcm2711";
+
+    /* Fixed 3.3 V rail: always present, not controlled by Linux. */
+    fragment@0 {
+        target-path = "/";
+        __overlay__ {
+            ochin_3v3: regulator-ochin-3v3 {
+                compatible = "regulator-fixed";
+                regulator-name = "ochin-3v3-always-on";
+                regulator-min-microvolt = <3300000>;
+                regulator-max-microvolt = <3300000>;
+                regulator-always-on;
+                regulator-boot-on;
+            };
+        };
+    };
+
+    /* Raspberry Pi I2C1: SDA GPIO2, SCL GPIO3 (/dev/i2c-1). */
+    fragment@1 {
+        target = <&i2c1>;
+        __overlay__ {
+            #address-cells = <1>;
+            #size-cells = <0>;
+            status = "okay";
+
+            pcm1864: audio-codec@4a {
+                compatible = "ti,pcm1864";
+                reg = <0x4a>;
+                #sound-dai-cells = <0>;
+
+                avdd-supply = <&ochin_3v3>;
+                dvdd-supply = <&ochin_3v3>;
+                iovdd-supply = <&ochin_3v3>;
+            };
+
+            pcm5242: audio-codec@4d {
+                compatible = "ti,pcm5242";
+                reg = <0x4d>;
+                #sound-dai-cells = <0>;
+
+                /* These names are intentionally uppercase per TI binding. */
+                AVDD-supply = <&ochin_3v3>;
+                DVDD-supply = <&ochin_3v3>;
+                CPVDD-supply = <&ochin_3v3>;
+            };
+        };
+    };
+
+    fragment@2 {
+        target = <&i2s>;
+
+        __overlay__ {
+            status = "okay";
+        };
+    };
+
+    /* One ALSA card: PCM5242 playback + PCM1864 capture. */
+    fragment@3 {
+        target-path = "/";
+
+        __overlay__ {
+            sound {
+                compatible = "simple-audio-card";
+                simple-audio-card,name = "Ochin NAM";
+
+                #address-cells = <1>;
+                #size-cells = <0>;
+
+                /* Playback: Raspberry Pi -> PCM5242 */
+                simple-audio-card,dai-link@0 {
+                    reg = <0>;
+                    format = "i2s";
+
+                    bitclock-master = <&cpu_playback>;
+                    frame-master = <&cpu_playback>;
+
+                    playback-only;
+
+                    cpu_playback: cpu {
+                        sound-dai = <&i2s>;
+                    };
+
+                    codec {
+                        sound-dai = <&pcm5242>;
+                    };
+                };
+
+                /* Capture: PCM1864 -> Raspberry Pi */
+                simple-audio-card,dai-link@1 {
+                    reg = <1>;
+                    format = "i2s";
+
+                    bitclock-master = <&cpu_capture>;
+                    frame-master = <&cpu_capture>;
+
+                    capture-only;
+
+                    cpu_capture: cpu {
+                        sound-dai = <&i2s>;
+                    };
+
+                    codec {
+                        sound-dai = <&pcm1864>;
+                    };
+                };
+            };
+        };
+    };
+};

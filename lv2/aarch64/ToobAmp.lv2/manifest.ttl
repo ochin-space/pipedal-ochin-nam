@@ -1,0 +1,306 @@
+@prefix lv2:  <http://lv2plug.in/ns/lv2core#>  .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>  .
+@prefix pset: <http://lv2plug.in/ns/ext/presets#> .
+@prefix tpset: <http://two-play.com/plugins/preset#> .
+
+
+<http://two-play.com/plugins/toob-warmer> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <ToobWarmer.ttl> .
+
+
+<http://two-play.com/plugins/toob-tone-stack> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <ToneStack.ttl> .
+
+<http://two-play.com/plugins/toob-three-band-eq> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <Toob3BandEq.ttl> .
+
+<http://two-play.com/plugins/toob-three-band-eq-stereo> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <Toob3BandEqStereo.ttl> .
+
+<http://two-play.com/plugins/toob-parametric-eq> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <ToobParametricEq.ttl> .
+
+<http://two-play.com/plugins/toob-parametric-eq-stereo> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <ToobParametricEqStereo.ttl> .
+
+
+<http://two-play.com/plugins/toob-convolution-reverb> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <ConvolutionReverb.ttl> .
+
+<http://two-play.com/plugins/toob-nam> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <ToobNeuralAmpModeler.ttl> .
+
+<http://two-play.com/plugins/toob-convolution-reverb-stereo> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <ConvolutionReverbStereo.ttl> .
+
+
+<http://two-play.com/plugins/toob-cab-ir> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <CabIR.ttl> .
+
+
+<http://two-play.com/plugins/toob-ml> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <ToobML.ttl> .
+
+
+<http://two-play.com/plugins/toob-power-stage-2> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <PowerStage2.ttl> .
+
+<http://two-play.com/plugins/toob-input_stage> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <InputStage.ttl> .
+
+<http://two-play.com/plugins/toob-cab-sim> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <CabSim.ttl> .
+
+<http://two-play.com/plugins/toob-spectrum> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <SpectrumAnalyzer.ttl> .
+
+<http://two-play.com/plugins/toob-tuner> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <ToobTuner.ttl> .
+
+<http://two-play.com/plugins/toob-freeverb> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <ToobFreeverb.ttl> .
+
+<http://two-play.com/plugins/toob-delay> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <ToobDelay.ttl> .
+
+<http://two-play.com/plugins/toob-phaser> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <ToobPhaser.ttl> .
+
+
+<http://two-play.com/plugins/toob-chorus> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <ToobChorus.ttl> .
+
+<http://two-play.com/plugins/toob-flanger> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <ToobFlanger.ttl> .
+
+<http://two-play.com/plugins/toob-flanger-stereo> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <ToobFlangerStereo.ttl> .
+
+<http://two-play.com/plugins/toob-record-mono> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <ToobRecordMono.ttl> .
+
+
+<http://two-play.com/plugins/toob-record-stereo> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <ToobRecordStereo.ttl> .
+
+<http://two-play.com/plugins/toob-looper-four> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <ToobLooperFour.ttl> .
+
+<http://two-play.com/plugins/toob-looper-one> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <ToobLooperOne.ttl> .
+
+<http://two-play.com/plugins/toob-mix> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <ToobMix.ttl> .
+
+#<http://two-play.com/plugins/toob-compressor> a lv2:Plugin ;
+#    lv2:binary <ToobAmp.so> ;
+#    rdfs:seeAlso <ToobCompressor.ttl> .
+
+
+<http://two-play.com/plugins/toob-multi-echo> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <ToobMultiEcho.ttl> .
+
+<http://two-play.com/plugins/toob-multi-echo-stereo> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <ToobMultiEchoStereo.ttl> .
+
+
+
+<http://two-play.com/plugins/toob-tremolo> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <ToobTremolo.ttl> .
+
+<http://two-play.com/plugins/toob-tremolo-mono> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <ToobTremoloMono.ttl> .
+
+<http://two-play.com/plugins/toob-player> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <ToobPlayer.ttl> .
+
+<http://two-play.com/plugins/toob-graphiceq> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <ToobGraphicEq.ttl> .
+
+
+<http://two-play.com/plugins/toob-volume> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <ToobVolume.ttl> .
+
+<http://two-play.com/plugins/toob-tone> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <ToobTone.ttl> .
+
+<http://two-play.com/plugins/toob-tone-stereo> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <ToobToneStereo.ttl> .
+
+
+<http://two-play.com/plugins/toob-noise-gate> a lv2:Plugin ;
+     lv2:binary <ToobAmp.so> ;
+     rdfs:seeAlso <ToobNoiseGate.ttl> .
+
+
+
+tpset:toob-flanger-preset-0
+    a pset:Preset ;
+    lv2:appliesTo <http://two-play.com/plugins/toob-flanger> ;
+    rdfs:seeAlso <toob-flanger-presets.ttl> .
+
+tpset:toob-flanger-preset-1
+    a pset:Preset ;
+    lv2:appliesTo <http://two-play.com/plugins/toob-flanger> ;
+    rdfs:seeAlso <toob-flanger-presets.ttl> .
+
+tpset:toob-flanger-preset-2
+    a pset:Preset ;
+    lv2:appliesTo <http://two-play.com/plugins/toob-flanger> ;
+    rdfs:seeAlso <toob-flanger-presets.ttl> .
+
+tpset:toob-flanger-preset-3
+    a pset:Preset ;
+    lv2:appliesTo <http://two-play.com/plugins/toob-flanger> ;
+    rdfs:seeAlso <toob-flanger-presets.ttl> .
+
+tpset:toob-flanger-stereo-preset-0
+    a pset:Preset ;
+    lv2:appliesTo <http://two-play.com/plugins/toob-flanger-stereo> ;
+    rdfs:seeAlso <toob-flanger-stereo-presets.ttl> .
+
+tpset:toob-flanger-stereo-preset-1
+    a pset:Preset ;
+    lv2:appliesTo <http://two-play.com/plugins/toob-flanger-stereo> ;
+    rdfs:seeAlso <toob-flanger-stereo-presets.ttl> .
+
+tpset:toob-flanger-stereo-preset-2
+    a pset:Preset ;
+    lv2:appliesTo <http://two-play.com/plugins/toob-flanger-stereo> ;
+    rdfs:seeAlso <toob-flanger-stereo-presets.ttl> .
+
+tpset:toob-flanger-stereo-preset-3
+    a pset:Preset ;
+    lv2:appliesTo <http://two-play.com/plugins/toob-flanger-stereo> ;
+    rdfs:seeAlso <toob-flanger-stereo-presets.ttl> .
+
+
+
+tpset:toob-delay-preset-0
+    a pset:Preset ;
+    lv2:appliesTo <http://two-play.com/plugins/toob-delay> ;
+    rdfs:seeAlso <toob-delay-presets.ttl> .
+
+tpset:toob-delay-preset-1
+    a pset:Preset ;
+    lv2:appliesTo <http://two-play.com/plugins/toob-delay> ;
+    rdfs:seeAlso <toob-delay-presets.ttl> .
+
+tpset:toob-ml-preset-0
+    a pset:Preset ;
+    lv2:appliesTo <http://two-play.com/plugins/toob-ml> ;
+    rdfs:seeAlso <toob-ml-presets.ttl> .
+
+tpset:toob-ml-preset-1
+    a pset:Preset ;
+    lv2:appliesTo <http://two-play.com/plugins/toob-ml> ;
+    rdfs:seeAlso <toob-ml-presets.ttl> .
+
+tpset:toob-ml-preset-2
+    a pset:Preset ;
+    lv2:appliesTo <http://two-play.com/plugins/toob-ml> ;
+    rdfs:seeAlso <toob-ml-presets.ttl> .
+
+tpset:toob-freeverb-preset-0
+    a pset:Preset ;
+    lv2:appliesTo <http://two-play.com/plugins/toob-freeverb> ;
+    rdfs:seeAlso <toob-freeverb-presets.ttl> .
+
+tpset:toob-freeverb-preset-1
+    a pset:Preset ;
+    lv2:appliesTo <http://two-play.com/plugins/toob-freeverb> ;
+    rdfs:seeAlso <toob-freeverb-presets.ttl> .
+
+tpset:toob-freeverb-preset-2
+    a pset:Preset ;
+    lv2:appliesTo <http://two-play.com/plugins/toob-freeverb> ;
+    rdfs:seeAlso <toob-freeverb-presets.ttl> .
+
+###
+tpset:toob-convolution-reverb-stereo-preset-0
+    a pset:Preset ;
+    lv2:appliesTo <http://two-play.com/plugins/toob-convolution-reverb-stereo> ;
+    rdfs:seeAlso <toob-convolution-reverb-stereo-presets.ttl> .
+
+tpset:toob-convolution-reverb-stereo-preset-1
+    a pset:Preset ;
+    lv2:appliesTo <http://two-play.com/plugins/toob-convolution-reverb-stereo> ;
+    rdfs:seeAlso <toob-convolution-reverb-stereo-presets.ttl> .
+
+tpset:toob-convolution-reverb-stereo-preset-2
+    a pset:Preset ;
+    lv2:appliesTo <http://two-play.com/plugins/toob-convolution-reverb-stereo> ;
+    rdfs:seeAlso <toob-convolution-reverb-stereo-presets.ttl> .
+
+tpset:toob-convolution-reverb-stereo-preset-3
+    a pset:Preset ;
+    lv2:appliesTo <http://two-play.com/plugins/toob-convolution-reverb-stereo> ;
+    rdfs:seeAlso <toob-convolution-reverb-stereo-presets.ttl> .
+
+###
+tpset:toob-convolution-reverb-preset-0
+    a pset:Preset ;
+    lv2:appliesTo <http://two-play.com/plugins/toob-convolution-reverb> ;
+    rdfs:seeAlso <toob-convolution-reverb-presets.ttl> .
+
+tpset:toob-convolution-reverb-preset-1
+    a pset:Preset ;
+    lv2:appliesTo <http://two-play.com/plugins/toob-convolution-reverb> ;
+    rdfs:seeAlso <toob-convolution-reverb-presets.ttl> .
+
+tpset:toob-convolution-reverb-preset-2
+    a pset:Preset ;
+    lv2:appliesTo <http://two-play.com/plugins/toob-convolution-reverb> ;
+    rdfs:seeAlso <toob-convolution-reverb-presets.ttl> .
+
+tpset:toob-convolution-reverb-preset-3
+    a pset:Preset ;
+    lv2:appliesTo <http://two-play.com/plugins/toob-convolution-reverb> ;
+    rdfs:seeAlso <toob-convolution-reverb-presets.ttl> .
+
+###
+tpset:toob-cab-sim-preset-0
+   a pset:Preset;
+    lv2:appliesTo <http://two-play.com/plugins/toob-cab-sim> ;
+    rdfs:seeAlso <CabSim-presets.ttl> .
+
+tpset:toob-cab-sim-preset-1
+   a pset:Preset;
+    lv2:appliesTo <http://two-play.com/plugins/toob-cab-sim> ;
+    rdfs:seeAlso <CabSim-presets.ttl> .

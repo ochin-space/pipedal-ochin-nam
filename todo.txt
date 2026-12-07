@@ -1,0 +1,1 @@
+Verify that we have not static linked to sqllite.

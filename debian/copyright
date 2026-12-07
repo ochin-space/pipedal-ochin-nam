@@ -1,0 +1,2072 @@
+Files: *
+Copyright: Robin E.R. Davies
+License: Expat
+
+Files: PiPedalCommon/src/NetLinkChannelInfo.cpp
+Copyright: Robin E.R. Davies
+ 2008, Luis R. Rodriguez
+ 2007, Mike Kershaw
+ 2007, Andy Lutomirski
+ 2007, 2008, Johannes Berg
+License: BSD-3-clause
+
+Files: PiPedalCommon/src/WifiRegs.cpp
+Copyright: 2022-2026, Robin Davies
+License: Expat
+
+Files: PiPedalCommon/src/include/Finally.hpp
+ PiPedalCommon/src/include/WifiRegs.hpp
+ PiPedalCommon/src/include/json.hpp
+Copyright: 2022-2026, Robin Davies
+License: Expat
+
+Files: PiPedalCommon/src/include/NetLinkChannelInfo.hpp.x
+Copyright: Robin E.R. Davies
+ 2008, Luis R. Rodriguez
+ 2007, Mike Kershaw
+ 2007, Andy Lutomirski
+ 2007, 2008, Johannes Berg
+License: BSD-3-clause
+
+Files: modules/*
+Copyright: 2012-2025, Sebastien Rombauts (sebastien.rombauts@gmail.com)
+License: Expat
+
+Files: modules/SQLiteCpp/cpplint.py
+Copyright: 2005-2009, 2013, 2015, 2017, 2024, Google Inc.
+License: BSD-3-clause
+
+Files: modules/SQLiteCpp/googletest/*
+Copyright: 2005-2009, 2013, 2015, 2017, 2024, Google Inc.
+License: BSD-3-clause
+
+Files: modules/SQLiteCpp/include/SQLiteCpp/Backup.h
+Copyright: 2015-2025, Sebastien Rombauts (sebastien.rombauts@gmail.com)
+ 2015, Shibao HONG (shibaohong@outlook.com)
+License: Expat
+
+Files: modules/SQLiteCpp/include/SQLiteCpp/ExecuteMany.h
+Copyright: 2019-2025, Sebastien Rombauts (sebastien.rombauts@gmail.com)
+ 2019, Maximilian Bachmann (contact@maxbachmann.de)
+License: Expat
+
+Files: modules/SQLiteCpp/include/SQLiteCpp/Savepoint.h
+Copyright: 2020-2025, Sebastien Rombauts (sebastien.rombauts@gmail.com)
+ 2020, Kelvin Hammond (hammond.kelvin@gmail.com)
+License: Expat
+
+Files: modules/SQLiteCpp/include/SQLiteCpp/VariadicBind.h
+Copyright: 2019, Maximilian Bachmann (contact@maxbachmann.de)
+ 2016-2025, Sebastien Rombauts (sebastien.rombauts@gmail.com)
+ 2016, Paul Dreik (github@pauldreik.se)
+License: Expat
+
+Files: modules/SQLiteCpp/src/Backup.cpp
+Copyright: 2015-2025, Sebastien Rombauts (sebastien.rombauts@gmail.com)
+ 2015, Shibao HONG (shibaohong@outlook.com)
+License: Expat
+
+Files: modules/SQLiteCpp/src/Savepoint.cpp
+Copyright: 2020-2025, Sebastien Rombauts (sebastien.rombauts@gmail.com)
+ 2020, Kelvin Hammond (hammond.kelvin@gmail.com)
+License: Expat
+
+Files: modules/SQLiteCpp/tests/Backup_test.cpp
+Copyright: 2015-2025, Sebastien Rombauts (sebastien.rombauts@gmail.com)
+ 2015, Shibao HONG (shibaohong@outlook.com)
+License: Expat
+
+Files: modules/SQLiteCpp/tests/ExecuteMany_test.cpp
+Copyright: 2019-2025, Sebastien Rombauts (sebastien.rombauts@gmail.com)
+ 2019, Maximilian Bachmann (contact@maxbachmann.de)
+License: Expat
+
+Files: modules/SQLiteCpp/tests/Savepoint_test.cpp
+Copyright: 2020, Kelvin Hammond (hammond.kelvin@gmail.com)
+License: Expat
+
+Files: modules/SQLiteCpp/tests/VariadicBind_test.cpp
+Copyright: 2019, Maximilian Bachmann (github@maxbachmann)
+ 2016-2020, Sebastien Rombauts (sebastien.rombauts@gmail.com)
+ 2016, Paul Dreik (github@pauldreik.se)
+License: Expat
+
+Files: modules/libzip/*
+Copyright: 1999-2025, Dieter Baron and Thomas Klausner
+License: BSD-3-clause
+
+Files: modules/libzip/src/getopt.c
+Copyright: 1987-2002, The Regents of the University of California.
+License: BSD-3-clause
+
+Files: modules/sdbus-cpp/*
+Copyright: 1991, 1999, Free Software Foundation, Inc.
+License: LGPL-2.1
+
+Files: modules/sdbus-cpp/include/*
+Copyright: 2016-2024, Stanislav Angelovic <stanislav.angelovic@protonmail.com>
+ 2016-2021, KISTLER INSTRUMENTE AG, Winterthur, Switzerland
+License: LGPL-2.1+
+
+Files: modules/sdbus-cpp/src/*
+Copyright: 2016-2024, Stanislav Angelovic <stanislav.angelovic@protonmail.com>
+ 2016-2021, KISTLER INSTRUMENTE AG, Winterthur, Switzerland
+License: LGPL-2.1+
+
+Files: modules/sdbus-cpp/tests/*
+Copyright: 2016-2024, Stanislav Angelovic <stanislav.angelovic@protonmail.com>
+ 2016-2021, KISTLER INSTRUMENTE AG, Winterthur, Switzerland
+License: LGPL-2.1+
+
+Files: modules/sdbus-cpp/tools/xml2cpp-codegen/*
+Copyright: 2016-2024, Stanislav Angelovic <stanislav.angelovic@protonmail.com>
+ 2016-2021, KISTLER INSTRUMENTE AG, Winterthur, Switzerland
+License: LGPL-2.1+
+
+Files: modules/websocketpp/*
+Copyright: 2014, Peter Thorson.
+License: BSD-3-clause or Expat or Zlib
+
+Files: modules/websocketpp/examples/debug_client/debug_client.cpp
+Copyright: 2012, 2014-2016, Peter Thorson.
+License: BSD-3-clause
+
+Files: modules/websocketpp/examples/debug_server/debug_server.cpp
+Copyright: 2012, 2014-2016, Peter Thorson.
+License: BSD-3-clause
+
+Files: modules/websocketpp/examples/echo_client/echo_client.cpp
+Copyright: 2012, 2014-2016, Peter Thorson.
+License: BSD-3-clause
+
+Files: modules/websocketpp/examples/echo_server/echo_handler.hpp
+Copyright: 2012, 2014-2016, Peter Thorson.
+License: BSD-3-clause
+
+Files: modules/websocketpp/examples/echo_server_tls/echo_server_tls.cpp
+Copyright: 2012, 2014-2016, Peter Thorson.
+License: BSD-3-clause
+
+Files: modules/websocketpp/examples/external_io_service/*
+Copyright: 2012, 2014-2016, Peter Thorson.
+License: BSD-3-clause
+
+Files: modules/websocketpp/examples/print_client/print_client.cpp
+Copyright: 2012, 2014-2016, Peter Thorson.
+License: BSD-3-clause
+
+Files: modules/websocketpp/examples/print_client_tls/print_client_tls.cpp
+Copyright: 2012, 2014-2016, Peter Thorson.
+License: BSD-3-clause
+
+Files: modules/websocketpp/examples/scratch_client/scratch_client.cpp
+Copyright: 2012, 2014-2016, Peter Thorson.
+License: BSD-3-clause
+
+Files: modules/websocketpp/examples/testee_client/testee_client.cpp
+Copyright: 2012, 2014-2016, Peter Thorson.
+License: BSD-3-clause
+
+Files: modules/websocketpp/examples/testee_server/testee_server.cpp
+Copyright: 2012, 2014-2016, Peter Thorson.
+License: BSD-3-clause
+
+Files: modules/websocketpp/examples/utility_client/utility_client.cpp
+Copyright: 2012, 2014-2016, Peter Thorson.
+License: BSD-3-clause
+
+Files: modules/websocketpp/tutorials/*
+Copyright: 2012, 2014-2016, Peter Thorson.
+License: BSD-3-clause
+
+Files: modules/websocketpp/websocketpp/*
+Copyright: 2012, 2014-2016, Peter Thorson.
+License: BSD-3-clause
+
+Files: modules/websocketpp/websocketpp/base64/*
+Copyright: 2004-2008, René Nyffenegger
+License: BSD-3-clause
+
+Files: modules/websocketpp/websocketpp/common/md5.hpp
+Copyright: 1999, 2002, Aladdin Enterprises.
+License: Zlib
+
+Files: modules/websocketpp/websocketpp/sha1/*
+Copyright: 2011, Micael Hildenborg
+License: BSD-3-clause
+
+Files: modules/websocketpp/websocketpp/utf8_validator.hpp
+Copyright: 2008, 2009, Bjoern Hoehrmann <bjoern@hoehrmann.de>
+License: Expat
+
+Files: src/AdminInstallUpdate.cpp
+ src/AdminInstallUpdate.hpp
+ src/AudioFilesTest.cpp
+ src/AuxIn.hpp
+ src/AuxInTest.cpp
+ src/CapturePresetsMain.cpp
+ src/ChannelRouterSettings.cpp
+ src/ChannelRouterSettings.hpp
+ src/ConfigMain.cpp
+ src/CpuTemperatureMonitor.hpp
+ src/DBusToLv2Log.cpp
+ src/DBusToLv2Log.hpp
+ src/FileEntry.cpp
+ src/FileEntry.hpp
+ src/FilePropertyDirectoryTree.cpp
+ src/FilePropertyDirectoryTree.hpp
+ src/Finally.hpp
+ src/GithubResponseHeaders.hpp
+ src/HotspotManager.hpp
+ src/IHost.hpp
+ src/LRUCacheTest.cpp
+ src/Lv2Effect.hpp
+ src/Lv2PluginChangeMonitor.cpp
+ src/Lv2PluginChangeMonitor.hpp
+ src/MapPathFeature.cpp
+ src/MapPathFeature.hpp
+ src/MimeTypes.cpp
+ src/MimeTypes.hpp
+ src/ModFileTypes.cpp
+ src/ModFileTypes.hpp
+ src/ModGuiTest.cpp
+ src/PatchPropertyWriter.hpp
+ src/PiPedalCommon.hpp
+ src/PiPedalConfiguration.cpp
+ src/PiPedalModel.cpp
+ src/PiPedalSocket.cpp
+ src/PipewireInputStreamTest.cpp
+ src/PresetBundle.cpp
+ src/PresetBundle.hpp
+ src/Promise.hpp
+ src/PromiseTest.cpp
+ src/RealtimeMidiEventType.hpp
+ src/StateInterface.cpp
+ src/StateInterface.hpp
+ src/TemporaryFile.cpp
+ src/TemporaryFile.hpp
+ src/UpdateMain.cpp
+ src/UpdateResults.cpp
+ src/UpdateResults.hpp
+ src/Updater.cpp
+ src/Updater.hpp
+ src/UpdaterStatus.hpp
+ src/WebServer.cpp
+ src/WebServerConfig.cpp
+ src/WebServerConfig.hpp
+ src/Worker.hpp
+ src/ZipFile.cpp
+ src/ZipFile.hpp
+Copyright: 2022-2026, Robin Davies
+License: Expat
+
+Files: src/AlsaDriver.cpp
+Copyright: Robin E.R. Davies
+ Roberto Figliè
+License: Expat
+
+Files: src/AudioHost.cpp
+ src/AudioHost.hpp
+ src/JackServerSettings.cpp
+ src/JackServerSettings.hpp
+ src/PiPedalAlsa.cpp
+ src/PiPedalAlsa.hpp
+ src/Storage.cpp
+Copyright: Robin E.R. Davies
+ Gabriel Hernandez
+License: Expat
+
+Files: src/Base64.hpp
+Copyright: 2016, tomykaira
+License: Expat
+
+Files: src/Vst3MidiToEvent.hpp
+ src/Vst3RtStream.cpp
+Copyright: 2022, Steinberg Media Technologies GmbH
+License: BSD-3-clause
+
+Files: src/WebServerLog.hpp
+Copyright: 2012, 2014-2016, Peter Thorson.
+License: BSD-3-clause
+
+Files: src/Worker.cpp
+Copyright: 2007-2012, David Robillard <http://drobilla.net>
+License: Expat
+
+Files: src/gsl/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: src/mustache.hpp
+Copyright: 2015-2020, Kevin Wojniak
+License: BSL-1.0
+
+Files: submodules/pipedal_p2pd/*
+Copyright: 2022-2026, Robin Davies
+License: Expat
+
+Files: submodules/pipedal_p2pd/lib/*
+Copyright: 2022, Robin E. R. Davies
+License: Expat
+
+Files: submodules/pipedal_p2pd/lib/ss.h
+Copyright: 2022-2026, Robin Davies
+License: Expat
+
+Files: submodules/pipedal_p2pd/pipedal_p2pd/*
+Copyright: 2022, Robin E. R. Davies
+License: Expat
+
+Files: submodules/pipedal_p2pd/pipedal_p2pd/CommandLineParser.h
+ submodules/pipedal_p2pd/pipedal_p2pd/ss.h
+Copyright: 2022-2026, Robin Davies
+License: Expat
+
+Files: submodules/pipedal_p2pd/pipedal_p2pd/includes/DnsSdTxtRecord.h
+Copyright: 2004, Apple Computer, Inc.
+License: Apache-2.0
+
+Files: submodules/pipedal_p2pd/pipedal_p2pd/includes/WifiP2pDnsSdServiceInfo.h
+Copyright: 2012, The Android Open Source Project
+License: Apache-2.0
+
+Files: vite/node_modules/@ampproject/remapping/*
+Copyright: no-info-found
+License: Apache-2.0
+
+Files: vite/node_modules/@babel/code-frame/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/@babel/compat-data/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/@babel/core/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/@babel/generator/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/@babel/helper-compilation-targets/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/@babel/helper-module-imports/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/@babel/helper-module-transforms/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/@babel/helper-string-parser/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/@babel/helper-validator-identifier/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/@babel/helper-validator-option/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/@babel/helpers/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/@babel/parser/*
+Copyright: 2012-2022, various contributors (see AUTHORS)
+License: Expat
+
+Files: vite/node_modules/@babel/runtime/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/@babel/template/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/@babel/traverse/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/@babel/traverse/node_modules/globals/*
+Copyright: Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+License: Expat
+
+Files: vite/node_modules/@babel/types/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/@emotion/babel-plugin/*
+Copyright: Emotion team and other contributors
+License: Expat
+
+Files: vite/node_modules/@emotion/babel-plugin/node_modules/convert-source-map/*
+Copyright: 2013, Thorsten Lorenz.
+License: Expat
+
+Files: vite/node_modules/@emotion/cache/*
+Copyright: Emotion team and other contributors
+License: Expat
+
+Files: vite/node_modules/@emotion/hash/*
+Copyright: Emotion team and other contributors
+License: Expat
+
+Files: vite/node_modules/@emotion/is-prop-valid/*
+Copyright: Emotion team and other contributors
+License: Expat
+
+Files: vite/node_modules/@emotion/memoize/*
+Copyright: Emotion team and other contributors
+License: Expat
+
+Files: vite/node_modules/@emotion/react/*
+Copyright: Emotion team and other contributors
+License: Expat
+
+Files: vite/node_modules/@emotion/serialize/*
+Copyright: Emotion team and other contributors
+License: Expat
+
+Files: vite/node_modules/@emotion/sheet/*
+Copyright: Emotion team and other contributors
+License: Expat
+
+Files: vite/node_modules/@emotion/styled/*
+Copyright: Emotion team and other contributors
+License: Expat
+
+Files: vite/node_modules/@emotion/unitless/*
+Copyright: Emotion team and other contributors
+License: Expat
+
+Files: vite/node_modules/@emotion/use-insertion-effect-with-fallbacks/*
+Copyright: Emotion team and other contributors
+License: Expat
+
+Files: vite/node_modules/@emotion/utils/*
+Copyright: Emotion team and other contributors
+License: Expat
+
+Files: vite/node_modules/@emotion/weak-memoize/*
+Copyright: Emotion team and other contributors
+License: Expat
+
+Files: vite/node_modules/@eslint-community/eslint-utils/*
+Copyright: 2018, Toru Nagashima
+License: Expat
+
+Files: vite/node_modules/@eslint-community/eslint-utils/node_modules/eslint-visitor-keys/*
+Copyright: contributors
+License: Apache-2.0
+
+Files: vite/node_modules/@eslint-community/regexpp/*
+Copyright: 2018, Toru Nagashima
+License: Expat
+
+Files: vite/node_modules/@eslint/config-array/*
+Copyright: no-info-found
+License: Apache-2.0
+
+Files: vite/node_modules/@eslint/config-helpers/*
+Copyright: no-info-found
+License: Apache-2.0
+
+Files: vite/node_modules/@eslint/core/*
+Copyright: no-info-found
+License: Apache-2.0
+
+Files: vite/node_modules/@eslint/eslintrc/*
+Copyright: OpenJS Foundation and other contributors, <www.openjsf.org>
+License: Expat
+
+Files: vite/node_modules/@eslint/eslintrc/node_modules/globals/*
+Copyright: Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+License: Expat
+
+Files: vite/node_modules/@eslint/js/*
+Copyright: OpenJS Foundation and other contributors, <www.openjsf.org>
+License: Expat
+
+Files: vite/node_modules/@eslint/object-schema/*
+Copyright: no-info-found
+License: Apache-2.0
+
+Files: vite/node_modules/@eslint/plugin-kit/*
+Copyright: no-info-found
+License: Apache-2.0
+
+Files: vite/node_modules/@fontsource/roboto/*
+Copyright: 2011, Google Inc.
+License: Apache-2.0
+
+Files: vite/node_modules/@humanfs/core/*
+Copyright: no-info-found
+License: Apache-2.0
+
+Files: vite/node_modules/@humanfs/node/*
+Copyright: no-info-found
+License: Apache-2.0
+
+Files: vite/node_modules/@humanwhocodes/module-importer/*
+Copyright: no-info-found
+License: Apache-2.0
+
+Files: vite/node_modules/@humanwhocodes/retry/*
+Copyright: no-info-found
+License: Apache-2.0
+
+Files: vite/node_modules/@jridgewell/gen-mapping/*
+Copyright: 2019, 2022, Justin Ridgewell <jridgewell@google.com>
+License: Expat
+
+Files: vite/node_modules/@jridgewell/resolve-uri/*
+Copyright: 2019, 2022, Justin Ridgewell <jridgewell@google.com>
+License: Expat
+
+Files: vite/node_modules/@jridgewell/set-array/*
+Copyright: 2019, 2022, Justin Ridgewell <jridgewell@google.com>
+License: Expat
+
+Files: vite/node_modules/@jridgewell/sourcemap-codec/*
+Copyright: 2015, Rich Harris
+License: Expat
+
+Files: vite/node_modules/@jridgewell/trace-mapping/*
+Copyright: 2019, 2022, Justin Ridgewell <jridgewell@google.com>
+License: Expat
+
+Files: vite/node_modules/@mapbox/*
+Copyright: 2018, Mapbox
+License: BSD-2-clause
+
+Files: vite/node_modules/@mui/core-downloads-tracker/*
+Copyright: 2014, Call-Em-All
+License: Expat
+
+Files: vite/node_modules/@mui/icons-material/*
+Copyright: 2014, Call-Em-All
+License: Expat
+
+Files: vite/node_modules/@mui/material/*
+Copyright: 2014, Call-Em-All
+License: Expat
+
+Files: vite/node_modules/@mui/private-theming/*
+Copyright: 2014, Call-Em-All
+License: Expat
+
+Files: vite/node_modules/@mui/styled-engine/*
+Copyright: 2014, Call-Em-All
+License: Expat
+
+Files: vite/node_modules/@mui/styles/*
+Copyright: 2014, Call-Em-All
+License: Expat
+
+Files: vite/node_modules/@mui/system/*
+Copyright: 2014, Call-Em-All
+License: Expat
+
+Files: vite/node_modules/@mui/types/*
+Copyright: 2014, Call-Em-All
+License: Expat
+
+Files: vite/node_modules/@mui/utils/*
+Copyright: 2014, Call-Em-All
+License: Expat
+
+Files: vite/node_modules/@nodelib/fs.scandir/*
+Copyright: Denis Malinochkin
+License: Expat
+
+Files: vite/node_modules/@nodelib/fs.stat/*
+Copyright: Denis Malinochkin
+License: Expat
+
+Files: vite/node_modules/@nodelib/fs.walk/*
+Copyright: Denis Malinochkin
+License: Expat
+
+Files: vite/node_modules/@oxc-project/types/*
+Copyright: 2023, Boshen
+License: Expat
+
+Files: vite/node_modules/@react-hook/debounce/*
+Copyright: 2019, Jared Lunde
+License: Expat
+
+Files: vite/node_modules/@react-hook/event/*
+Copyright: 2019, Jared Lunde
+License: Expat
+
+Files: vite/node_modules/@react-hook/latest/*
+Copyright: 2019, Jared Lunde
+License: Expat
+
+Files: vite/node_modules/@react-hook/throttle/*
+Copyright: 2019, Jared Lunde
+License: Expat
+
+Files: vite/node_modules/@react-hook/window-size/*
+Copyright: 2019, Jared Lunde
+License: Expat
+
+Files: vite/node_modules/@rolldown/pluginutils/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/@rollup/pluginutils/*
+Copyright: 2019, RollupJS Plugin Contributors (https://github.com/rollup/plugins/graphs/contributors)
+License: Expat
+
+Files: vite/node_modules/@rollup/pluginutils/node_modules/picomatch/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/@svgr/babel-plugin-add-jsx-attribute/*
+Copyright: 2017, Smooth Code
+License: Expat
+
+Files: vite/node_modules/@svgr/babel-plugin-remove-jsx-attribute/*
+Copyright: 2017, Smooth Code
+License: Expat
+
+Files: vite/node_modules/@svgr/babel-plugin-remove-jsx-empty-expression/*
+Copyright: 2017, Smooth Code
+License: Expat
+
+Files: vite/node_modules/@svgr/babel-plugin-replace-jsx-attribute-value/*
+Copyright: 2017, Smooth Code
+License: Expat
+
+Files: vite/node_modules/@svgr/babel-plugin-svg-dynamic-title/*
+Copyright: 2017, Smooth Code
+License: Expat
+
+Files: vite/node_modules/@svgr/babel-plugin-svg-em-dimensions/*
+Copyright: 2017, Smooth Code
+License: Expat
+
+Files: vite/node_modules/@svgr/babel-plugin-transform-react-native-svg/*
+Copyright: 2017, Smooth Code
+License: Expat
+
+Files: vite/node_modules/@svgr/babel-plugin-transform-svg-component/*
+Copyright: 2017, Smooth Code
+License: Expat
+
+Files: vite/node_modules/@svgr/babel-preset/*
+Copyright: 2017, Smooth Code
+License: Expat
+
+Files: vite/node_modules/@svgr/core/*
+Copyright: 2017, Smooth Code
+License: Expat
+
+Files: vite/node_modules/@svgr/core/node_modules/cosmiconfig/*
+Copyright: 2015, David Clark
+License: Expat
+
+Files: vite/node_modules/@svgr/hast-util-to-babel-ast/*
+Copyright: 2017, Smooth Code
+License: Expat
+
+Files: vite/node_modules/@svgr/plugin-jsx/*
+Copyright: 2017, Smooth Code
+License: Expat
+
+Files: vite/node_modules/@types/debug/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/@types/estree-jsx/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/@types/estree/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/@types/hast/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/@types/json-schema/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/@types/mdast/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/@types/ms/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/@types/parse-json/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/@types/prop-types/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/@types/react-dom/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/@types/react-transition-group/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/@types/react-window/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/@types/react/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/@types/unist/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/@typescript-eslint/eslint-plugin/*
+Copyright: 2019, 2021, typescript-eslint and other contributors
+License: Expat
+
+Files: vite/node_modules/@typescript-eslint/parser/*
+Copyright: 2019, 2021, typescript-eslint and other contributors
+License: Expat
+
+Files: vite/node_modules/@typescript-eslint/scope-manager/*
+Copyright: 2019, 2021, typescript-eslint and other contributors
+License: Expat
+
+Files: vite/node_modules/@typescript-eslint/type-utils/*
+Copyright: 2019, 2021, typescript-eslint and other contributors
+License: Expat
+
+Files: vite/node_modules/@typescript-eslint/types/*
+Copyright: 2019, 2021, typescript-eslint and other contributors
+License: Expat
+
+Files: vite/node_modules/@typescript-eslint/typescript-estree/*
+Copyright: 2019, 2021, typescript-eslint and other contributors
+License: Expat
+
+Files: vite/node_modules/@typescript-eslint/typescript-estree/node_modules/brace-expansion/*
+Copyright: 2013, Julian Gruber <julian@juliangruber.com>
+License: Expat
+
+Files: vite/node_modules/@typescript-eslint/typescript-estree/node_modules/minimatch/*
+Copyright: 2011-2023, Isaac Z. Schlueter and Contributors
+License: ISC
+
+Files: vite/node_modules/@typescript-eslint/typescript-estree/node_modules/semver/*
+Copyright: 2011-2023, Isaac Z. Schlueter and Contributors
+License: ISC
+
+Files: vite/node_modules/@typescript-eslint/utils/*
+Copyright: 2019, 2021, typescript-eslint and other contributors
+License: Expat
+
+Files: vite/node_modules/@typescript-eslint/visitor-keys/*
+Copyright: 2019, 2021, typescript-eslint and other contributors
+License: Expat
+
+Files: vite/node_modules/@ungap/structured-clone/*
+Copyright: 2018-2025, Andrea Giammarchi, @WebReflection
+License: ISC
+
+Files: vite/node_modules/@vitejs/plugin-react/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/acorn-jsx/*
+Copyright: 2012-2017, Ingvar Stepanyan
+License: Expat
+
+Files: vite/node_modules/acorn/*
+Copyright: 2012-2022, various contributors (see AUTHORS)
+License: Expat
+
+Files: vite/node_modules/ajv/*
+Copyright: 2015-2017, Evgeny Poberezkin
+License: Expat
+
+Files: vite/node_modules/ansi-styles/*
+Copyright: Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+License: Expat
+
+Files: vite/node_modules/babel-plugin-macros/*
+Copyright: 2020, Kent C. Dodds
+License: Expat
+
+Files: vite/node_modules/bail/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/brace-expansion/*
+Copyright: 2013, Julian Gruber <julian@juliangruber.com>
+License: Expat
+
+Files: vite/node_modules/braces/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/browserslist/*
+Copyright: 2014, 2022, Andrey Sitnik <andrey@sitnik.ru> and other contributors
+License: Expat
+
+Files: vite/node_modules/callsites/*
+Copyright: Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+License: Expat
+
+Files: vite/node_modules/camelcase/*
+Copyright: Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+License: Expat
+
+Files: vite/node_modules/ccount/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/chalk/*
+Copyright: Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+License: Expat
+
+Files: vite/node_modules/character-entities-html4/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/character-entities-legacy/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/character-entities/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/character-reference-invalid/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/clsx/*
+Copyright: Luke Edwards <luke.edwards05@gmail.com> (lukeed.com)
+License: Expat
+
+Files: vite/node_modules/color-convert/*
+Copyright: 2011-2016, Heather Arthur <fayearthur@gmail.com>
+License: Expat
+
+Files: vite/node_modules/color-name/*
+Copyright: 2015, Dmitry Ivanov
+License: Expat
+
+Files: vite/node_modules/comma-separated-tokens/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/convert-source-map/*
+Copyright: 2013, Thorsten Lorenz.
+License: Expat
+
+Files: vite/node_modules/cosmiconfig/*
+Copyright: 2015, David Clark
+License: Expat
+
+Files: vite/node_modules/cosmiconfig/node_modules/yaml/*
+Copyright: 2018, Eemeli Aro <eemeli@gmail.com>
+License: ISC
+
+Files: vite/node_modules/cross-spawn/*
+Copyright: 2018, Made With MOXY Lda <hello@moxy.studio>
+License: Expat
+
+Files: vite/node_modules/css-vendor/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/csstype/*
+Copyright: 2017, 2018, Fredrik Nicol
+License: Expat
+
+Files: vite/node_modules/debug/*
+Copyright: 2018-2021, Josh Junon
+ 2014-2017, TJ Holowaychuk <tj@vision-media.ca>
+License: Expat
+
+Files: vite/node_modules/decode-named-character-reference/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/deep-is/*
+Copyright: 2012, James Halliday <mail@substack.net>
+ 2012, 2013, Thorsten Lorenz <thlorenz@gmx.de>
+ 2009, Thomas Robinson <280north.com>
+License: Expat
+
+Files: vite/node_modules/dequal/*
+Copyright: Luke Edwards <luke.edwards05@gmail.com> (lukeed.com)
+License: Expat
+
+Files: vite/node_modules/detect-libc/*
+Copyright: no-info-found
+License: Apache-2.0
+
+Files: vite/node_modules/devlop/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/dom-helpers/*
+Copyright: 2015, Jason Quense
+License: Expat
+
+Files: vite/node_modules/dot-case/*
+Copyright: 2014, Blake Embrey (hello@blakeembrey.com)
+License: Expat
+
+Files: vite/node_modules/electron-to-chromium/*
+Copyright: 2018, Kilian Valkhof
+License: ISC
+
+Files: vite/node_modules/entities/*
+Copyright: Felix Böhm
+License: ISC
+
+Files: vite/node_modules/error-ex/*
+Copyright: 2015, JD Ballard
+License: Expat
+
+Files: vite/node_modules/escalade/*
+Copyright: Luke Edwards <luke.edwards05@gmail.com> (lukeed.com)
+License: Expat
+
+Files: vite/node_modules/escape-string-regexp/*
+Copyright: Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+License: Expat
+
+Files: vite/node_modules/eslint-plugin-react-hooks/*
+Copyright: Meta Platforms, Inc. and affiliates.
+License: Expat
+
+Files: vite/node_modules/eslint-plugin-react-refresh/*
+Copyright: Arnaud Barré (https://github.com/ArnaudBarre)
+License: Expat
+
+Files: vite/node_modules/eslint-scope/*
+Copyright: JS Foundation and other contributors, https://js.foundation
+ 2012, 2013, Yusuke Suzuki (twitter: @Constellation) and other contributors.
+License: BSD-2-clause
+
+Files: vite/node_modules/eslint-visitor-keys/*
+Copyright: contributors
+License: Apache-2.0
+
+Files: vite/node_modules/eslint/*
+Copyright: OpenJS Foundation and other contributors, <www.openjsf.org>
+License: Expat
+
+Files: vite/node_modules/espree/*
+Copyright: Open JS Foundation
+License: BSD-2-clause
+
+Files: vite/node_modules/estraverse/*
+Copyright: no-info-found
+License: BSD-2-clause
+
+Files: vite/node_modules/estree-util-is-identifier-name/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/estree-walker/*
+Copyright: 2015-2020, [these people](https://github.com/Rich-Harris/estree-walker/graphs/contributors)
+License: Expat
+
+Files: vite/node_modules/esutils/*
+Copyright: no-info-found
+License: BSD-2-clause
+
+Files: vite/node_modules/extend/*
+Copyright: 2014, Stefan Thomas
+License: Expat
+
+Files: vite/node_modules/fast-deep-equal/*
+Copyright: 2015-2017, Evgeny Poberezkin
+License: Expat
+
+Files: vite/node_modules/fast-glob/*
+Copyright: Denis Malinochkin
+License: Expat
+
+Files: vite/node_modules/fast-glob/node_modules/glob-parent/*
+Copyright: 2015, 2019, Elan Shanker
+License: ISC
+
+Files: vite/node_modules/fast-json-stable-stringify/*
+Copyright: 2017, Evgeny Poberezkin
+ 2013, James Halliday <mail@substack.net>
+License: Expat
+
+Files: vite/node_modules/fastq/*
+Copyright: 2015-2020, Matteo Collina <matteo.collina@gmail.com>
+License: ISC
+
+Files: vite/node_modules/file-entry-cache/*
+Copyright: Roy Riojas & Jared Wray
+License: Expat
+
+Files: vite/node_modules/fill-range/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/find-up/*
+Copyright: Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+License: Expat
+
+Files: vite/node_modules/flat-cache/*
+Copyright: Roy Riojas and Jared Wray
+License: Expat
+
+Files: vite/node_modules/flatted/*
+Copyright: 2018-2025, Andrea Giammarchi, @WebReflection
+License: ISC
+
+Files: vite/node_modules/function-bind/*
+Copyright: 2012-2014, Raynos.
+License: Expat
+
+Files: vite/node_modules/gensync/*
+Copyright: 2018, Logan Smyth <loganfsmyth@gmail.com>
+License: Expat
+
+Files: vite/node_modules/glob-parent/*
+Copyright: 2015, 2019, Elan Shanker, 2021, Blaine Bublitz <blaine.bublitz@gmail.com>, Eric Schoffstall <yo@contra.io> and other contributors
+License: ISC
+
+Files: vite/node_modules/globals/*
+Copyright: Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+License: Expat
+
+Files: vite/node_modules/graphemer/*
+Copyright: 2020, Filament (Anomalous Technologies Limited)
+License: Expat
+
+Files: vite/node_modules/has-flag/*
+Copyright: Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+License: Expat
+
+Files: vite/node_modules/hasown/*
+Copyright: Jordan Harband and contributors
+License: Expat
+
+Files: vite/node_modules/hast-to-hyperscript/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/hast-util-from-parse5/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/hast-util-from-parse5/node_modules/@types/unist/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/hast-util-is-element/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/hast-util-parse-selector/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/hast-util-raw/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/hast-util-raw/node_modules/@types/mdast/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/hast-util-raw/node_modules/@types/unist/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/hast-util-sanitize/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/hast-util-sanitize/node_modules/@types/unist/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/hast-util-to-jsx-runtime/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/hast-util-to-jsx-runtime/node_modules/@types/unist/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/hast-util-to-parse5/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/hast-util-whitespace/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/hastscript/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/hoist-non-react-statics/node_modules/react-is/*
+Copyright: Facebook, Inc. and its affiliates.
+License: Expat
+
+Files: vite/node_modules/html-url-attributes/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/html-void-elements/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/hyphenate-style-name/*
+Copyright: 2015, Espen Hovlandsdal
+License: BSD-3-clause
+
+Files: vite/node_modules/ignore/*
+Copyright: 2013, Kael Zhang <i@kael.me>, contributors
+License: Expat
+
+Files: vite/node_modules/import-fresh/*
+Copyright: Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+License: Expat
+
+Files: vite/node_modules/is-absolute-url/*
+Copyright: Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+License: Expat
+
+Files: vite/node_modules/is-alphabetical/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/is-alphanumerical/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/is-arrayish/*
+Copyright: 2015, JD Ballard
+License: Expat
+
+Files: vite/node_modules/is-buffer/*
+Copyright: Feross Aboukhadijeh
+License: Expat
+
+Files: vite/node_modules/is-core-module/*
+Copyright: 2014, Dave Justice
+License: Expat
+
+Files: vite/node_modules/is-decimal/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/is-extglob/*
+Copyright: 2014-2016, Jon Schlinkert
+License: Expat
+
+Files: vite/node_modules/is-glob/*
+Copyright: 2014-2017, Jon Schlinkert.
+License: Expat
+
+Files: vite/node_modules/is-hexadecimal/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/is-number/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/is-plain-obj/*
+Copyright: Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+License: Expat
+
+Files: vite/node_modules/isexe/*
+Copyright: 2011-2023, Isaac Z. Schlueter and Contributors
+License: ISC
+
+Files: vite/node_modules/js-tokens/*
+Copyright: 2014-2018, Simon Lydell
+License: Expat
+
+Files: vite/node_modules/js-yaml/*
+Copyright: 2011-2015, Vitaly Puzrin
+License: Expat
+
+Files: vite/node_modules/json-buffer/*
+Copyright: 2013, Dominic Tarr
+License: Expat
+
+Files: vite/node_modules/json-schema-traverse/*
+Copyright: 2015-2017, Evgeny Poberezkin
+License: Expat
+
+Files: vite/node_modules/jss-plugin-camel-case/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/jss-plugin-default-unit/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/jss-plugin-global/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/jss-plugin-nested/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/jss-plugin-props-sort/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/jss-plugin-rule-value-function/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/jss-plugin-vendor-prefixer/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/jss/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/levn/*
+Copyright: George Zahariev
+License: Expat
+
+Files: vite/node_modules/lightningcss-linux-x64-gnu/*
+Copyright: under Patent Claims infringedCovered Software in the absence of
+License: MPL-2.0
+
+Files: vite/node_modules/lightningcss-linux-x64-musl/*
+Copyright: under Patent Claims infringedCovered Software in the absence of
+License: MPL-2.0
+
+Files: vite/node_modules/lightningcss/*
+Copyright: under Patent Claims infringedCovered Software in the absence of
+License: MPL-2.0
+
+Files: vite/node_modules/lines-and-columns/*
+Copyright: 2015, Brian Donovan
+License: Expat
+
+Files: vite/node_modules/locate-path/*
+Copyright: Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+License: Expat
+
+Files: vite/node_modules/lodash.merge/*
+Copyright: OpenJS Foundation and other contributors <https://openjsf.org/>
+ Jeremy Ashkenas
+License: Expat
+
+Files: vite/node_modules/longest-streak/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/loose-envify/*
+Copyright: 2015, Andres Suarez <zertosh@gmail.com>
+License: Expat
+
+Files: vite/node_modules/lower-case/*
+Copyright: 2014, Blake Embrey (hello@blakeembrey.com)
+License: Expat
+
+Files: vite/node_modules/lru-cache/*
+Copyright: 2011-2023, Isaac Z. Schlueter and Contributors
+License: ISC
+
+Files: vite/node_modules/markdown-table/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/mdast-util-definitions/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/mdast-util-find-and-replace/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/mdast-util-find-and-replace/node_modules/@types/mdast/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/mdast-util-find-and-replace/node_modules/@types/unist/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/mdast-util-find-and-replace/node_modules/escape-string-regexp/*
+Copyright: Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+License: Expat
+
+Files: vite/node_modules/mdast-util-from-markdown/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/mdast-util-gfm-autolink-literal/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/mdast-util-gfm-autolink-literal/node_modules/@types/mdast/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/mdast-util-gfm-footnote/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/mdast-util-gfm-footnote/node_modules/@types/mdast/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/mdast-util-gfm-footnote/node_modules/@types/unist/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/mdast-util-gfm-strikethrough/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/mdast-util-gfm-strikethrough/node_modules/@types/mdast/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/mdast-util-gfm-strikethrough/node_modules/@types/unist/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/mdast-util-gfm-table/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/mdast-util-gfm-table/node_modules/@types/mdast/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/mdast-util-gfm-table/node_modules/@types/unist/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/mdast-util-gfm-task-list-item/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/mdast-util-gfm-task-list-item/node_modules/@types/mdast/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/mdast-util-gfm-task-list-item/node_modules/@types/unist/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/mdast-util-gfm/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/mdast-util-gfm/node_modules/@types/mdast/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/mdast-util-gfm/node_modules/@types/unist/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/mdast-util-mdx-expression/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/mdast-util-mdx-expression/node_modules/@types/mdast/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/mdast-util-mdx-expression/node_modules/@types/unist/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/mdast-util-mdx-jsx/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/mdast-util-mdx-jsx/node_modules/@types/mdast/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/mdast-util-mdx-jsx/node_modules/@types/unist/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/mdast-util-mdx-jsx/node_modules/parse-entities/node_modules/@types/unist/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/mdast-util-mdxjs-esm/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/mdast-util-mdxjs-esm/node_modules/@types/mdast/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/mdast-util-mdxjs-esm/node_modules/@types/unist/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/mdast-util-phrasing/*
+Copyright: 2017, Victor Felder <victor@draft.li>
+ 2017, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/mdast-util-phrasing/node_modules/@types/mdast/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/mdast-util-phrasing/node_modules/@types/unist/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/mdast-util-phrasing/node_modules/unist-util-is/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/mdast-util-to-hast/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/mdast-util-to-markdown/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/mdast-util-to-markdown/node_modules/@types/mdast/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/mdast-util-to-markdown/node_modules/@types/unist/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/mdast-util-to-string/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/mdurl/*
+Copyright: 2015, Vitaly Puzrin, Alex Kocharin.
+License: Expat
+
+Files: vite/node_modules/memoize-one/*
+Copyright: 2019, Alexander Reardon
+License: Expat
+
+Files: vite/node_modules/merge2/*
+Copyright: 2014-2020, Teambition
+License: Expat
+
+Files: vite/node_modules/micromark-core-commonmark/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/micromark-extension-gfm-autolink-literal/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/micromark-extension-gfm-footnote/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/micromark-extension-gfm-strikethrough/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/micromark-extension-gfm-table/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/micromark-extension-gfm-tagfilter/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/micromark-extension-gfm-task-list-item/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/micromark-extension-gfm/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/micromark-factory-destination/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/micromark-factory-label/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/micromark-factory-space/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/micromark-factory-title/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/micromark-factory-whitespace/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/micromark-util-character/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/micromark-util-chunked/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/micromark-util-classify-character/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/micromark-util-combine-extensions/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/micromark-util-decode-numeric-character-reference/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/micromark-util-decode-string/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/micromark-util-encode/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/micromark-util-html-tag-name/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/micromark-util-normalize-identifier/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/micromark-util-resolve-all/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/micromark-util-sanitize-uri/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/micromark-util-subtokenize/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/micromark-util-symbol/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/micromark-util-types/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/micromark/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/micromatch/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/minimatch/*
+Copyright: 2011-2023, Isaac Z. Schlueter and Contributors
+License: ISC
+
+Files: vite/node_modules/nanoid/*
+Copyright: 2013, 2017, Andrey Sitnik <andrey@sitnik.ru>
+License: Expat
+
+Files: vite/node_modules/no-case/*
+Copyright: 2014, Blake Embrey (hello@blakeembrey.com)
+License: Expat
+
+Files: vite/node_modules/node-releases/*
+Copyright: 2017, Sergey Rubanov (https://github.com/chicoxyzzy)
+License: Expat
+
+Files: vite/node_modules/object-assign/*
+Copyright: Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+License: Expat
+
+Files: vite/node_modules/optionator/*
+Copyright: George Zahariev
+License: Expat
+
+Files: vite/node_modules/p-limit/*
+Copyright: Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+License: Expat
+
+Files: vite/node_modules/p-locate/*
+Copyright: Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+License: Expat
+
+Files: vite/node_modules/parent-module/*
+Copyright: Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+License: Expat
+
+Files: vite/node_modules/parse-entities/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/parse-json/*
+Copyright: Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+License: Expat
+
+Files: vite/node_modules/parse5/*
+Copyright: 2013-2019, Ivan Nikulin (ifaaan@gmail.com, https://github.com/inikulin)
+License: Expat
+
+Files: vite/node_modules/parse5/node_modules/entities/*
+Copyright: Felix Böhm
+License: ISC
+
+Files: vite/node_modules/path-exists/*
+Copyright: Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+License: Expat
+
+Files: vite/node_modules/path-key/*
+Copyright: Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+License: Expat
+
+Files: vite/node_modules/path-parse/*
+Copyright: 2015, Javier Blanco
+License: Expat
+
+Files: vite/node_modules/path-type/*
+Copyright: Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+License: Expat
+
+Files: vite/node_modules/picocolors/*
+Copyright: 2021-2024, Oleksii Raspopov, Kostiantyn Denysov, Anton Verinov
+License: ISC
+
+Files: vite/node_modules/picomatch/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/postcss/*
+Copyright: 2013, 2017, Andrey Sitnik <andrey@sitnik.ru>
+License: Expat
+
+Files: vite/node_modules/prelude-ls/*
+Copyright: George Zahariev
+License: Expat
+
+Files: vite/node_modules/prop-types/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/prop-types/node_modules/react-is/*
+Copyright: Facebook, Inc. and its affiliates.
+License: Expat
+
+Files: vite/node_modules/property-information/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/queue-microtask/*
+Copyright: Feross Aboukhadijeh
+License: Expat
+
+Files: vite/node_modules/react-dom/*
+Copyright: Meta Platforms, Inc. and affiliates.
+License: Expat
+
+Files: vite/node_modules/react-is/*
+Copyright: Meta Platforms, Inc. and affiliates.
+License: Expat
+
+Files: vite/node_modules/react-markdown/*
+Copyright: Espen Hovlandsdal
+License: Expat
+
+Files: vite/node_modules/react-markdown/node_modules/@types/mdast/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/react-markdown/node_modules/@types/unist/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/react-markdown/node_modules/bail/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/react-markdown/node_modules/is-plain-obj/*
+Copyright: Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+License: Expat
+
+Files: vite/node_modules/react-markdown/node_modules/mdast-util-from-markdown/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/react-markdown/node_modules/mdast-util-to-hast/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/react-markdown/node_modules/mdast-util-to-string/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/react-markdown/node_modules/micromark/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/react-markdown/node_modules/remark-parse/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/react-markdown/node_modules/remark-rehype/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/react-markdown/node_modules/trough/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/react-markdown/node_modules/unified/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/react-markdown/node_modules/unist-util-is/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/react-markdown/node_modules/unist-util-position/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/react-markdown/node_modules/unist-util-stringify-position/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/react-markdown/node_modules/unist-util-visit-parents/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/react-markdown/node_modules/unist-util-visit/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/react-markdown/node_modules/vfile-message/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/react-markdown/node_modules/vfile/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/react-remark/*
+Copyright: 2020, Christian Murphy
+License: Expat
+
+Files: vite/node_modules/react-transition-group/*
+Copyright: 2018, React Community
+License: BSD-3-clause
+
+Files: vite/node_modules/react/*
+Copyright: Meta Platforms, Inc. and affiliates.
+License: Expat
+
+Files: vite/node_modules/regenerator-runtime/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/rehype-external-links/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/rehype-external-links/node_modules/@types/unist/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/rehype-raw/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/rehype-raw/node_modules/@types/unist/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/rehype-react/*
+Copyright: 2016, rhysd
+ 2015, Titus Wormer <tituswormer@gmail.com>
+ 2015, Mapbox
+License: Expat
+
+Files: vite/node_modules/rehype-sanitize/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/remark-gfm/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/remark-gfm/node_modules/@types/mdast/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/remark-gfm/node_modules/@types/unist/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/remark-gfm/node_modules/is-plain-obj/*
+Copyright: Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+License: Expat
+
+Files: vite/node_modules/remark-rehype/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/remark-stringify/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/remark-stringify/node_modules/@types/mdast/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/remark-stringify/node_modules/@types/unist/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/remark-stringify/node_modules/is-plain-obj/*
+Copyright: Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+License: Expat
+
+Files: vite/node_modules/resolve-from/*
+Copyright: Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+License: Expat
+
+Files: vite/node_modules/resolve/*
+Copyright: 2012, James Halliday <mail@substack.net>
+License: Expat
+
+Files: vite/node_modules/reusify/*
+Copyright: 2015, Matteo Collina <matteo.collina@gmail.com>
+License: Expat
+
+Files: vite/node_modules/rolldown/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/run-parallel/*
+Copyright: Feross Aboukhadijeh
+License: Expat
+
+Files: vite/node_modules/scheduler/*
+Copyright: Meta Platforms, Inc. and affiliates.
+License: Expat
+
+Files: vite/node_modules/semver/*
+Copyright: 2011-2023, Isaac Z. Schlueter and Contributors
+License: ISC
+
+Files: vite/node_modules/shebang-command/*
+Copyright: Kevin Mårtensson <kevinmartensson@gmail.com> (github.com/kevva)
+License: Expat
+
+Files: vite/node_modules/shebang-regex/*
+Copyright: Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+License: Expat
+
+Files: vite/node_modules/snake-case/*
+Copyright: 2014, Blake Embrey (hello@blakeembrey.com)
+License: Expat
+
+Files: vite/node_modules/source-map-js/*
+Copyright: 2009-2011, Mozilla Foundation and contributors
+License: MPL-2.0
+
+Files: vite/node_modules/space-separated-tokens/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/stringify-entities/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/strip-json-comments/*
+Copyright: Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+License: Expat
+
+Files: vite/node_modules/style-to-js/*
+Copyright: 2017, 2020, Menglin "Mark" Xu <mark@remarkablemark.org>
+License: Expat
+
+Files: vite/node_modules/style-to-js/node_modules/inline-style-parser/*
+Copyright: 2012, TJ Holowaychuk <tj@vision-media.ca>
+License: Expat
+
+Files: vite/node_modules/style-to-object/*
+Copyright: 2017, 2020, Menglin "Mark" Xu <mark@remarkablemark.org>
+License: Expat
+
+Files: vite/node_modules/stylis/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/supports-color/*
+Copyright: Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+License: Expat
+
+Files: vite/node_modules/supports-preserve-symlinks-flag/*
+Copyright: 2022, Inspect JS
+License: Expat
+
+Files: vite/node_modules/tiny-warning/*
+Copyright: 2019, Alexander Reardon
+License: Expat
+
+Files: vite/node_modules/tinyglobby/*
+Copyright: 2024, Madeline Gurriarán
+License: Expat
+
+Files: vite/node_modules/tinyglobby/node_modules/fdir/*
+Copyright: 2023, Abdullah Atta
+License: Expat
+
+Files: vite/node_modules/tinyglobby/node_modules/picomatch/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/to-regex-range/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/trim-lines/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/trough/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/tss-react/*
+Copyright: 2020, GitHub user u/garronej
+License: Expat
+
+Files: vite/node_modules/type-check/*
+Copyright: George Zahariev
+License: Expat
+
+Files: vite/node_modules/typescript-eslint/*
+Copyright: 2019, 2021, typescript-eslint and other contributors
+License: Expat
+
+Files: vite/node_modules/unified/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/unist-builder/*
+Copyright: 2015, Eugene Sharygin
+License: Expat
+
+Files: vite/node_modules/unist-util-generated/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/unist-util-is/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/unist-util-position/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/unist-util-stringify-position/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/unist-util-visit-parents/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/unist-util-visit/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/update-browserslist-db/*
+Copyright: 2014, 2022, Andrey Sitnik <andrey@sitnik.ru> and other contributors
+License: Expat
+
+Files: vite/node_modules/vfile-location/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/vfile-location/node_modules/@types/unist/*
+Copyright: 2015, Microsoft Corporation.
+License: Expat
+
+Files: vite/node_modules/vfile-message/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/vfile/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/vite-plugin-svgr/*
+Copyright: 2021, Rongjian Zhang
+License: Expat
+
+Files: vite/node_modules/vite/node_modules/picomatch/*
+Copyright: 2013-2017, 2019, 2024, 2026
+License: Expat
+
+Files: vite/node_modules/web-namespaces/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat
+
+Files: vite/node_modules/which/*
+Copyright: 2011-2023, Isaac Z. Schlueter and Contributors
+License: ISC
+
+Files: vite/node_modules/word-wrap/*
+Copyright: 2014-2016, Jon Schlinkert
+License: Expat
+
+Files: vite/node_modules/xtend/*
+Copyright: 2012-2014, Raynos.
+License: Expat
+
+Files: vite/node_modules/yallist/*
+Copyright: 2011-2023, Isaac Z. Schlueter and Contributors
+License: ISC
+
+Files: vite/node_modules/yocto-queue/*
+Copyright: Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+License: Expat
+
+Files: vite/node_modules/zwitch/*
+Copyright: 2014-2017, 2020, 2021, 2023, Titus Wormer <tituswormer@gmail.com>
+License: Expat

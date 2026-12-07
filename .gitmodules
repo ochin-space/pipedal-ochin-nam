@@ -1,0 +1,17 @@
+[submodule "submodules/pipedal_p2pd"]
+	path = submodules/pipedal_p2pd
+	url = https://github.com/rerdavies/pipedal_p2pd
+[submodule "modules/websocketpp"]
+	path = modules/websocketpp
+	url = https://github.com/rerdavies/websocketpp.git
+	branch = develop
+	update = merge
+[submodule "modules/SQLiteCpp"]
+	path = modules/SQLiteCpp
+	url = https://github.com/rerdavies/SQLiteCpp.git
+[submodule "modules/sdbus-cpp"]
+	path = modules/sdbus-cpp
+	url = https://github.com/Kistler-Group/sdbus-cpp.git
+[submodule "modules/libzip"]
+	path = modules/libzip
+	url = https://github.com/nih-at/libzip.git

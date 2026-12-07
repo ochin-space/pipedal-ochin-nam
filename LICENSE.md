@@ -1,0 +1,4212 @@
+Original content in this project is covered under the following license.
+
+MIT License
+
+© Robin E.R. Davies
+
+Permission is hereby granted, free of charge, to any person obtaining 
+a copy of this software and associated documentation files (the "Software"), 
+to deal in the Software without restriction, including without limitation 
+the rights to use, copy, modify, merge, publish, distribute, sublicense, 
+and/or sell copies of the Software, and to permit persons to whom the 
+Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in 
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR 
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, 
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE 
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER 
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, 
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN 
+THE SOFTWARE.
+
+---
+The following files are provided under a T3K license. Under an arrangement with 
+Tone3000.com, permission has been granted
+to Robin Davies to distribute these files ONLY with Pipedal.
+
+- default_presets/V* Factory Presets.piBank (contains compressed versions of the protected files).
+- The installed file "/etc/pipedal/config/default_presets/presets/V3 Factory Presets.piBank"
+- Files installed in "/var/pipedal/audio_uploads/NeuralAmpModels/Factory Models/"
+- Files installed in "/var/pipedal/audio_uploads/IRs/Factory IRs/"
+
+Please contact the original authors for permission if you would like to distribute 
+these files for other purposes, or if you would like to distribute these files 
+in a forked version of PiPedal.
+
+## T3K License
+
+Users may download and use the data file in software and publish the resulting outputs without royalties or restrictions. However, they may not upload, republish, or distribute the data file without the author's permission.
+
+## Original Authors
+
+- tone3000 - [https://tone3000.com/tone3000](https://tone3000.com/tone3000)
+- amalgamaudio - [https://tone3000.com/amalgamaudio](https://tone3000.com/amalgamaudio)
+- kenazmusic - [https://tone3000.com/kenazmusic](https://tone3000.com/kenazmusic)
+- outmodedelectronics - [https://tone3000.com/outmodedelectronics](https://tone3000.com/outmodedelectronics)
+- 2dor - [https://tone3000.com/2dor](https://tone3000.com/2dor)
+- scottcorgan - [https://tone3000.com/Scottcorgan](https://tone3000.com/Scottcorgan)
+
+
+
+---
+
+PiPedal also makes use of a wide variety of open-source source-code, data, 
+and directly- or indirectly-linked libraries.
+
+Portions of PiPedal are therefore covered by the folling well-known open-source licenses:
+
+    MIT, MIT-like, BSD variants, Mozilla, LGPL, Apache 2.0, CC BY. SIL
+
+as well as a variety of other licenses. None of these licenses are GPL. And none 
+of these licenses restrict commercial use. However some of them are restrictive, 
+and are not compatible with GPL licenses. You should NOT combine PiPedal with 
+GPL-licensed code unless you have taken appropriate steps to remove
+source-code, data or dependencies that PiPedal uses which are not
+compatible with a GPL license.
+
+---
+
+
+<div class='fossLicenses'>
+<div class='fossIntro'>
+<p>PiPedal uses open-source software covered by the following copyright notices and licenses.</p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 1995-2017 Jean-loup Gailly<br/>
+ © 1995-2017 Mark Adler<br/>
+ © 2005-2011 David Schultz<br/>
+ © 2006-2009 Graydon Hoare<br/>
+ © 2009, Lars Luthman &lt;lars.luthman@gmail.com&gt;<br/>
+ © 2009-2013 Mozilla Foundation<br/>
+ © 2009-2016 compiler-builtins Developers<br/>
+ © 2010-2011 Dmitry Vyukov<br/>
+ © 2010-2020 The Rust Project Developers<br/>
+ © 2012-2018 Free Software Foundation, Inc.<br/>
+ © 2012-2022, David Robillard &lt;d@drobilla.net&gt;<br/>
+ © 2013 Koka El Kiwi<br/>
+ © 2013-2014 The Algebra Developers<br/>
+ © 2013-2018 The Gtk-rs Project Developers<br/>
+ © 2013-2018 The Servo Project Developers<br/>
+ © 2013-2019 Sébastien Crozet<br/>
+ © 2014 Alex Crichton<br/>
+ © 2014 Armin Ronacher<br/>
+ © 2014 Benjamin Sago<br/>
+ © 2014 Ning Sun<br/>
+ © 2014 Paho Lurie-Gregg<br/>
+ © 2014-2016 Simon Sapin<br/>
+ © 2014-2017 Kang Seonghoon and contributors<br/>
+ © 2014-2018 Jorge Aparicio<br/>
+ © 2014-2020 Optimal Computing (NZ) Ltd<br/>
+ © 2015 Alex Daniel Jones<br/>
+ © 2015 Bartłomiej Kamiński<br/>
+ © 2015 Brendan Zabarauskas<br/>
+ © 2015 Brian Vincent<br/>
+ © 2015 Connor Hilarides<br/>
+ © 2015 Corey Richardson<br/>
+ © 2015 Danny Guo<br/>
+ © 2015 Dmitry Roschin<br/>
+ © 2015 Gigih Aji Ibrahim<br/>
+ © 2015 Johann Hofmann<br/>
+ © 2015 John Nagle<br/>
+ © 2015 Jordan Miner<br/>
+ © 2015 Marvin Löbel<br/>
+ © 2015 Milo Yip<br/>
+ © 2015 Pyfisch<br/>
+ © 2015 Sean McArthur<br/>
+ © 2015 Steven Allen<br/>
+ © 2015 THL A29 Limited, a Tencent company<br/>
+ © 2015 The assert_cli Developers<br/>
+ © 2015 The quick-error Developers<br/>
+ © 2015 The rust-unreachable Developers<br/>
+ © 2015 arcnmx<br/>
+ © 2015 const-cstr developers<br/>
+ © 2015 grabbag contributors<br/>
+ © 2015 nwin<br/>
+ © 2015 skdltmxn<br/>
+ © 2015-2016 Kevin B. Knapp<br/>
+ © 2015-2016 Peter Atashian<br/>
+ © 2015-2016 Victor Brekenfeld<br/>
+ © 2015-2016 clap-rs contributors<br/>
+ © 2015-2017 Andrew Gallant<br/>
+ © 2015-2017 Doug Tangren<br/>
+ © 2015-2018 Guillaume Gomez<br/>
+ © 2015-2018 winapi-rs developers<br/>
+ © 2015-2020 Ashish Myles and contributors<br/>
+ © 2015-2021 Ulrik Sverdrup (bluss)<br/>
+ © 2016 A.J. Gardner<br/>
+ © 2016 FullContact, Inc.<br/>
+ © 2016 Itoa Developers<br/>
+ © 2016 Jan Hudec<br/>
+ © 2016 Junfeng Liu<br/>
+ © 2016 Kathryn Long<br/>
+ © 2016 Martin Geisler<br/>
+ © 2016 Nika Layzell<br/>
+ © 2016 Oleksii Rudenko<br/>
+ © 2016 Remi Rampin and adler32-rs contributors<br/>
+ © 2016 The multipart Crate Developers<br/>
+ © 2016 Ticki<br/>
+ © 2016 Titus Wormer<br/>
+ © 2016 base-x contributors<br/>
+ © 2016 bitbegin<br/>
+ © 2016 lazy-static.rs Developers<br/>
+ © 2016 oyvindln<br/>
+ © 2016-2017 The Fuchsia Authors<br/>
+ © 2016-2018 Nuxi<br/>
+ © 2017 Aaron Power<br/>
+ © 2017 Frommi<br/>
+ © 2017 Jan Bujak<br/>
+ © 2017 Nick Stevens<br/>
+ © 2017 Redox OS Developers<br/>
+ © 2017 Robert Grosse<br/>
+ © 2017 Serde Developers<br/>
+ © 2017 Tim Visée<br/>
+ © 2017 proc-macro-nested contributors<br/>
+ © 2017-2018 Amanieu d'Antras<br/>
+ © 2017-2018 Jason Lingle<br/>
+ © 2017-2018 Sergio Benitez<br/>
+ © 2017-2019 The proptest developers<br/>
+ © 2017-2020 Gilad Naaman<br/>
+ © 2018 Dragoș Tiselice<br/>
+ © 2018 R. Janis Goldschmidt<br/>
+ © 2018 Sam Rijs, Alex Crichton and contributors<br/>
+ © 2018 Syn Developers<br/>
+ © 2018 The predicates-rs Project Developers<br/>
+ © 2018 Ulf Adams<br/>
+ © 2018-2021 Developers of the Rand project<br/>
+ © 2019 Embark Studios<br/>
+ © 2019 Hao Hou<br/>
+ © 2019 Jacob Pratt<br/>
+ © 2019 Peter Glotfelty<br/>
+ © 2019-2020 CreepySkeleton<br/>
+ © 2019-2020 Daniel Gee<br/>
+ © 2020 Ralf Jung<br/>
+ © 2021 DutchGhost<br/>
+ © 2021 matrixmultiply authors<br/>
+ © Aaron Trent<br/>
+ © Alexander Huszagh<br/>
+ © Alexis Beingessner<br/>
+ © Andreas Longva<br/>
+ © Bastian Köcher<br/>
+ © Brook Heisler<br/>
+ © Darin Morrison<br/>
+ © David Tolnay<br/>
+ © Jonas Schievink<br/>
+ © Jonathan Reem<br/>
+ © Josh Triplett<br/>
+ © Michael Layzell<br/>
+ © Ryan Scheel<br/>
+ © Steven Fackler<br/>
+ © Sun Microsystems, Inc.<br/>
+ © Wadelma<br/>
+ © Without Boats
+</p></div>
+<div class='fossLicense' tag='0BSD'>
+<p class=spdxName>0BSD License</p>
+<p>Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby granted. </p>
+<p>THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE. </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 2003 Bitstream, Inc.<br/>
+ © 2006-2010 Google Corp.<br/>
+ © 2009-2011 Understanding Limited<br/>
+ © 2010-2011 Jakub Steiner<br/>
+ © 2012-2018 Dave Gandy<br/>
+ © 2013-2017 Google Inc.<br/>
+ © Arjen Nienhuis<br/>
+ © Khaled Hosny<br/>
+ © Sebastian Kosch
+</p></div>
+<div class='fossLicense' tag='Apache-2'>
+<p class=spdxName>Apache-2 License</p>
+<p>Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at </p>
+<p>http://www.apache.org/licenses/LICENSE-2.0 </p>
+<p>Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License. </p>
+<p>On Debian systems, the complete text of the Apache License Version 2.0 can be found in `/usr/share/common-licenses/Apache-2.0'. </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 1995-2017 Jean-loup Gailly<br/>
+ © 1995-2017 Mark Adler<br/>
+ © 2004, Apple Computer, Inc.<br/>
+ © 2005-2011 David Schultz<br/>
+ © 2006-2009 Graydon Hoare<br/>
+ © 2009-2013 Mozilla Foundation<br/>
+ © 2009-2016 compiler-builtins Developers<br/>
+ © 2010-2011 Dmitry Vyukov<br/>
+ © 2010-2020 The Rust Project Developers<br/>
+ © 2011, Google Inc.<br/>
+ © 2012, 2014 Advanced Micro Devices, Inc<br/>
+ © 2012, The Android Open Source Project<br/>
+ © 2012-2018 Free Software Foundation, Inc.<br/>
+ © 2013 Koka El Kiwi<br/>
+ © 2013-2014 The Algebra Developers<br/>
+ © 2013-2018 The Gtk-rs Project Developers<br/>
+ © 2013-2018 The Servo Project Developers<br/>
+ © 2013-2019 Sébastien Crozet<br/>
+ © 2014 Alex Crichton<br/>
+ © 2014 Armin Ronacher<br/>
+ © 2014 Benjamin Sago<br/>
+ © 2014 Ning Sun<br/>
+ © 2014 Paho Lurie-Gregg<br/>
+ © 2014-2016 Simon Sapin<br/>
+ © 2014-2017 Kang Seonghoon and contributors<br/>
+ © 2014-2018 Jorge Aparicio<br/>
+ © 2014-2020 Optimal Computing (NZ) Ltd<br/>
+ © 2015 Alex Daniel Jones<br/>
+ © 2015 Bartłomiej Kamiński<br/>
+ © 2015 Brendan Zabarauskas<br/>
+ © 2015 Brian Vincent<br/>
+ © 2015 Connor Hilarides<br/>
+ © 2015 Corey Richardson<br/>
+ © 2015 Danny Guo<br/>
+ © 2015 Dmitry Roschin<br/>
+ © 2015 Gigih Aji Ibrahim<br/>
+ © 2015 Johann Hofmann<br/>
+ © 2015 John Nagle<br/>
+ © 2015 Jordan Miner<br/>
+ © 2015 Marvin Löbel<br/>
+ © 2015 Milo Yip<br/>
+ © 2015 Pyfisch<br/>
+ © 2015 Sean McArthur<br/>
+ © 2015 Steven Allen<br/>
+ © 2015 THL A29 Limited, a Tencent company<br/>
+ © 2015 The assert_cli Developers<br/>
+ © 2015 The quick-error Developers<br/>
+ © 2015 The rust-unreachable Developers<br/>
+ © 2015 arcnmx<br/>
+ © 2015 const-cstr developers<br/>
+ © 2015 grabbag contributors<br/>
+ © 2015 nwin<br/>
+ © 2015 skdltmxn<br/>
+ © 2015-2016 Kevin B. Knapp<br/>
+ © 2015-2016 Peter Atashian<br/>
+ © 2015-2016 Victor Brekenfeld<br/>
+ © 2015-2016 clap-rs contributors<br/>
+ © 2015-2017 Andrew Gallant<br/>
+ © 2015-2017 Doug Tangren<br/>
+ © 2015-2018 Guillaume Gomez<br/>
+ © 2015-2018 winapi-rs developers<br/>
+ © 2015-2020 Ashish Myles and contributors<br/>
+ © 2015-2021 Ulrik Sverdrup (bluss)<br/>
+ © 2016 A.J. Gardner<br/>
+ © 2016 FullContact, Inc.<br/>
+ © 2016 Itoa Developers<br/>
+ © 2016 Jan Hudec<br/>
+ © 2016 Junfeng Liu<br/>
+ © 2016 Kathryn Long<br/>
+ © 2016 Martin Geisler<br/>
+ © 2016 Nika Layzell<br/>
+ © 2016 Oleksii Rudenko<br/>
+ © 2016 Remi Rampin and adler32-rs contributors<br/>
+ © 2016 The multipart Crate Developers<br/>
+ © 2016 Ticki<br/>
+ © 2016 Titus Wormer<br/>
+ © 2016 base-x contributors<br/>
+ © 2016 bitbegin<br/>
+ © 2016 lazy-static.rs Developers<br/>
+ © 2016 oyvindln<br/>
+ © 2016-2017 The Fuchsia Authors<br/>
+ © 2016-2018 Nuxi<br/>
+ © 2017 Aaron Power<br/>
+ © 2017 Frommi<br/>
+ © 2017 Jan Bujak<br/>
+ © 2017 Nick Stevens<br/>
+ © 2017 Redox OS Developers<br/>
+ © 2017 Robert Grosse<br/>
+ © 2017 Serde Developers<br/>
+ © 2017 Tim Visée<br/>
+ © 2017 proc-macro-nested contributors<br/>
+ © 2017-2018 Amanieu d'Antras<br/>
+ © 2017-2018 Jason Lingle<br/>
+ © 2017-2018 Sergio Benitez<br/>
+ © 2017-2019 The proptest developers<br/>
+ © 2017-2020 Gilad Naaman<br/>
+ © 2018 Dragoș Tiselice<br/>
+ © 2018 R. Janis Goldschmidt<br/>
+ © 2018 Sam Rijs, Alex Crichton and contributors<br/>
+ © 2018 Syn Developers<br/>
+ © 2018 The predicates-rs Project Developers<br/>
+ © 2018 Ulf Adams<br/>
+ © 2018-2021 Developers of the Rand project<br/>
+ © 2018-2022 Niall Douglas<br/>
+ © 2019 Embark Studios<br/>
+ © 2019 Hao Hou<br/>
+ © 2019 Jacob Pratt<br/>
+ © 2019 Peter Glotfelty<br/>
+ © 2019-2020 CreepySkeleton<br/>
+ © 2019-2020 Daniel Gee<br/>
+ © 2020 Ralf Jung<br/>
+ © 2021 DutchGhost<br/>
+ © 2021 matrixmultiply authors<br/>
+ © Aaron Trent<br/>
+ © Alexander Huszagh<br/>
+ © Alexis Beingessner<br/>
+ © Andreas Longva<br/>
+ © Bastian Köcher<br/>
+ © Brook Heisler<br/>
+ © Darin Morrison<br/>
+ © David Tolnay<br/>
+ © Jonas Schievink<br/>
+ © Jonathan Reem<br/>
+ © Josh Triplett<br/>
+ © Michael Layzell<br/>
+ © Ryan Scheel<br/>
+ © Steven Fackler<br/>
+ © Sun Microsystems, Inc.<br/>
+ © Wadelma<br/>
+ © Without Boats<br/>
+ © contributors
+</p></div>
+<div class='fossLicense' tag='Apache-2.0'>
+<p class=spdxName>Apache-2.0 License</p>
+<p>On Debian systems, the complete text of the Apache License can be found in "/usr/share/common-licenses/Apache-2.0". </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 1995-2017 Jean-loup Gailly<br/>
+ © 1995-2017 Mark Adler<br/>
+ © 2005-2011 David Schultz<br/>
+ © 2006-2009 Graydon Hoare<br/>
+ © 2009-2013 Mozilla Foundation<br/>
+ © 2009-2016 compiler-builtins Developers<br/>
+ © 2010-2011 Dmitry Vyukov<br/>
+ © 2010-2020 The Rust Project Developers<br/>
+ © 2012, 2013, Yusuke Suzuki (twitter: @Constellation) and other contributors.<br/>
+ © 2012-2018 Free Software Foundation, Inc.<br/>
+ © 2013 Koka El Kiwi<br/>
+ © 2013-2014 The Algebra Developers<br/>
+ © 2013-2018 The Gtk-rs Project Developers<br/>
+ © 2013-2018 The Servo Project Developers<br/>
+ © 2013-2019 Sébastien Crozet<br/>
+ © 2014 Alex Crichton<br/>
+ © 2014 Armin Ronacher<br/>
+ © 2014 Benjamin Sago<br/>
+ © 2014 Ning Sun<br/>
+ © 2014 Paho Lurie-Gregg<br/>
+ © 2014-2016 Simon Sapin<br/>
+ © 2014-2017 Kang Seonghoon and contributors<br/>
+ © 2014-2018 Jorge Aparicio<br/>
+ © 2014-2020 Optimal Computing (NZ) Ltd<br/>
+ © 2015 Alex Daniel Jones<br/>
+ © 2015 Bartłomiej Kamiński<br/>
+ © 2015 Brendan Zabarauskas<br/>
+ © 2015 Brian Vincent<br/>
+ © 2015 Connor Hilarides<br/>
+ © 2015 Corey Richardson<br/>
+ © 2015 Danny Guo<br/>
+ © 2015 Dmitry Roschin<br/>
+ © 2015 Gigih Aji Ibrahim<br/>
+ © 2015 Johann Hofmann<br/>
+ © 2015 John Nagle<br/>
+ © 2015 Jordan Miner<br/>
+ © 2015 Marvin Löbel<br/>
+ © 2015 Milo Yip<br/>
+ © 2015 Pyfisch<br/>
+ © 2015 Sean McArthur<br/>
+ © 2015 Steven Allen<br/>
+ © 2015 THL A29 Limited, a Tencent company<br/>
+ © 2015 The assert_cli Developers<br/>
+ © 2015 The quick-error Developers<br/>
+ © 2015 The rust-unreachable Developers<br/>
+ © 2015 arcnmx<br/>
+ © 2015 const-cstr developers<br/>
+ © 2015 grabbag contributors<br/>
+ © 2015 nwin<br/>
+ © 2015 skdltmxn<br/>
+ © 2015-2016 Kevin B. Knapp<br/>
+ © 2015-2016 Peter Atashian<br/>
+ © 2015-2016 Victor Brekenfeld<br/>
+ © 2015-2016 clap-rs contributors<br/>
+ © 2015-2017 Andrew Gallant<br/>
+ © 2015-2017 Doug Tangren<br/>
+ © 2015-2018 Guillaume Gomez<br/>
+ © 2015-2018 winapi-rs developers<br/>
+ © 2015-2020 Ashish Myles and contributors<br/>
+ © 2015-2021 Ulrik Sverdrup (bluss)<br/>
+ © 2016 A.J. Gardner<br/>
+ © 2016 FullContact, Inc.<br/>
+ © 2016 Itoa Developers<br/>
+ © 2016 Jan Hudec<br/>
+ © 2016 Junfeng Liu<br/>
+ © 2016 Kathryn Long<br/>
+ © 2016 Martin Geisler<br/>
+ © 2016 Nika Layzell<br/>
+ © 2016 Oleksii Rudenko<br/>
+ © 2016 Remi Rampin and adler32-rs contributors<br/>
+ © 2016 The multipart Crate Developers<br/>
+ © 2016 Ticki<br/>
+ © 2016 Titus Wormer<br/>
+ © 2016 base-x contributors<br/>
+ © 2016 bitbegin<br/>
+ © 2016 lazy-static.rs Developers<br/>
+ © 2016 oyvindln<br/>
+ © 2016-2017 The Fuchsia Authors<br/>
+ © 2016-2018 Nuxi<br/>
+ © 2017 Aaron Power<br/>
+ © 2017 Frommi<br/>
+ © 2017 Jan Bujak<br/>
+ © 2017 Nick Stevens<br/>
+ © 2017 Redox OS Developers<br/>
+ © 2017 Robert Grosse<br/>
+ © 2017 Serde Developers<br/>
+ © 2017 Tim Visée<br/>
+ © 2017 proc-macro-nested contributors<br/>
+ © 2017-2018 Amanieu d'Antras<br/>
+ © 2017-2018 Jason Lingle<br/>
+ © 2017-2018 Sergio Benitez<br/>
+ © 2017-2019 The proptest developers<br/>
+ © 2017-2020 Gilad Naaman<br/>
+ © 2018 Dragoș Tiselice<br/>
+ © 2018 R. Janis Goldschmidt<br/>
+ © 2018 Sam Rijs, Alex Crichton and contributors<br/>
+ © 2018 Syn Developers<br/>
+ © 2018 The predicates-rs Project Developers<br/>
+ © 2018 Ulf Adams<br/>
+ © 2018, Mapbox<br/>
+ © 2018-2021 Developers of the Rand project<br/>
+ © 2019 Embark Studios<br/>
+ © 2019 Hao Hou<br/>
+ © 2019 Jacob Pratt<br/>
+ © 2019 Peter Glotfelty<br/>
+ © 2019-2020 CreepySkeleton<br/>
+ © 2019-2020 Daniel Gee<br/>
+ © 2020 Ralf Jung<br/>
+ © 2021 DutchGhost<br/>
+ © 2021 matrixmultiply authors<br/>
+ © Aaron Trent<br/>
+ © Alexander Huszagh<br/>
+ © Alexis Beingessner<br/>
+ © Andreas Longva<br/>
+ © Bastian Köcher<br/>
+ © Brook Heisler<br/>
+ © Darin Morrison<br/>
+ © David Tolnay<br/>
+ © JS Foundation and other contributors, https://js.foundation<br/>
+ © Jonas Schievink<br/>
+ © Jonathan Reem<br/>
+ © Josh Triplett<br/>
+ © Michael Layzell<br/>
+ © Open JS Foundation<br/>
+ © Ryan Scheel<br/>
+ © Steven Fackler<br/>
+ © Sun Microsystems, Inc.<br/>
+ © Wadelma<br/>
+ © Without Boats
+</p></div>
+<div class='fossLicense' tag='BSD-2-clause'>
+<p class=spdxName>BSD-2-clause License</p>
+<p>Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met: </p>
+<ol><li>Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer. </li>
+<li>Redistributions in binary form must reproduce the above copyright
+notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution. </li></ol>
+<p>THIS SOFTWARE IS PROVIDED BY THE AUTHOR AND CONTRIBUTORS ``AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL THE AUTHOR OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE. </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 1987-2002, The Regents of the University of California.<br/>
+ © 1995-2017 Jean-loup Gailly<br/>
+ © 1995-2017 Mark Adler<br/>
+ © 1999-2025, Dieter Baron and Thomas Klausner<br/>
+ © 2004-2008, René Nyffenegger<br/>
+ © 2005-2009, 2013, 2015, 2017, 2024, Google Inc.<br/>
+ © 2005-2011 David Schultz<br/>
+ © 2006-2009 Graydon Hoare<br/>
+ © 2007, 2008, Johannes Berg<br/>
+ © 2007, Andy Lutomirski<br/>
+ © 2007, Mike Kershaw<br/>
+ © 2008, Luis R. Rodriguez<br/>
+ © 2008-2009 World Wide Web Consortium (Massachusetts Institute of<br/>
+ © 2009-2013 Mozilla Foundation<br/>
+ © 2009-2016 compiler-builtins Developers<br/>
+ © 2010-2011 Dmitry Vyukov<br/>
+ © 2010-2020 The Rust Project Developers<br/>
+ © 2011, Micael Hildenborg<br/>
+ © 2012, 2014-2016, Peter Thorson.<br/>
+ © 2012-2018 Free Software Foundation, Inc.<br/>
+ © 2013 Koka El Kiwi<br/>
+ © 2013-2014 The Algebra Developers<br/>
+ © 2013-2018 The Gtk-rs Project Developers<br/>
+ © 2013-2018 The Servo Project Developers<br/>
+ © 2013-2019 Sébastien Crozet<br/>
+ © 2014 Alex Crichton<br/>
+ © 2014 Armin Ronacher<br/>
+ © 2014 Benjamin Sago<br/>
+ © 2014 Ning Sun<br/>
+ © 2014 Paho Lurie-Gregg<br/>
+ © 2014, Peter Thorson.<br/>
+ © 2014-2016 Simon Sapin<br/>
+ © 2014-2017 Kang Seonghoon and contributors<br/>
+ © 2014-2018 Jorge Aparicio<br/>
+ © 2014-2020 Optimal Computing (NZ) Ltd<br/>
+ © 2015 Alex Daniel Jones<br/>
+ © 2015 Bartłomiej Kamiński<br/>
+ © 2015 Brendan Zabarauskas<br/>
+ © 2015 Brian Vincent<br/>
+ © 2015 Connor Hilarides<br/>
+ © 2015 Corey Richardson<br/>
+ © 2015 Danny Guo<br/>
+ © 2015 Dmitry Roschin<br/>
+ © 2015 Gigih Aji Ibrahim<br/>
+ © 2015 Johann Hofmann<br/>
+ © 2015 John Nagle<br/>
+ © 2015 Jordan Miner<br/>
+ © 2015 Marvin Löbel<br/>
+ © 2015 Milo Yip<br/>
+ © 2015 Pyfisch<br/>
+ © 2015 Sean McArthur<br/>
+ © 2015 Steven Allen<br/>
+ © 2015 THL A29 Limited, a Tencent company<br/>
+ © 2015 The assert_cli Developers<br/>
+ © 2015 The quick-error Developers<br/>
+ © 2015 The rust-unreachable Developers<br/>
+ © 2015 arcnmx<br/>
+ © 2015 const-cstr developers<br/>
+ © 2015 grabbag contributors<br/>
+ © 2015 nwin<br/>
+ © 2015 skdltmxn<br/>
+ © 2015, Espen Hovlandsdal<br/>
+ © 2015-2016 Kevin B. Knapp<br/>
+ © 2015-2016 Peter Atashian<br/>
+ © 2015-2016 Victor Brekenfeld<br/>
+ © 2015-2016 clap-rs contributors<br/>
+ © 2015-2017 Andrew Gallant<br/>
+ © 2015-2017 Doug Tangren<br/>
+ © 2015-2018 Guillaume Gomez<br/>
+ © 2015-2018 winapi-rs developers<br/>
+ © 2015-2020 Ashish Myles and contributors<br/>
+ © 2015-2021 Ulrik Sverdrup (bluss)<br/>
+ © 2016 A.J. Gardner<br/>
+ © 2016 FullContact, Inc.<br/>
+ © 2016 Itoa Developers<br/>
+ © 2016 Jan Hudec<br/>
+ © 2016 Junfeng Liu<br/>
+ © 2016 Kathryn Long<br/>
+ © 2016 Martin Geisler<br/>
+ © 2016 Nika Layzell<br/>
+ © 2016 Oleksii Rudenko<br/>
+ © 2016 Remi Rampin and adler32-rs contributors<br/>
+ © 2016 The multipart Crate Developers<br/>
+ © 2016 Ticki<br/>
+ © 2016 Titus Wormer<br/>
+ © 2016 base-x contributors<br/>
+ © 2016 bitbegin<br/>
+ © 2016 lazy-static.rs Developers<br/>
+ © 2016 oyvindln<br/>
+ © 2016-2017 The Fuchsia Authors<br/>
+ © 2016-2018 Nuxi<br/>
+ © 2017 Aaron Power<br/>
+ © 2017 Frommi<br/>
+ © 2017 Jan Bujak<br/>
+ © 2017 Nick Stevens<br/>
+ © 2017 Redox OS Developers<br/>
+ © 2017 Robert Grosse<br/>
+ © 2017 Serde Developers<br/>
+ © 2017 Tim Visée<br/>
+ © 2017 proc-macro-nested contributors<br/>
+ © 2017-2018 Amanieu d'Antras<br/>
+ © 2017-2018 Jason Lingle<br/>
+ © 2017-2018 Sergio Benitez<br/>
+ © 2017-2019 The proptest developers<br/>
+ © 2017-2020 Gilad Naaman<br/>
+ © 2018 Dragoș Tiselice<br/>
+ © 2018 R. Janis Goldschmidt<br/>
+ © 2018 Sam Rijs, Alex Crichton and contributors<br/>
+ © 2018 Syn Developers<br/>
+ © 2018 The predicates-rs Project Developers<br/>
+ © 2018 Ulf Adams<br/>
+ © 2018, React Community<br/>
+ © 2018-2021 Developers of the Rand project<br/>
+ © 2019 Embark Studios<br/>
+ © 2019 Hao Hou<br/>
+ © 2019 Jacob Pratt<br/>
+ © 2019 Peter Glotfelty<br/>
+ © 2019-2020 CreepySkeleton<br/>
+ © 2019-2020 Daniel Gee<br/>
+ © 2020 Ralf Jung<br/>
+ © 2021 DutchGhost<br/>
+ © 2021 matrixmultiply authors<br/>
+ © 2022, Steinberg Media Technologies GmbH<br/>
+ © Aaron Trent<br/>
+ © Alexander Huszagh<br/>
+ © Alexis Beingessner<br/>
+ © Andreas Longva<br/>
+ © Bastian Köcher<br/>
+ © Brook Heisler<br/>
+ © Darin Morrison<br/>
+ © David Tolnay<br/>
+ © Jonas Schievink<br/>
+ © Jonathan Reem<br/>
+ © Josh Triplett<br/>
+ © Mathematics (ERCIM), Keio University)<br/>
+ © Michael Layzell<br/>
+ © Robin E.R. Davies<br/>
+ © Ryan Scheel<br/>
+ © Steven Fackler<br/>
+ © Sun Microsystems, Inc.<br/>
+ © Technology, European Research Consortium for Informatics and<br/>
+ © Wadelma<br/>
+ © Without Boats
+</p></div>
+<div class='fossLicense' tag='BSD-3-clause'>
+<p class=spdxName>BSD-3-clause License</p>
+<p>Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met: </p>
+<ul><li>Redistributions of [source code/works] must retain the above copyright notice, this list of conditions and the following disclaimer. </li>
+<li>Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution. </li>
+<li>Neither the name of [the copyright holder] nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission. </li></ul>
+<p>THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE. </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 1998, 2002-2006 Kiyoshi Matsui<br/>
+ © 2001-2012 Hartmut Kaiser
+</p></div>
+<div class='fossLicense' tag='BSD2'>
+<p class=spdxName>BSD2 License</p>
+<p>Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met: </p>
+<ol><li>Redistributions of source code must retain the above
+copyright notice, this list of conditions and the following disclaimer. </li>
+<li>Redistributions in binary form must reproduce the above
+copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution. </li></ol>
+<p>THIS SOFTWARE IS PROVIDED BY THE AUTHOR ``AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE. </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 2010-2012 D. E. Shaw Research<br/>
+ © 2015 Muhammad Junaid Muzammil
+</p></div>
+<div class='fossLicense' tag='BSD3_DEShaw'>
+<p class=spdxName>BSD3_DEShaw License</p>
+<p>Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met: </p>
+<ul><li>Redistributions of source code must retain the above copyright notice, this list of conditions, and the following disclaimer. </li></ul>
+<ul><li>Redistributions in binary form must reproduce the above copyright notice, this list of conditions, and the following disclaimer in the documentation and/or other materials provided with the distribution. </li></ul>
+<ul><li>Neither the name of D. E. Shaw Research nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission. </li></ul>
+<p>THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE. </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 2013 Google, Inc
+</p></div>
+<div class='fossLicense' tag='BSD3_Google'>
+<p class=spdxName>BSD3_Google License</p>
+<p>Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met: </p>
+<ul><li>Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer. </li>
+<li>Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution. </li>
+<li>Neither the name of Google Inc. nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission. </li></ul>
+<p>THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE. </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © (no info) Andrew Lumsdaine"<br/>
+ © (no info) Gennadiy Rozental<br/>
+ © (no info) Joel Falcou<br/>
+ © (no info) John Maddock 2<br/>
+ © (no info) Pierre Esterie<br/>
+ © (no info) Tobias Schwinger<br/>
+ © (no info) Vinnie Falco (vinnie.falco@gmail.com)<br/>
+ © (no info) Xiaogang Zhang<br/>
+ © 1993, 1995 Christopher Seiwald<br/>
+ © 1993, 1995, 2000 Christopher Seiwald<br/>
+ © 1993, 2000 Christopher Seiwald<br/>
+ © 1993-1995 Christopher Seiwald<br/>
+ © 1993-2002 Christopher Seiwald<br/>
+ © 1993-2002 Perforce Software, Inc<br/>
+ © 1994 Hewlett-Packard Company<br/>
+ © 1994, 2002-2003, 2006, 2008 Beman Dawes<br/>
+ © 1994, 2003, 2006, 2008 Beman Dawes<br/>
+ © 1994, 2006, 2008 Beman Dawes<br/>
+ © 1994-1999 Beman Dawes<br/>
+ © 1994-2008, 2011 Beman Dawes<br/>
+ © 1994-2017 Beman Dawes<br/>
+ © 1995 Gerald I. Evenden<br/>
+ © 1995 Maarten Hilferink<br/>
+ © 1995, 2003, 2006, 2008 Gerald I. Evenden<br/>
+ © 1995, 2007-2015 Barend Gehrels<br/>
+ © 1995-2001 Beman Dawes<br/>
+ © 1995-2001 Ullrich Koethe<br/>
+ © 1995-2010 Geodan<br/>
+ © 1995-2011 Geodan<br/>
+ © 1995-2013 Jean-loup Gailly<br/>
+ © 1995-2013 Mark Adler<br/>
+ © 1995-2019 Barend Gehrels<br/>
+ © 1996 Silicon Graphics Computer Systems, Inc<br/>
+ © 1996-1997 Silicon Graphics Computer Systems, Inc<br/>
+ © 1996-1998 Silicon Graphics Computer Systems, Inc<br/>
+ © 1997-2000 University of Notre Dame<br/>
+ © 1997-2001 University of Notre Dame<br/>
+ © 1998 Silicon Graphics Computer Systems, Inc<br/>
+ © 1998, 2002-2006 Kiyoshi Matsui<br/>
+ © 1998-1999 Beman Dawes<br/>
+ © 1998-1999 Greg Colvin<br/>
+ © 1998-2002, 2007, 2012 John Maddock<br/>
+ © 1998-2003 Joel de Guzman<br/>
+ © 1998-2004 John Maddock<br/>
+ © 1998-2008 Joel de Guzman<br/>
+ © 1998-2009 John Maddock<br/>
+ © 1998-2011 Joel de Guzman<br/>
+ © 1998-2019 Joel de Guzman<br/>
+ © 1998-2022 John Maddock<br/>
+ © 1999 Beman Dawes<br/>
+ © 1999 Daryle Walker<br/>
+ © 1999 David Abrahams<br/>
+ © 1999 Greg Colvin<br/>
+ © 1999 Jeremy G. Siek<br/>
+ © 1999 Kevlin Henney<br/>
+ © 1999 Paul Moore<br/>
+ © 1999, 2001 Nicolai M. Josuttis<br/>
+ © 1999, 2001, 2003, 2005, 2013 Hubert Holin<br/>
+ © 1999, 2002-2003 Beman Dawes<br/>
+ © 1999-2000 Jaakko Järvi<br/>
+ © 1999-2001 Daryle Walker<br/>
+ © 1999-2001 David Abrahams<br/>
+ © 1999-2001 Jaakko Järvi<br/>
+ © 1999-2001 Jeremy G. Siek<br/>
+ © 1999-2003 Daniel Walker<br/>
+ © 1999-2003 David Abrahams<br/>
+ © 1999-2003 Jaakko Järvi<br/>
+ © 1999-2003 Jaakko J�rvi<br/>
+ © 1999-2003 Jeremiah Willcock<br/>
+ © 1999-2006 Cortex Software GmbH<br/>
+ © 1999-2006 Jeremy G. Siek<br/>
+ © 1999-2010 Aleksey Gurtovoy<br/>
+ © 1999-2021 Christopher Kormanyos<br/>
+ © 2000 Aleksey Gurtovoy<br/>
+ © 2000 Beman Dawes<br/>
+ © 2000 Cadenza New Zealand Ltd<br/>
+ © 2000 Darin Adler<br/>
+ © 2000 David Abrahams<br/>
+ © 2000 Frank Warmerdam<br/>
+ © 2000 Gary Powell<br/>
+ © 2000 Howard Hinnant<br/>
+ © 2000 Jens Maurer<br/>
+ © 2000 Jeremy G. Siek<br/>
+ © 2000 John Maddock<br/>
+ © 2000 Keld Helsgaun<br/>
+ © 2000 Kevlin Henney<br/>
+ © 2000 Maarten Keijzer<br/>
+ © 2000 Mark Rodgers<br/>
+ © 2000 Stephen Cleary<br/>
+ © 2000 Steven Knight<br/>
+ © 2000, 2002 Frank Warmerdam<br/>
+ © 2000, 2005, 2007 John Maddock<br/>
+ © 2000, 2007, 2013 John Maddock<br/>
+ © 2000, 2010 Beman Dawes<br/>
+ © 2000, 2010 David Abrahams<br/>
+ © 2000, 2010 Howard Hinnant<br/>
+ © 2000, 2010 John Maddock<br/>
+ © 2000, 2010 Stephen Cleary<br/>
+ © 2000-2001 Daryle Walker<br/>
+ © 2000-2001 Jens Maurer<br/>
+ © 2000-2001 Kevlin Henney<br/>
+ © 2000-2001 Stephen Cleary<br/>
+ © 2000-2002 John Maddock<br/>
+ © 2000-2002 John R. Bandela<br/>
+ © 2000-2002 Kevlin Henney<br/>
+ © 2000-2002, 2006 Jens Maurer<br/>
+ © 2000-2003 Beman Dawes<br/>
+ © 2000-2003 Brian McNamara<br/>
+ © 2000-2003 David Abrahams<br/>
+ © 2000-2003 Gary Powell<br/>
+ © 2000-2003 Howard Hinnant<br/>
+ © 2000-2003 Jaakko Järvi<br/>
+ © 2000-2003 Jens Maurer<br/>
+ © 2000-2003 John Maddock<br/>
+ © 2000-2003 Peter Dimov<br/>
+ © 2000-2003 Stephen Cleary<br/>
+ © 2000-2003 Yannis Smaragdakis<br/>
+ © 2000-2004 Aleksey Gurtovoy<br/>
+ © 2000-2004 Joerg Walter<br/>
+ © 2000-2004 Mathias Koch<br/>
+ © 2000-2005 Beman Dawes<br/>
+ © 2000-2005 Howard Hinnant<br/>
+ © 2000-2005 John Maddock<br/>
+ © 2000-2005 Kevlin Henney<br/>
+ © 2000-2005 Stephen Cleary<br/>
+ © 2000-2006 David Abrahams<br/>
+ © 2000-2006 Jeremy G. Siek<br/>
+ © 2000-2006 Stephen Cleary<br/>
+ © 2000-2006 Thomas Becker<br/>
+ © 2000-2006, 2009 David Abrahams<br/>
+ © 2000-2008 Fernando Luis Cacciola Carballal<br/>
+ © 2000-2009 Aleksey Gurtovoy<br/>
+ © 2000-2009 Gunter Winkler<br/>
+ © 2000-2009 Joerg Walter<br/>
+ © 2000-2009 Mathias Koch<br/>
+ © 2000-2010 David Bellot<br/>
+ © 2000-2010 Gunter Winkler<br/>
+ © 2000-2010 Joerg Walter<br/>
+ © 2000-2010 Mathias Koch<br/>
+ © 2000-2011 Aleksey Gurtovoy<br/>
+ © 2000-2011 David Abrahams<br/>
+ © 2000-2013 Athanasios Iliopoulos<br/>
+ © 2000-2013 David Bellot<br/>
+ © 2000-2013 Joerg Walter<br/>
+ © 2000-2013 Mathias Koch<br/>
+ © 2000-2020 CrystalClear Software, Inc<br/>
+ © 2000-2021 Jens Maurer<br/>
+ © 2001 Adobe Systems Incorporated<br/>
+ © 2001 Alexander Peslyak<br/>
+ © 2001 Andrei Alexandrescu<br/>
+ © 2001 Andrew Lumsdaine<br/>
+ © 2001 Beman Dawes<br/>
+ © 2001 Bill Kempf<br/>
+ © 2001 Brian Osman<br/>
+ © 2001 Bruce Florman<br/>
+ © 2001 Daniel C. Nuffer<br/>
+ © 2001 Daniel Nuffer<br/>
+ © 2001 Darin Adler<br/>
+ © 2001 Daryle Walker<br/>
+ © 2001 David Abrahams<br/>
+ © 2001 Dietmar Kuehl<br/>
+ © 2001 Douglas Gregor<br/>
+ © 2001 Eric Ford<br/>
+ © 2001 Francois Faure<br/>
+ © 2001 Gennadiy Rozental<br/>
+ © 2001 Hubert Holin<br/>
+ © 2001 Jaakko J�rvi<br/>
+ © 2001 Jens Maurer<br/>
+ © 2001 Jeremy G. Siek<br/>
+ © 2001 Jesse Jones<br/>
+ © 2001 John Maddock<br/>
+ © 2001 John R. Bandela<br/>
+ © 2001 Kevlin Henney<br/>
+ © 2001 Lie-Quan Lee<br/>
+ © 2001 Mat Marcus<br/>
+ © 2001 Multi Media Ltd<br/>
+ © 2001 Nicolai M. Josuttis<br/>
+ © 2001 Peter Dimov<br/>
+ © 2001 Raphael Bossek &lt;bossekr@debian.org&gt;<br/>
+ © 2001 Ronald Garcia<br/>
+ © 2001 Ronald Garcia"<br/>
+ © 2001 Terje Slettebo<br/>
+ © 2001 Thomas Flemming<br/>
+ © 2001 Toon Knapen<br/>
+ © 2001 Ullrich Koethe<br/>
+ © 2001 University of Notre Dame<br/>
+ © 2001 Université Joseph Fourier, Grenoble<br/>
+ © 2001 Vesa Karvonen<br/>
+ © 2001 Vladimir Prus<br/>
+ © 2001, 2003 Samuel Krempp<br/>
+ © 2001, 2003-2004, 2012 Daryle Walker<br/>
+ © 2001, 2003-2015 Gennadiy Rozental<br/>
+ © 2001, 2003-2015 Raffi Enficiaud<br/>
+ © 2001, 2004 Jeremy G. Siek<br/>
+ © 2001, 2006 Hubert Holin<br/>
+ © 2001-2002 Andrew Lumsdaine<br/>
+ © 2001-2002 Chuck Allison<br/>
+ © 2001-2002 Daniel C. Nuffer<br/>
+ © 2001-2002 Darin Adler<br/>
+ © 2001-2002 Daryle Walker<br/>
+ © 2001-2002 David Abrahams<br/>
+ © 2001-2002 Housemarque Oy<br/>
+ © 2001-2002 Hubert Holin<br/>
+ © 2001-2002 Indiana University<br/>
+ © 2001-2002 Jens Maurer<br/>
+ © 2001-2002 Jeremy G. Siek<br/>
+ © 2001-2002 Joel de Guzman<br/>
+ © 2001-2002 John Maddock<br/>
+ © 2001-2002 Lie-Quan Lee<br/>
+ © 2001-2002 Multi Media Ltd<br/>
+ © 2001-2002 Peter Dimov<br/>
+ © 2001-2002 Stephen Cleary<br/>
+ © 2001-2002, 2004-2006, 2008-2009 Peter Dimov<br/>
+ © 2001-2002, 2006 Peter Dimov<br/>
+ © 2001-2002, 2007, 2014 Peter Dimov<br/>
+ © 2001-2003 Beman Dawes<br/>
+ © 2001-2003 Dan Nuffer<br/>
+ © 2001-2003 Daniel Nuffer<br/>
+ © 2001-2003 David Abrahams<br/>
+ © 2001-2003 Douglas Gregor<br/>
+ © 2001-2003 Hartmut Kaiser<br/>
+ © 2001-2003 Jaakko J�rvi<br/>
+ © 2001-2003 Jens Maurer<br/>
+ © 2001-2003 Jeremy G. Siek<br/>
+ © 2001-2003 Joel de Guzman<br/>
+ © 2001-2003 John Maddock<br/>
+ © 2001-2003 Mac Murrett<br/>
+ © 2001-2003 Multi Media Ltd<br/>
+ © 2001-2003 Peter Dimov<br/>
+ © 2001-2003 Toon Knapen<br/>
+ © 2001-2003 William E. Kempf<br/>
+ © 2001-2004 David Abrahams<br/>
+ © 2001-2004 Douglas Gregor<br/>
+ © 2001-2004 John Maddock<br/>
+ © 2001-2004 Multi Media Ltd<br/>
+ © 2001-2004 Peter Dimov<br/>
+ © 2001-2004, 2006 Ralf W. Grosse-Kunstleve<br/>
+ © 2001-2005 Dan Marsden<br/>
+ © 2001-2005 David Abrahams<br/>
+ © 2001-2005 Gennadiy Rozental<br/>
+ © 2001-2005 Peter Dimov<br/>
+ © 2001-2005, 2007 David Abrahams<br/>
+ © 2001-2005, 2007-2008 Peter Dimov<br/>
+ © 2001-2005, 2008 Peter Dimov<br/>
+ © 2001-2005, 2015 Peter Dimov<br/>
+ © 2001-2006 David Abrahams<br/>
+ © 2001-2006 Douglas Gregor<br/>
+ © 2001-2006 Peter Dimov<br/>
+ © 2001-2006, 2011-2013 Daryle Walker<br/>
+ © 2001-2007 Dan Marsden<br/>
+ © 2001-2007 Hartmut Kaiser<br/>
+ © 2001-2007 Joel de Guzman<br/>
+ © 2001-2008 Hartmut Kaiser<br/>
+ © 2001-2008 John Maddock<br/>
+ © 2001-2008, 2010 Douglas Gregor<br/>
+ © 2001-2008, 2012 Peter Dimov<br/>
+ © 2001-2008, 2013, 2015, 2018 Peter Dimov<br/>
+ © 2001-2009 Daniel Nuffer<br/>
+ © 2001-2009 Hartmut Kaiser<br/>
+ © 2001-2009 Joel de Guzman<br/>
+ © 2001-2010 Hartmut Kaiser<br/>
+ © 2001-2010 Joel de Guzman<br/>
+ © 2001-2010 Thomas Heller<br/>
+ © 2001-2011 Hartmut Kaiser<br/>
+ © 2001-2011 Joel de Guzman<br/>
+ © 2001-2011 Thomas Heller<br/>
+ © 2001-2012 Hartmut Kaiser<br/>
+ © 2001-2012 Joel de Guzman<br/>
+ © 2001-2012, 2014 Thomas Bernard<br/>
+ © 2001-2013 Hartmut Kaiser<br/>
+ © 2001-2013 Joel de Guzman<br/>
+ © 2001-2014 Gennadiy Rozental<br/>
+ © 2001-2014 Joel de Guzman<br/>
+ © 2001-2014 Steven Ross<br/>
+ © 2001-2015 Gennadiy Rozental<br/>
+ © 2001-2015 Hartmut Kaiser<br/>
+ © 2001-2015 Joel de Guzman<br/>
+ © 2001-2017 Joel de Guzman<br/>
+ © 2001-2020 Hartmut Kaiser<br/>
+ © 2001-2022 Peter Dimov<br/>
+ © 2002 Aleksey Gurtovoy<br/>
+ © 2002 Andrei Alexandrescu<br/>
+ © 2002 Beman Dawes<br/>
+ © 2002 Bill Kempf<br/>
+ © 2002 Brad King<br/>
+ © 2002 Craig Henderson<br/>
+ © 2002 Darin Adler<br/>
+ © 2002 David Abrahams<br/>
+ © 2002 David Tonge<br/>
+ © 2002 Douglas Gregor<br/>
+ © 2002 Eric Friedman<br/>
+ © 2002 Guillaume Melquiond<br/>
+ © 2002 Hans Lohninger<br/>
+ © 2002 Hartmut Kaiser<br/>
+ © 2002 Hervé Brönnimann<br/>
+ © 2002 Housemarque Oy<br/>
+ © 2002 Indiana University<br/>
+ © 2002 Itay Maman<br/>
+ © 2002 Jan Langer<br/>
+ © 2002 Jeff Garland<br/>
+ © 2002 Jeff Westfahl<br/>
+ © 2002 Jens Maurer<br/>
+ © 2002 Jeremy G. Siek<br/>
+ © 2002 Joel de Guzman<br/>
+ © 2002 John Maddock<br/>
+ © 2002 Juan Carlos Arevalo-Baeza<br/>
+ © 2002 Lars Gullik Bjønnes<br/>
+ © 2002 Marc Wintermantel<br/>
+ © 2002 Martin Ecker<br/>
+ © 2002 Multi Media Ltd<br/>
+ © 2002 Paul Mensonides<br/>
+ © 2002 Peter Dimov<br/>
+ © 2002 Peter Simons<br/>
+ © 2002 Raghavendra Satish<br/>
+ © 2002 Rani Sharoni<br/>
+ © 2002 Rensselaer Polytechnic Institute<br/>
+ © 2002 Robert Ramey<br/>
+ © 2002 Ronald Garcia<br/>
+ © 2002 Sylvain Pion<br/>
+ © 2002 Takatoshi Kondo<br/>
+ © 2002 Terje Slettebo<br/>
+ © 2002 The Trustees of Indiana University<br/>
+ © 2002 Thomas Witt<br/>
+ © 2002 Vahan Margaryan<br/>
+ © 2002 Vladimir Prus<br/>
+ © 2002, 2004, 2006 Eric Niebler<br/>
+ © 2002, 2004, 2006 Joel de Guzman<br/>
+ © 2002, 2004-2009, 2012 Trustees of Indiana University<br/>
+ © 2002, 2005 Daryle Walker<br/>
+ © 2002, 2005-2007, 2010 Rene Rivera<br/>
+ © 2002, 2006 Beman Dawes<br/>
+ © 2002, 2007, 2014, 2017 Peter Dimov<br/>
+ © 2002, 2008-2009, 2014, 2016 Peter Dimov<br/>
+ © 2002, 2015-2022 Peter Dimov<br/>
+ © 2002, 2020 Peter Dimov<br/>
+ © 2002, 2020 Robert Ramey<br/>
+ © 2002-2003 Aleksey Gurtovoy<br/>
+ © 2002-2003 Beman Dawes<br/>
+ © 2002-2003 Daryle Walker<br/>
+ © 2002-2003 David Abrahams<br/>
+ © 2002-2003 David Moore<br/>
+ © 2002-2003 Eric Friedman<br/>
+ © 2002-2003 Guillaume Melquiond<br/>
+ © 2002-2003 Hartmut Kaiser<br/>
+ © 2002-2003 Hervé Brönnimann<br/>
+ © 2002-2003 Itay Maman<br/>
+ © 2002-2003 Joel de Guzman<br/>
+ © 2002-2003 Joerg Walter<br/>
+ © 2002-2003 Johan Nilsson<br/>
+ © 2002-2003 Juan Carlos Arevalo-Baeza<br/>
+ © 2002-2003 Kresimir Fresl<br/>
+ © 2002-2003 Markus Schoepflin<br/>
+ © 2002-2003 Martin Wille<br/>
+ © 2002-2003 Multi Media Ltd<br/>
+ © 2002-2003 Pavol Droba<br/>
+ © 2002-2003 Peter Dimov<br/>
+ © 2002-2003 Rene Rivera<br/>
+ © 2002-2003 Sylvain Pion<br/>
+ © 2002-2003 The Trustees of Indiana University<br/>
+ © 2002-2003 Thorsten Ottosen<br/>
+ © 2002-2003 Toon Knapen<br/>
+ © 2002-2003 Vladimir Prus<br/>
+ © 2002-2003 William E. Kempf<br/>
+ © 2002-2003, 2005 Guillaume Melquiond<br/>
+ © 2002-2003, 2005, 2011-2012 Paul Mensonides<br/>
+ © 2002-2003, 2005, 2014, 2017-2018, 2021 Peter Dimov<br/>
+ © 2002-2003, 2005, 2016-2018 Rene Rivera<br/>
+ © 2002-2003, 2005-2006 Rene Rivera<br/>
+ © 2002-2003, 2006 Beman Dawes<br/>
+ © 2002-2004 David Abrahams<br/>
+ © 2002-2004 Guillaume Melquiond<br/>
+ © 2002-2004 Hervé Brönnimann<br/>
+ © 2002-2004 Martin Wille<br/>
+ © 2002-2004 Pavel Vozenilek<br/>
+ © 2002-2004 The Trustees of Indiana University<br/>
+ © 2002-2004 Vladimir Prus<br/>
+ © 2002-2004, 2006 Vladimir Prus<br/>
+ © 2002-2004, 2006, 2008 Gennaro Prota<br/>
+ © 2002-2004, 2007 Vladimir Prus<br/>
+ © 2002-2005 Andreas Huber Doenni<br/>
+ © 2002-2005 David Abrahams<br/>
+ © 2002-2005 Thomas Witt<br/>
+ © 2002-2005 Vladimir Prus<br/>
+ © 2002-2005, 2008 Beman Dawes<br/>
+ © 2002-2005, 2009 Beman Dawes<br/>
+ © 2002-2006 Aleksey Gurtovoy<br/>
+ © 2002-2006 CrystalClear Software, Inc<br/>
+ © 2002-2006 Hartmut Kaiser<br/>
+ © 2002-2006 Pavol Droba<br/>
+ © 2002-2006 Rene Rivera<br/>
+ © 2002-2006 Vladimir Prus<br/>
+ © 2002-2006, 2008 Marcin Kalicinski<br/>
+ © 2002-2007 Marcin Kalicinski<br/>
+ © 2002-2007, 2009 Marcin Kalicinski<br/>
+ © 2002-2007, 2010 Rene Rivera<br/>
+ © 2002-2008 Fernando Luis Cacciola Carballal<br/>
+ © 2002-2008 Joaquín M López Muñoz<br/>
+ © 2002-2008 Joaqu�n M Lopez Munoz<br/>
+ © 2002-2008 Robert Ramey<br/>
+ © 2002-2009 Beman Dawes<br/>
+ © 2002-2009 Robert Ramey<br/>
+ © 2002-2009 Takatoshi Kondo<br/>
+ © 2002-2009 Vladimir Prus<br/>
+ © 2002-2009, 2014 Beman Dawes<br/>
+ © 2002-2010 Andreas Huber Doenni<br/>
+ © 2002-2010 Vladimir Prus<br/>
+ © 2002-2010, 2012 The Trustees of Indiana University<br/>
+ © 2002-2010, 2014 Beman Dawes<br/>
+ © 2002-2011 Paul Mensonides<br/>
+ © 2002-2017 Daniel Frey<br/>
+ © 2002-2017 Peter Dimov<br/>
+ © 2002-2017 Rene Rivera<br/>
+ © 2002-2017 Vladimir Prus<br/>
+ © 2002-2018 Peter Dimov<br/>
+ © 2002-2018 Steve M. Robbins &lt;smr@debian.org&gt;<br/>
+ © 2002-2021 Rene Rivera<br/>
+ © 2002-2021 Robert Ramey<br/>
+ © 2002-2022 Christopher Kormanyos<br/>
+ © 2003 Aleksey Gurtovoy<br/>
+ © 2003 Andre Hentz<br/>
+ © 2003 Beman Dawes<br/>
+ © 2003 Bruce Barr<br/>
+ © 2003 Christof Meerwald<br/>
+ © 2003 Christopher Currie<br/>
+ © 2003 Dan Watkins<br/>
+ © 2003 Daniel Frey<br/>
+ © 2003 Daniel Walker<br/>
+ © 2003 David Abrahams<br/>
+ © 2003 Douglas Gregor<br/>
+ © 2003 Eric Friedman<br/>
+ © 2003 Felix E. Klee<br/>
+ © 2003 Fernando Luis Cacciola Carballal<br/>
+ © 2003 Gennaro Prota<br/>
+ © 2003 Giovanni Bajo<br/>
+ © 2003 Gottfried Ganßauge<br/>
+ © 2003 Guillaume Melquiond<br/>
+ © 2003 Gunter Winkler<br/>
+ © 2003 Gustavo Guerra<br/>
+ © 2003 Hartmut Kaiser<br/>
+ © 2003 Howard Hinnant<br/>
+ © 2003 Institute of Transport, Railway Construction and Operation, University of Hanover, Germany<br/>
+ © 2003 Jaap Suter<br/>
+ © 2003 Jens Maurer<br/>
+ © 2003 Jeremy G. Siek<br/>
+ © 2003 Joel de Guzman<br/>
+ © 2003 Joerg Walter<br/>
+ © 2003 John Maddock<br/>
+ © 2003 Jonathan Turkanis<br/>
+ © 2003 Jonathan de Halleux<br/>
+ © 2003 Martin Wille<br/>
+ © 2003 Michael Stevens<br/>
+ © 2003 Nikolay Mladenov<br/>
+ © 2003 Paul Lin<br/>
+ © 2003 Paul Mensonides<br/>
+ © 2003 Pavel Baranov<br/>
+ © 2003 Pedro Ferreira<br/>
+ © 2003 Rational Discovery LLC<br/>
+ © 2003 Rene Rivera<br/>
+ © 2003 Roland Richter<br/>
+ © 2003 Sam Nabialek<br/>
+ © 2003 Synge Todo<br/>
+ © 2003 Thomas Becker<br/>
+ © 2003 Thomas Witt<br/>
+ © 2003 Toon Knapen<br/>
+ © 2003 Vaclav Vesely<br/>
+ © 2003 Vesa Karvonen<br/>
+ © 2003 Vladimir Prus<br/>
+ © 2003, 2005 David Abrahams<br/>
+ © 2003, 2005 Douglas Gregor<br/>
+ © 2003, 2005-2006 Daniel Wallin<br/>
+ © 2003, 2005-2006 David Abrahams<br/>
+ © 2003, 2005-2006, 2010 Daniel Wallin<br/>
+ © 2003, 2005-2007 Rene Rivera<br/>
+ © 2003, 2006 Gottfried Ganßauge<br/>
+ © 2003, 2010 Vladimir Prus<br/>
+ © 2003-2004 Aleksey Gurtovoy<br/>
+ © 2003-2004 David Abrahams<br/>
+ © 2003-2004 Douglas Gregor<br/>
+ © 2003-2004 Gennaro Prota<br/>
+ © 2003-2004 Jaakko Järvi<br/>
+ © 2003-2004 Jaakko J�rvi<br/>
+ © 2003-2004 Jeremy B. Maitin-Shepard<br/>
+ © 2003-2004 Martin Wille<br/>
+ © 2003-2004 Neil Groves<br/>
+ © 2003-2004 Pavel Vozenilek<br/>
+ © 2003-2004 Pavol Droba<br/>
+ © 2003-2004 Robert Ramey<br/>
+ © 2003-2004 Thorsten Ottosen<br/>
+ © 2003-2004, 2006 Vladimir Prus<br/>
+ © 2003-2004, 2007, 2009-2011, 2014 Neil Groves<br/>
+ © 2003-2004, 2008 Gennaro Prota<br/>
+ © 2003-2005 Douglas Gregor<br/>
+ © 2003-2005 Larry Evans<br/>
+ © 2003-2005 Rani Sharoni<br/>
+ © 2003-2005 Thorsten Ottosen<br/>
+ © 2003-2005 Vladimir Prus<br/>
+ © 2003-2006 Gennaro Prota<br/>
+ © 2003-2006 Joel de Guzman<br/>
+ © 2003-2006 Vladimir Prus<br/>
+ © 2003-2006, 2008 Gennaro Prota<br/>
+ © 2003-2006, 2010 David Abrahams<br/>
+ © 2003-2007 John Maddock<br/>
+ © 2003-2007 Jonathan Turkanis<br/>
+ © 2003-2008 Fernando Luis Cacciola Carballal<br/>
+ © 2003-2008 Jan Gaspar<br/>
+ © 2003-2008 Matthias Christian Schabel<br/>
+ © 2003-2009 Jan Gaspar<br/>
+ © 2003-2009 Matthias Christian Schabel<br/>
+ © 2003-2009 Thorsten Ottosen<br/>
+ © 2003-2010 Thorsten Ottosen<br/>
+ © 2003-2010, 2014 Neil Groves<br/>
+ © 2003-2011 LASMEA UMR 6602 CNRS/Univ. Clermont II<br/>
+ © 2003-2013 Christopher M. Kohlhoff<br/>
+ © 2003-2015 Joaquin M Lopez Munoz<br/>
+ © 2003-2020 Joaqu�n M L�pez Mu�oz<br/>
+ © 2003-2021 Joaquín M López Muñoz<br/>
+ © 2003-2022 Christopher M. Kohlhoff<br/>
+ © 2003-2022 Joaquín M López Muñoz<br/>
+ © 2003-2022 Joaqu�n M Lopez Munoz<br/>
+ © 2004 Aaron W. LaFramboise<br/>
+ © 2004 Aleksey Gurtovoy<br/>
+ © 2004 Alexander Nasonov<br/>
+ © 2004 Angus Leeming<br/>
+ © 2004 Bertolt Mildner<br/>
+ © 2004 Brian Ravnsgaard Riis<br/>
+ © 2004 Christoph Ludwig<br/>
+ © 2004 Daniel Wallin<br/>
+ © 2004 David Abrahams<br/>
+ © 2004 Douglas Gregor<br/>
+ © 2004 Eric Niebler<br/>
+ © 2004 Gerald I. Evenden<br/>
+ © 2004 Howard Hinnant<br/>
+ © 2004 Jeremiah Willcock<br/>
+ © 2004 Jeremy G. Siek<br/>
+ © 2004 Jeremy Siek<br/>
+ © 2004 Joel de Guzman<br/>
+ © 2004 Joel de Guzman    http://spirit.sourceforge.net/<br/>
+ © 2004 John Maddock<br/>
+ © 2004 Jonathan Brandmeyer<br/>
+ © 2004 Jonathan Graehl<br/>
+ © 2004 Jonathan Turkanis<br/>
+ © 2004 João Abecasis<br/>
+ © 2004 Kristopher Beevers<br/>
+ © 2004 Martin Ecker<br/>
+ © 2004 MetaCommunications, Inc.<br/>
+ © 2004 Michael Glassford<br/>
+ © 2004 Pavel Vozenilek<br/>
+ © 2004 Ralf Mattethat<br/>
+ © 2004 Rani Sharoni<br/>
+ © 2004 Reece H. Dunn<br/>
+ © 2004 Rene Rivera<br/>
+ © 2004 Robert Ramey<br/>
+ © 2004 Stefan Slapeta<br/>
+ © 2004 The Trustees of Indiana University<br/>
+ © 2004 Toon Knapen<br/>
+ © 2004 Vladimir Prus<br/>
+ © 2004 Vyacheslav E. Andrejev<br/>
+ © 2004, 2006 Douglas Gregor<br/>
+ © 2004, 2006 Michael Stevens<br/>
+ © 2004, 2007 Joel de Guzman<br/>
+ © 2004, 2007 Roland Schwarz<br/>
+ © 2004, 2009 The Trustees of Indiana University<br/>
+ © 2004, 2009-2010 Chris Hoeppler<br/>
+ © 2004, 2013, 2017-2019 Cromwell D. Enage<br/>
+ © 2004-2005 Eric Niebler<br/>
+ © 2004-2005 Jonathan Turkanis<br/>
+ © 2004-2005 Markus Schoepflin<br/>
+ © 2004-2005, 2010-2011, 2014 Eric Niebler<br/>
+ © 2004-2006 Arkadiy Vertleyb<br/>
+ © 2004-2006 David Abrahams<br/>
+ © 2004-2006 João Abecasis<br/>
+ © 2004-2006 Olaf Krzikalla<br/>
+ © 2004-2006 Peder Holt<br/>
+ © 2004-2006 Ralf W. Grosse-Kunstleve<br/>
+ © 2004-2006 Rene Rivera<br/>
+ © 2004-2006 The Trustees of Indiana University<br/>
+ © 2004-2006, 2009 Trustees of Indiana University<br/>
+ © 2004-2007 Daniel Wallin<br/>
+ © 2004-2007 Jonathan Turkanis<br/>
+ © 2004-2008 Domenico Andreoli &lt;cavok@debian.org&gt;<br/>
+ © 2004-2008 Rene Nyffenegger<br/>
+ © 2004-2008 The Trustees of Indiana University<br/>
+ © 2004-2009 Martin Ecker<br/>
+ © 2004-2009 Robert Ramey<br/>
+ © 2004-2009 Takatoshi Kondo<br/>
+ © 2004-2010 Gunter Winkler<br/>
+ © 2004-2011 David Bellot<br/>
+ © 2004-2011 Michael Stevens<br/>
+ © 2004-2012 Ion Gaztañaga<br/>
+ © 2004-2012 Ion Gazta�aga<br/>
+ © 2004-2012, 2014 Eric Niebler<br/>
+ © 2004-2021 Pavel Vozenilek<br/>
+ © 2004-2022 Ion Gaztañaga<br/>
+ © 2004-2022 Ion Gazta�aga<br/>
+ © 2005 Aleksey Gurtovoy<br/>
+ © 2005 Alexey Pakhunov<br/>
+ © 2005 Alo Sarv<br/>
+ © 2005 Arkadiy Vertleyb<br/>
+ © 2005 Ben Hutchings<br/>
+ © 2005 Christopher Diggins<br/>
+ © 2005 Craig Rodrigues<br/>
+ © 2005 Dan Marsden<br/>
+ © 2005 Daniel Egloff<br/>
+ © 2005 Daniel James<br/>
+ © 2005 Daniel K. O.<br/>
+ © 2005 Daniel Wallin<br/>
+ © 2005 David Abrahams<br/>
+ © 2005 Douglas Gregor<br/>
+ © 2005 Eric Niebler<br/>
+ © 2005 Felix Höfling<br/>
+ © 2005 Guillaume Melquiond<br/>
+ © 2005 Hartmut Kaiser<br/>
+ © 2005 Igor Chesnokov<br/>
+ © 2005 Jim Douglas<br/>
+ © 2005 Joel de Guzman<br/>
+ © 2005 John Maddock<br/>
+ © 2005 Jordan DeLong<br/>
+ © 2005 João Abecasis<br/>
+ © 2005 Keith MacDonald<br/>
+ © 2005 Kevlin Henney<br/>
+ © 2005 Markus Schoepflin<br/>
+ © 2005 Matthias Troyer<br/>
+ © 2005 Michael Gauckler<br/>
+ © 2005 Pablo Aguilar<br/>
+ © 2005 Peder Holt<br/>
+ © 2005 Reece H. Dunn<br/>
+ © 2005 Rene Rivera<br/>
+ © 2005 Robert Ramey<br/>
+ © 2005 Stefan Arentz<br/>
+ © 2005 Terje Sletteb<br/>
+ © 2005 Thomas Guest<br/>
+ © 2005 Thorsten Ottosen<br/>
+ © 2005 Toon Knapen<br/>
+ © 2005 Vladimir Prus<br/>
+ © 2005 Voipster<br/>
+ © 2005, 2007 Matthias Troyer<br/>
+ © 2005, 2007 Rene Rivera<br/>
+ © 2005, 2007-2008 Aaron Windsor<br/>
+ © 2005, 2008 Eric Niebler<br/>
+ © 2005, 2008-2009, 2014, 2016-2019 Peter Dimov<br/>
+ © 2005, 2009 Carl Barron<br/>
+ © 2005, 2009 Troy D. Straszheim<br/>
+ © 2005, 2013-2022 Niall Douglas<br/>
+ © 2005, 2018 Rene Rivera<br/>
+ © 2005-2006 Dan Marsden<br/>
+ © 2005-2006 Daniel Egloff<br/>
+ © 2005-2006 Daniel Wallin<br/>
+ © 2005-2006 Danny Havenith<br/>
+ © 2005-2006 David Abrahams<br/>
+ © 2005-2006 Douglas Gregor<br/>
+ © 2005-2006 FILL SOMETHING HERE<br/>
+ © 2005-2006 Ion Gaztañaga<br/>
+ © 2005-2006 João Abecasis<br/>
+ © 2005-2006 Michael Drexl<br/>
+ © 2005-2006 Olivier Gygi<br/>
+ © 2005-2006 Peter Dimov<br/>
+ © 2005-2006 Rene Rivera<br/>
+ © 2005-2006 Shunsuke Sogame<br/>
+ © 2005-2006 The Trustees of Indiana University<br/>
+ © 2005-2006 Trustees of Indiana University<br/>
+ © 2005-2006, 2013-2014, 2018 Alain Miniussi<br/>
+ © 2005-2006, 2017 Peter Dimov<br/>
+ © 2005-2007 Adobe Systems Incorporated<br/>
+ © 2005-2007 Anthony Williams<br/>
+ © 2005-2007 Dan Marsden<br/>
+ © 2005-2007 Douglas Gregor<br/>
+ © 2005-2007 Joel de Guzman<br/>
+ © 2005-2007 Jonathan Turkanis<br/>
+ © 2005-2007 Mat Marcus<br/>
+ © 2005-2007 Matthew Calabrese<br/>
+ © 2005-2007 Peder Holt<br/>
+ © 2005-2007, 2009 Alexander Nasonov<br/>
+ © 2005-2007, 2010 Peder Holt<br/>
+ © 2005-2007, 2011, 2016, 2018 Stefan Seefeld<br/>
+ © 2005-2008 Adobe Systems Incorporated<br/>
+ © 2005-2008 Anthony Williams<br/>
+ © 2005-2008 Daniel James<br/>
+ © 2005-2008 Hartmut Kaiser<br/>
+ © 2005-2008 John Maddock<br/>
+ © 2005-2008 Matthias Troyer<br/>
+ © 2005-2008 Redshift Software, Inc<br/>
+ © 2005-2009 Jong Soo Park<br/>
+ © 2005-2010 Hartmut Kaiser<br/>
+ © 2005-2010 Joel de Guzman<br/>
+ © 2005-2011 Daniel James<br/>
+ © 2005-2012 Anthony Williams<br/>
+ © 2005-2012 Ion Gaztañaga<br/>
+ © 2005-2012 Ion Gazta�aga<br/>
+ © 2005-2012 Juergen Hunold<br/>
+ © 2005-2012, 2014 Ion Gaztañaga<br/>
+ © 2005-2012, 2014 Ion Gazta�aga<br/>
+ © 2005-2013 Ion Gaztañaga<br/>
+ © 2005-2013 Ion Gazta�aga<br/>
+ © 2005-2014 Daniel James<br/>
+ © 2005-2015 Ion Gaztañaga<br/>
+ © 2005-2015 Ion Gazta�aga<br/>
+ © 2005-2016 Daniel James<br/>
+ © 2005-2018 Daniel James<br/>
+ © 2005-2018 John Maddock<br/>
+ © 2005-2021 John Maddock<br/>
+ © 2005-2022 Christopher M. Kohlhoff<br/>
+ © 2006 2015 John Maddock<br/>
+ © 2006 Alexander Nasonov<br/>
+ © 2006 Alisdair Meredith<br/>
+ © 2006 Arjan Knepper<br/>
+ © 2006 Arkadiy Vertleyb<br/>
+ © 2006 Bojan Resnik<br/>
+ © 2006 Boris Gubenko<br/>
+ © 2006 Dan Marsden<br/>
+ © 2006 Daniel Walker<br/>
+ © 2006 Daniel Wallin<br/>
+ © 2006 David Abrahams<br/>
+ © 2006 Eric Niebler<br/>
+ © 2006 Gennaro Prota<br/>
+ © 2006 Ilya Sokolov<br/>
+ © 2006 Jeremy G. Siek<br/>
+ © 2006 Joel de Guzman<br/>
+ © 2006 Johan Rade<br/>
+ © 2006 John Maddock<br/>
+ © 2006 Juergen Hunold<br/>
+ © 2006 Michael van der Westhuizen<br/>
+ © 2006 Olivier Gygi<br/>
+ © 2006 Paul A. Bristow<br/>
+ © 2006 Paul A. Bristow 2011<br/>
+ © 2006 Peter Dimov<br/>
+ © 2006 Piotr Wyderski<br/>
+ © 2006 Rene Ferdinand Rivera Morell<br/>
+ © 2006 Rene Rivera<br/>
+ © 2006 Roland Schwarz<br/>
+ © 2006 Stephan Diederich<br/>
+ © 2006 Stephen Nutt<br/>
+ © 2006 Steven Watanabe<br/>
+ © 2006 The Trustees of Indiana University<br/>
+ © 2006 Thorsten Ottosen<br/>
+ © 2006 Tiago de Paula Peixoto<br/>
+ © 2006 Tobias Schwinger<br/>
+ © 2006 Tomas Puverle<br/>
+ © 2006 Trustees of Indiana University<br/>
+ © 2006 Vladimir Prus<br/>
+ © 2006 Xiaogang Zhang<br/>
+ © 2006, 2008 Beman Dawes<br/>
+ © 2006, 2008 John Maddock<br/>
+ © 2006, 2008, 2011 Johan Rade<br/>
+ © 2006, 2008, 2011 John Maddock<br/>
+ © 2006, 2008, 2011 Paul A. Bristow<br/>
+ © 2006, 2009 Beman Dawes<br/>
+ © 2006, 2009, 2014 Beman Dawes<br/>
+ © 2006, 2011 Johan Rade<br/>
+ © 2006, 2012, 2017 Paul A. Bristow<br/>
+ © 2006, 2013 Christopher Kormanyos<br/>
+ © 2006, 2013 John Maddock<br/>
+ © 2006, 2013 Paul A. Bristow<br/>
+ © 2006, 2013 Xiaogang Zhang<br/>
+ © 2006, 2017 John Maddock<br/>
+ © 2006-2007 Beman Dawes<br/>
+ © 2006-2007 Boris Gubenko<br/>
+ © 2006-2007 Dan Marsden<br/>
+ © 2006-2007 Daryle Walker<br/>
+ © 2006-2007 Douglas Gregor<br/>
+ © 2006-2007 Hubert Holin<br/>
+ © 2006-2007 John Maddock<br/>
+ © 2006-2007 Julio M. Merino Vidal<br/>
+ © 2006-2007 Matias Capeletto<br/>
+ © 2006-2007 Noel Belcourt<br/>
+ © 2006-2007 Paul A. Bristow<br/>
+ © 2006-2007 Roland Schwarz<br/>
+ © 2006-2007 Tobias Schwinger<br/>
+ © 2006-2007, 2009-2010 Andy Tompkins<br/>
+ © 2006-2007, 2013-2020 John Maddock<br/>
+ © 2006-2007, 2016-2022 Rene Rivera<br/>
+ © 2006-2008 Johan Rade<br/>
+ © 2006-2008 Neil Groves<br/>
+ © 2006-2008 Thorsten Ottosen<br/>
+ © 2006-2008 Tobias Schwinger<br/>
+ © 2006-2008, 2010-2019 Paul A. Bristow<br/>
+ © 2006-2009 Andrey Parfenov<br/>
+ © 2006-2009 Dmitry Bufistov<br/>
+ © 2006-2009 Emil Dotchevski<br/>
+ © 2006-2009 Reverge Studios, Inc<br/>
+ © 2006-2009, 2012 Alexander Nasonov<br/>
+ © 2006-2009, 2018-2022 Emil Dotchevski<br/>
+ © 2006-2009, 2018-2022 Reverge Studios, Inc<br/>
+ © 2006-2010 Alexander Nasonov<br/>
+ © 2006-2010 Anthony Williams<br/>
+ © 2006-2010 Paul A. Bristow<br/>
+ © 2006-2011 Jens Maurer<br/>
+ © 2006-2012 Ion Gaztañaga<br/>
+ © 2006-2012 Ion Gazta�aga<br/>
+ © 2006-2012, 2015-2016 Juergen Hunold<br/>
+ © 2006-2013, 2022 Joaquín M López Muñoz<br/>
+ © 2006-2013, 2022 Joaqu�n M Lopez Munoz<br/>
+ © 2006-2014 Ion Gaztañaga<br/>
+ © 2006-2014 Ion Gazta�aga<br/>
+ © 2006-2015 Ion Gaztañaga<br/>
+ © 2006-2015 Ion Gazta�aga<br/>
+ © 2006-2018 Paul A. Bristow<br/>
+ © 2006-2021 Ion Gaztañaga<br/>
+ © 2006-2021 Ion Gazta�aga<br/>
+ © 2006-2022 Emil Dotchevski<br/>
+ © 2006-2022 Ion Gaztañaga<br/>
+ © 2006-2022 Ion Gazta�aga<br/>
+ © 2006-2022 René Ferdinand Rivera Morell<br/>
+ © 2006-2022 Reverge Studios, Inc<br/>
+ © 2007 Alexandre Courpron<br/>
+ © 2007 Alexey Baskakov<br/>
+ © 2007 Andreas Kloeckner<br/>
+ © 2007 Andy Tompkins<br/>
+ © 2007 Anthony Williams<br/>
+ © 2007 Baruch Zilber<br/>
+ © 2007 Bjorn Roald<br/>
+ © 2007 Boris Gubenko<br/>
+ © 2007 Christopher M. Kohlhoff<br/>
+ © 2007 CodeRage<br/>
+ © 2007 Dan Marsden<br/>
+ © 2007 Daniel Walker<br/>
+ © 2007 David Deakins<br/>
+ © 2007 David Gleich<br/>
+ © 2007 Douglas Gregor<br/>
+ © 2007 Emil Dotchevski<br/>
+ © 2007 Frank Birbacher<br/>
+ © 2007 Frank Mori Hess<br/>
+ © 2007 Hartmut Kaiser<br/>
+ © 2007 Joel de Guzman<br/>
+ © 2007 John Maddock<br/>
+ © 2007 Markus Schoepflin<br/>
+ © 2007 Nikolay Mladenov<br/>
+ © 2007 Noel Belcourt<br/>
+ © 2007 Robert Ramey<br/>
+ © 2007 Roland Schwarz<br/>
+ © 2007 Sebastian Ramacher<br/>
+ © 2007 Stanford University<br/>
+ © 2007 Timmo Stange<br/>
+ © 2007 Tobias Schwinger<br/>
+ © 2007 University of Karlsruhe<br/>
+ © 2007, 2009 Paul A. Bristow<br/>
+ © 2007, 2010 Andy Tompkins<br/>
+ © 2007, 2012-2013 Christian Henning<br/>
+ © 2007, 2013 John Maddock<br/>
+ © 2007, 2013-2014 Paul A. Bristow<br/>
+ © 2007-2008 Anthony Williams<br/>
+ © 2007-2008 CodeRage, LLC<br/>
+ © 2007-2008 Dario Senic<br/>
+ © 2007-2008 David Abrahams<br/>
+ © 2007-2008 David Jenkins<br/>
+ © 2007-2008 Eric Niebler<br/>
+ © 2007-2008 Hartmut Kaiser<br/>
+ © 2007-2008 Ion Gaztañaga<br/>
+ © 2007-2008 Ion Gazta�aga<br/>
+ © 2007-2008 Joseph Gauterin<br/>
+ © 2007-2008 Jurko Gospodnetic<br/>
+ © 2007-2008 Michael Stevens<br/>
+ © 2007-2008 Niels Dekker<br/>
+ © 2007-2008 Peter Dimov<br/>
+ © 2007-2008 Steven Watanabe<br/>
+ © 2007-2008 Tobias Schwinger<br/>
+ © 2007-2008 Vladimir Prus<br/>
+ © 2007-2009 Anthony Williams<br/>
+ © 2007-2009 Ben Hanson<br/>
+ © 2007-2009 Frank Mori Hess<br/>
+ © 2007-2010 Andrew Sutton<br/>
+ © 2007-2010 Anthony Williams<br/>
+ © 2007-2010 Hartmut Kaiser<br/>
+ © 2007-2010 Rene Rivera<br/>
+ © 2007-2010 Steven Watanabe<br/>
+ © 2007-2010, 2012 Howard Hinnant<br/>
+ © 2007-2010, 2012-2013 Christian Henning<br/>
+ © 2007-2010, 2014 Howard Hinnant<br/>
+ © 2007-2010, 2019 Frank Mori Hess<br/>
+ © 2007-2011 Andy Tompkins<br/>
+ © 2007-2011 Hartmut Kaiser<br/>
+ © 2007-2012 Andreas Pokorny<br/>
+ © 2007-2012 Barend Gehrels<br/>
+ © 2007-2012 Christian Henning<br/>
+ © 2007-2012 Joachim Faulhaber<br/>
+ © 2007-2012 Lubomir Bourdev<br/>
+ © 2007-2013, 2015-2017 Ion Gaztañaga<br/>
+ © 2007-2013, 2015-2017 Ion Gazta�aga<br/>
+ © 2007-2014 Ion Gaztañaga<br/>
+ © 2007-2014 Ion Gazta�aga<br/>
+ © 2007-2014, 2017-2018 Marshall Clow<br/>
+ © 2007-2015 Andrey Semashev<br/>
+ © 2007-2015 Barend Gehrels<br/>
+ © 2007-2016 Barend Gehrels<br/>
+ © 2007-2017 Barend Gehrels<br/>
+ © 2007-2017 Rene Rivera<br/>
+ © 2007-2018 Steven Watanabe<br/>
+ © 2007-2019 Barend Gehrels<br/>
+ © 2007-2021 Barend Gehrels<br/>
+ © 2007-2021 Ion Gaztañaga<br/>
+ © 2007-2021 Ion Gazta�aga<br/>
+ © 2007-2022 Andrey Semashev<br/>
+ © 2007-2022 Barend Gehrels<br/>
+ © 2008 Beman Dawes<br/>
+ © 2008 Christophe Henry<br/>
+ © 2008 CodeRage, LLC<br/>
+ © 2008 Dan Marsden<br/>
+ © 2008 Eduardo Gurgel<br/>
+ © 2008 Eric Niebler<br/>
+ © 2008 Federico J. Fernandez<br/>
+ © 2008 Francois Barel<br/>
+ © 2008 Frank Mori Hess<br/>
+ © 2008 Gautam Sewani<br/>
+ © 2008 Hailin Jin<br/>
+ © 2008 Hartmut Kaiser<br/>
+ © 2008 Howard Hinnant<br/>
+ © 2008 Ilya Sokolov<br/>
+ © 2008 Intel Corporation<br/>
+ © 2008 John Maddock<br/>
+ © 2008 Jorge Lodos<br/>
+ © 2008 Joseph Gauterin<br/>
+ © 2008 Jurko Gospodnetic<br/>
+ © 2008 Lubomir Bourdev<br/>
+ © 2008 Matyas W Egyhazy<br/>
+ © 2008 Michael Marcin<br/>
+ © 2008 Milan Svoboda<br/>
+ © 2008 N. Musatti<br/>
+ © 2008 Rene Rivera<br/>
+ © 2008 Rep Invariant Systems, Inc.<br/>
+ © 2008 Robert Ramey<br/>
+ © 2008 Roelof Naude<br/>
+ © 2008 Runar Undheim<br/>
+ © 2008 Vladimir Prus<br/>
+ © 2008, 2010 Intel Corporation<br/>
+ © 2008, 2010-2011, 2017 Christophe Henry<br/>
+ © 2008, 2012 Jurko Gospodnetic<br/>
+ © 2008, 2014 Peter Dimov<br/>
+ © 2008, 2017-2019 James E. King III<br/>
+ © 2008-2009 Ben Hanson<br/>
+ © 2008-2009 Frank Mori Hess<br/>
+ © 2008-2009 John Maddock<br/>
+ © 2008-2009 Niels Dekker<br/>
+ © 2008-2009 Thijs van den Berg<br/>
+ © 2008-2009, 2014 Paul A. Bristow<br/>
+ © 2008-2009, 2016 Cory Nelson<br/>
+ © 2008-2009, 2016 Tim Blechmann<br/>
+ © 2008-2010 Gordon Woodhull<br/>
+ © 2008-2010 Joseph Gauterin<br/>
+ © 2008-2010 Niels Dekker<br/>
+ © 2008-2011 Anthony Williams<br/>
+ © 2008-2011 Hartmut Kaiser<br/>
+ © 2008-2012 Barend Gehrels<br/>
+ © 2008-2012 Boris Schaeling<br/>
+ © 2008-2012 Bruno Lalande<br/>
+ © 2008-2012 Daniel Walker<br/>
+ © 2008-2012 Eric Niebler<br/>
+ © 2008-2012 Michel Morin<br/>
+ © 2008-2012 Simonson Lucanus<br/>
+ © 2008-2013 Roland Schwarz<br/>
+ © 2008-2015 Barend Gehrels<br/>
+ © 2008-2015 Bruno Lalande<br/>
+ © 2008-2015 Rene Rivera<br/>
+ © 2008-2016 Bruno Lalande<br/>
+ © 2008-2016 Tim Blechmann<br/>
+ © 2008-2017 Bruno Lalande<br/>
+ © 2008-2017 Charles Karney<br/>
+ © 2008-2018 Oliver Kowalke<br/>
+ © 2008-2018 Vicente J. Botet Escriba<br/>
+ © 2008-2019 Bruno Lalande<br/>
+ © 2008-2019 Kostas Savvidis<br/>
+ © 2008-2019 Lorenzo Caminiti<br/>
+ © 2008-2019 Rene Rivera<br/>
+ © 2008-2021 Bruno Lalande<br/>
+ © 2008-2022 Emil Dotchevski<br/>
+ © 2008-2022 Reverge Studios, Inc<br/>
+ © 2009 Andreas Haberstroh<br/>
+ © 2009 Andrew Sutton<br/>
+ © 2009 Andrey Semashev<br/>
+ © 2009 Arno Schoedl<br/>
+ © 2009 ArtVPS Ltd<br/>
+ © 2009 Beman Dawes<br/>
+ © 2009 Brian Ravnsgaard<br/>
+ © 2009 Carl Barron<br/>
+ © 2009 Chris Hoeppler<br/>
+ © 2009 Daniel Frey<br/>
+ © 2009 Daniel James<br/>
+ © 2009 Dean Michael Berris<br/>
+ © 2009 Dmitry Bufistov<br/>
+ © 2009 Dustin Spicuzza<br/>
+ © 2009 Edward Grace<br/>
+ © 2009 Eric Bose-Wolf<br/>
+ © 2009 Eric Moyer<br/>
+ © 2009 Erik Bryan<br/>
+ © 2009 Francois Barel<br/>
+ © 2009 Frank Mori Hess<br/>
+ © 2009 Gunter Winkler<br/>
+ © 2009 Hartmut Kaiser<br/>
+ © 2009 Inc<br/>
+ © 2009 Ion Gaztañaga<br/>
+ © 2009 Ion Gazta�aga<br/>
+ © 2009 Jean-Francois Ostiguy<br/>
+ © 2009 Jesse Williamson<br/>
+ © 2009 Joel de Guzman<br/>
+ © 2009 John Maddock<br/>
+ © 2009 Kenneth Riddile<br/>
+ © 2009 Mathias Gaunard<br/>
+ © 2009 Matthias Vallentin<br/>
+ © 2009 Nasos Iliopoulos<br/>
+ © 2009 Neil Groves<br/>
+ © 2009 Oliver Kowalke<br/>
+ © 2009 Pablo Halpern<br/>
+ © 2009 Pavel Baranov<br/>
+ © 2009 Phil Endecott<br/>
+ © 2009 Robert Ramey<br/>
+ © 2009 Ronald Garcia<br/>
+ © 2009 Sascha Ochsenknecht<br/>
+ © 2009 Spirent Communications<br/>
+ © 2009 Steven Watanabe<br/>
+ © 2009 The Trustees of Indiana University<br/>
+ © 2009 Tor Brede Vekterli<br/>
+ © 2009 Trustees of Indiana University<br/>
+ © 2009 Vicente J. Botet Escriba<br/>
+ © 2009 Yuriy Krasnoschek<br/>
+ © 2009, 2011 Helge Bahmann<br/>
+ © 2009, 2013, 2015 Sebastian Redl<br/>
+ © 2009-2010 Christopher Schmidt<br/>
+ © 2009-2010 Datasim Education BV<br/>
+ © 2009-2010 Hartmut Kaiser<br/>
+ © 2009-2010 Vicente J. Botet Escriba<br/>
+ © 2009-2010, 2013, 2015 Sebastian Redl<br/>
+ © 2009-2011 Artyom Beilis<br/>
+ © 2009-2011 Christopher Schmidt<br/>
+ © 2009-2011 David Bellot<br/>
+ © 2009-2011 Frederic Bron<br/>
+ © 2009-2011 Gunter Winkler<br/>
+ © 2009-2011 Helge Bahmann<br/>
+ © 2009-2011 LRI UMR 8623 CNRS/Univ Paris Sud XI<br/>
+ © 2009-2011 Robert Stewart<br/>
+ © 2009-2011 Roman Perepelitsa<br/>
+ © 2009-2011 Steven Watanabe<br/>
+ © 2009-2011 Vicente J. Botet Escriba<br/>
+ © 2009-2012 David Abrahams<br/>
+ © 2009-2012 Mateusz Loskot<br/>
+ © 2009-2012 Vicente J. Botet Escriba<br/>
+ © 2009-2012, 2014 Marco Guazzone<br/>
+ © 2009-2012, 2015 Artyom Beilis<br/>
+ © 2009-2013 Ion Gaztañaga<br/>
+ © 2009-2013 Ion Gazta�aga<br/>
+ © 2009-2013 Karsten Ahnert<br/>
+ © 2009-2013 Mateusz Loskot<br/>
+ © 2009-2013, 2017-2022 Mateusz Loskot<br/>
+ © 2009-2014 Barend Gehrels<br/>
+ © 2009-2014 Ion Gaztañaga<br/>
+ © 2009-2014 Ion Gazta�aga<br/>
+ © 2009-2014 Neil Groves<br/>
+ © 2009-2015 Barend Gehrels<br/>
+ © 2009-2015 Bruno Lalande<br/>
+ © 2009-2015 Charles Karney<br/>
+ © 2009-2015 Mario Mulansky<br/>
+ © 2009-2015 Mateusz Loskot<br/>
+ © 2009-2015, 2018 Artyom Beilis<br/>
+ © 2009-2016 Karsten Ahnert<br/>
+ © 2009-2016 Mario Mulansky<br/>
+ © 2009-2016 Mateusz Loskot<br/>
+ © 2009-2017 Mateusz Loskot<br/>
+ © 2009-2018 Mateusz Loskot<br/>
+ © 2009-2018 Vicente J. Botet Escriba<br/>
+ © 2009-2018, 2021 Abel Sinkovics<br/>
+ © 2009-2020 Ion Gazta�aga<br/>
+ © 2009-2021 Adam Wulkiewicz<br/>
+ © 2009-2021 Mateusz Loskot<br/>
+ © 2009-2022 Mateusz Loskot<br/>
+ © 2009-2022 Vladimir Batov<br/>
+ © 2010 2011 Simon West<br/>
+ © 2010 Alfredo Correa<br/>
+ © 2010 Andreas Huber Doenni<br/>
+ © 2010 Artyom Beilis<br/>
+ © 2010 Athanasios Iliopoulos<br/>
+ © 2010 Beman Dawes<br/>
+ © 2010 Botet Escriba<br/>
+ © 2010 Bryce Lelbach<br/>
+ © 2010 Carl Philipp Reh<br/>
+ © 2010 Christian Henning<br/>
+ © 2010 Christophe Henry<br/>
+ © 2010 Christopher Schmidt<br/>
+ © 2010 Daniel James<br/>
+ © 2010 Daniel Trebbien<br/>
+ © 2010 Daniel Wallin<br/>
+ © 2010 Dean Michael Berris<br/>
+ © 2010 Eric Jourdanneau<br/>
+ © 2010 Eric Niebler<br/>
+ © 2010 Fabien Castan<br/>
+ © 2010 Felipe Tanus<br/>
+ © 2010 Gaetano Mendola<br/>
+ © 2010 Georg Fritzsche<br/>
+ © 2010 Gevorg Voskanyan<br/>
+ © 2010 Gordon Woodhull<br/>
+ © 2010 Hartmut Kaiser<br/>
+ © 2010 Head Geek<br/>
+ © 2010 Howard Hinnant<br/>
+ © 2010 Ignacy Gawedzki<br/>
+ © 2010 Igor R (http://thread.gmane.org/gmane.comp.lib.boost.user/62985)<br/>
+ © 2010 Ilya Murav'jov<br/>
+ © 2010 Jeffrey Hellrung<br/>
+ © 2010 Jeroen Habraken<br/>
+ © 2010 Joel Falcou<br/>
+ © 2010 Joel de Guzman<br/>
+ © 2010 John Maddock<br/>
+ © 2010 Josh Wilson<br/>
+ © 2010 Just Software Solutions Ltd<br/>
+ © 2010 Kenneth Riddile<br/>
+ © 2010 Larry Evans<br/>
+ © 2010 Lars Kielhorn<br/>
+ © 2010 Mathias Gaunard<br/>
+ © 2010 Matthias Walter<br/>
+ © 2010 Nicolas Lelong<br/>
+ © 2010 Niels Dekker<br/>
+ © 2010 Nuovation System Designs, LLC<br/>
+ © 2010 Olaf Peter<br/>
+ © 2010 Paul A. Bristow<br/>
+ © 2010 Peter Schueller<br/>
+ © 2010 Sergey "GooRoo" Olendarenko<br/>
+ © 2010 Steven Watanabe<br/>
+ © 2010 Thomas Claveirole<br/>
+ © 2010 Thomas Heller<br/>
+ © 2010 Vicente J. Botet Escriba<br/>
+ © 2010 Vladimir Prus<br/>
+ © 2010 W.P. McNeill<br/>
+ © 2010, 2012 Christopher Schmidt<br/>
+ © 2010, 2012 Nathan Ridge<br/>
+ © 2010, 2013 Vicente J. Botet Escriba<br/>
+ © 2010, 2015 Francisco Jose Tapia<br/>
+ © 2010, 2015 Michael Caisse<br/>
+ © 2010-2011 Beman Dawes<br/>
+ © 2010-2011 Bryce Lelbach<br/>
+ © 2010-2011 Christopher Schmidt<br/>
+ © 2010-2011 Daniel James<br/>
+ © 2010-2011 David Bellot<br/>
+ © 2010-2011 Eric Niebler<br/>
+ © 2010-2011 Karsten Ahnert<br/>
+ © 2010-2011 Michael Caisse<br/>
+ © 2010-2011 Paul A. Bristow<br/>
+ © 2010-2011 Steven Watanabe<br/>
+ © 2010-2011 Thomas Heller<br/>
+ © 2010-2011 Thomas Mang<br/>
+ © 2010-2011 Vicente J. Botet Escriba<br/>
+ © 2010-2012 Ankit Daftery<br/>
+ © 2010-2012 Barend Gehrels<br/>
+ © 2010-2012 Christian Henning<br/>
+ © 2010-2012 D. E. Shaw Research<br/>
+ © 2010-2012 Jim Bosch<br/>
+ © 2010-2012 Kenneth Riddile<br/>
+ © 2010-2012 Mateusz Loskot<br/>
+ © 2010-2012, 2014-2015 Andrii Sydorchuk<br/>
+ © 2010-2013 Daniel James<br/>
+ © 2010-2013 Karsten Ahnert<br/>
+ © 2010-2013 Mario Mulansky<br/>
+ © 2010-2013 Thomas Heller<br/>
+ © 2010-2015 Mario Mulansky<br/>
+ © 2010-2018 Justinas Vygintas Daugmaudis<br/>
+ © 2010-2020 Edward Diener<br/>
+ © 2010-2021 Douglas Gregor<br/>
+ © 2011 Aaron Graham<br/>
+ © 2011 Andrew Ross<br/>
+ © 2011 Beman Dawes<br/>
+ © 2011 Boris Schaeling<br/>
+ © 2011 Brandon Kohn<br/>
+ © 2011 Brian O'Kennedy<br/>
+ © 2011 Bryce Lelbach<br/>
+ © 2011 Christopher Jefferson<br/>
+ © 2011 Colin Rundel<br/>
+ © 2011 Daniel James<br/>
+ © 2011 Daryle Walker<br/>
+ © 2011 Dean Michael Berris<br/>
+ © 2011 Emil Dotchevski<br/>
+ © 2011 Eric Niebler<br/>
+ © 2011 Francois Mauger<br/>
+ © 2011 Garmin Ltd. or its subsidiaries<br/>
+ © 2011 Helge Bahmann<br/>
+ © 2011 Jamboree<br/>
+ © 2011 Jan Frederick Eick<br/>
+ © 2011 Jeroen Habraken<br/>
+ © 2011 Joerg Becker<br/>
+ © 2011 John Maddock<br/>
+ © 2011 Júlio Hoffimann<br/>
+ © 2011 Kwan Ting Chan<br/>
+ © 2011 Laurent Gomila<br/>
+ © 2011 Matthias Born<br/>
+ © 2011 Nathan Ridge<br/>
+ © 2011 Paul A. Bristow<br/>
+ © 2011 Paul Heil<br/>
+ © 2011 Robert Nelson<br/>
+ © 2011 Roji Philip<br/>
+ © 2011 Ryan Molden<br/>
+ © 2011 Simon West<br/>
+ © 2011 Steven Watanabe<br/>
+ © 2011 Takaya Saito<br/>
+ © 2011 Thomas Heller<br/>
+ © 2011 Vicente J. Botet Escriba<br/>
+ © 2011, 2013 Jeremiah Willcock<br/>
+ © 2011, 2013 Paul A. Bristow<br/>
+ © 2011, 2013 Steven Watanabe<br/>
+ © 2011, 2013-2014 Jamboree<br/>
+ © 2011, 2014 Eric Niebler<br/>
+ © 2011, 2017-2018 Steven Watanabe<br/>
+ © 2011-2012 Akira Takahashi<br/>
+ © 2011-2012 Ankit Daftery<br/>
+ © 2011-2012 Barend Gehrels<br/>
+ © 2011-2012 Brandon Kohn<br/>
+ © 2011-2012 Jeff Flinn<br/>
+ © 2011-2012 Mario Mulansky<br/>
+ © 2011-2012 Martin Lambers<br/>
+ © 2011-2012 Paul A. Bristow<br/>
+ © 2011-2012 Thomas Bernard<br/>
+ © 2011-2012 Vicente J. Botet Escriba<br/>
+ © 2011-2012, 2014 Thomas Bernard<br/>
+ © 2011-2013 Adam Wulkiewicz<br/>
+ © 2011-2013 Andrew Hundt<br/>
+ © 2011-2013 Karsten Ahnert<br/>
+ © 2011-2013 Mario Mulansky<br/>
+ © 2011-2013 Thorsten Ottosen<br/>
+ © 2011-2013 Vicente J. Botet Escriba<br/>
+ © 2011-2013, 2017 Adam Wulkiewicz<br/>
+ © 2011-2014 Adam Wulkiewicz<br/>
+ © 2011-2014 Ion Gaztañaga<br/>
+ © 2011-2014 Ion Gazta�aga<br/>
+ © 2011-2014 Karsten Ahnert<br/>
+ © 2011-2014 Mario Mulansky<br/>
+ © 2011-2015 Akira Takahashi<br/>
+ © 2011-2015 Barend Gehrels<br/>
+ © 2011-2015 Karsten Ahnert<br/>
+ © 2011-2015 Mario Mulansky<br/>
+ © 2011-2018 Adam Wulkiewicz<br/>
+ © 2011-2018 Vicente J. Botet Escriba<br/>
+ © 2011-2018, 2022 Adam Wulkiewicz<br/>
+ © 2011-2019 Renato Tegon Forti<br/>
+ © 2011-2020 Edward Diener<br/>
+ © 2011-2021 John Maddock<br/>
+ © 2011-2021 Steven Watanabe<br/>
+ © 2011-2022 Adam Wulkiewicz<br/>
+ © 2011-2022 Antony Polukhin<br/>
+ © 2011-2022 John Maddock<br/>
+ © 2012 Adam D. Walling<br/>
+ © 2012 Agustin K-ballo Berge<br/>
+ © 2012 Andrii Sydorchuk<br/>
+ © 2012 Anthony Williams<br/>
+ © 2012 Artyom Beilis<br/>
+ © 2012 Benjamin Schindler<br/>
+ © 2012 Benjamin Sobotta<br/>
+ © 2012 Boris Schaeling<br/>
+ © 2012 Christian Henning<br/>
+ © 2012 Christoph Koke<br/>
+ © 2012 Chung-Lin Wen<br/>
+ © 2012 Daniel James<br/>
+ © 2012 David Bailey<br/>
+ © 2012 David Doria<br/>
+ © 2012 David Stone<br/>
+ © 2012 Davide Anastasia<br/>
+ © 2012 Denis Demidov<br/>
+ © 2012 Duncan Exon Smith<br/>
+ © 2012 Fernando Vilas<br/>
+ © 2012 Flavio De Lorenzi<br/>
+ © 2012 Google, Inc<br/>
+ © 2012 Hartmut Kaiser<br/>
+ © 2012 IBM Corp<br/>
+ © 2012 Jeffrey Lee Hellrung, Jr<br/>
+ © 2012 Joel Falcou<br/>
+ © 2012 John Maddock<br/>
+ © 2012 K R Walker<br/>
+ © 2012 Karsten Ahnert<br/>
+ © 2012 Lee Hodgkinson<br/>
+ © 2012 Leo Goodstadt<br/>
+ © 2012 Lorenzo Caminiti<br/>
+ © 2012 Lucanus Simonson<br/>
+ © 2012 Mario Mulansky<br/>
+ © 2012 Marshall Clow<br/>
+ © 2012 Martin Raspaud<br/>
+ © 2012 Michele Caini<br/>
+ © 2012 Nathan Ridge<br/>
+ © 2012 Olivier Tournaire<br/>
+ © 2012 Oswin Krause<br/>
+ © 2012 Paul A. Bristow<br/>
+ © 2012 Phil Endecott<br/>
+ © 2012 Philipp Moeller<br/>
+ © 2012 Pierre Talbot<br/>
+ © 2012 Steven Watanabe<br/>
+ © 2012 Sylwester Arabas<br/>
+ © 2012 Thomas Mang<br/>
+ © 2012 Tim Blechmann<br/>
+ © 2012 Vicente J. Botet Escriba<br/>
+ © 2012 ohn Maddock<br/>
+ © 2012 tienne Dupuis<br/>
+ © 2012 yyyy yyyy<br/>
+ © 2012, 2014 Pieter Bastiaan Ober<br/>
+ © 2012, 2014-2018 Paul Fultz II<br/>
+ © 2012-2013 Adam Wulkiewicz<br/>
+ © 2012-2013 Andreas Angelopoulos<br/>
+ © 2012-2013 Andreas Pokorny<br/>
+ © 2012-2013 Christian Henning<br/>
+ © 2012-2013 Louis Dionne<br/>
+ © 2012-2013 Mario Mulansky<br/>
+ © 2012-2013 Rajeev Singh<br/>
+ © 2012-2013 Tim Blechmann<br/>
+ © 2012-2014 Kohei Takahashi<br/>
+ © 2012-2014, 2016, 2021 Christopher Kormanyos<br/>
+ © 2012-2015 Marshall Clow<br/>
+ © 2012-2015, 2017, 2022 Adam Wulkiewicz<br/>
+ © 2012-2016, 2019-2022 Christopher Kormanyos<br/>
+ © 2012-2018 Klemens Morgenstern<br/>
+ © 2012-2018 Kohei Takahashi<br/>
+ © 2012-2020 Adam Wulkiewicz<br/>
+ © 2012-2020 John Maddock<br/>
+ © 2012-2020 Mateusz Loskot<br/>
+ © 2012-2021 Andrey Semashev<br/>
+ © 2012-2022 Andrey Semashev<br/>
+ © 2012-2022 Antony Polukhin<br/>
+ © 2012-2022 Glen Joseph Fernandes<br/>
+ © 2013 Agustin Berge<br/>
+ © 2013 Akira Takahashi<br/>
+ © 2013 Alberto Santini<br/>
+ © 2013 Alex Korobka<br/>
+ © 2013 Andreas Hehn<br/>
+ © 2013 Andrey<br/>
+ © 2013 Ankur Sinha<br/>
+ © 2013 Anton Bikineev<br/>
+ © 2013 Antony Polukhin<br/>
+ © 2013 Beman Dawes<br/>
+ © 2013 Bjorn Roald<br/>
+ © 2013 Carl Barron<br/>
+ © 2013 Christian Henning<br/>
+ © 2013 Christian Shelton<br/>
+ © 2013 Christopher Brown<br/>
+ © 2013 Christopher Kormanyos<br/>
+ © 2013 Davide Anastasia<br/>
+ © 2013 Eurodecision<br/>
+ © 2013 Ion Gaztañaga<br/>
+ © 2013 Ion Gazta�aga<br/>
+ © 2013 Jakob Lykke Andersen<br/>
+ © 2013 Joaquim Duran<br/>
+ © 2013 John Maddock<br/>
+ © 2013 Juan V. Puertos<br/>
+ © 2013 Karsten Ahnert<br/>
+ © 2013 Krzysztof Czainski<br/>
+ © 2013 Kyle Lutz<br/>
+ © 2013 Maciej Piechotka<br/>
+ © 2013 Mateusz Loskot<br/>
+ © 2013 Muhammad Junaid Muzammil<br/>
+ © 2013 Nakhar Agrawal<br/>
+ © 2013 Niall Douglas<br/>
+ © 2013 Oliver Kowalke<br/>
+ © 2013 Pascal Germroth<br/>
+ © 2013 Paul A. Bristow<br/>
+ © 2013 Petr Machata<br/>
+ © 2013 Pierre Talbot<br/>
+ © 2013 Red Hat Inc<br/>
+ © 2013 Ruslan Baratov<br/>
+ © 2013 Sergue E. Leontiev<br/>
+ © 2013 Steven Watanabe<br/>
+ © 2013 Thomas Sailer<br/>
+ © 2013 Tim Blechmann<br/>
+ © 2013 University of Warsaw<br/>
+ © 2013 Vicente J. Botet Escriba<br/>
+ © 2013, 2015 Oliver Kowalke<br/>
+ © 2013, 2015-2018 Andrey Semashev<br/>
+ © 2013, 2017 Andrey Semashev<br/>
+ © 2013, 2017 Daniel James<br/>
+ © 2013, 2017-2018 Cray, Inc<br/>
+ © 2013, 2020 Andrey Semashev<br/>
+ © 2013-2014 Agustin Berge<br/>
+ © 2013-2014 Anton Bikineev<br/>
+ © 2013-2014 Christopher Kormanyos<br/>
+ © 2013-2014 Damien Buhl<br/>
+ © 2013-2014 Ion Gaztañaga<br/>
+ © 2013-2014 Ion Gazta�aga<br/>
+ © 2013-2014 John Maddock<br/>
+ © 2013-2014 Mageswaran.D<br/>
+ © 2013-2014 Nikhar Agrawal<br/>
+ © 2013-2014 Paul A. Bristow<br/>
+ © 2013-2014 Rastko Anicic<br/>
+ © 2013-2014 Vicente J. Botet Escriba<br/>
+ © 2013-2014, 2017 Denis Demidov<br/>
+ © 2013-2014, 2018-2022 Andrey Semashev<br/>
+ © 2013-2014, 2020 Christopher Kormanyos<br/>
+ © 2013-2015 Adam Wulkiewicz<br/>
+ © 2013-2015 Kyle Lutz<br/>
+ © 2013-2015 Nat Goodspeed<br/>
+ © 2013-2015 Rene Rivera<br/>
+ © 2013-2016 Louis Dionne<br/>
+ © 2013-2017 Adam Wulkiewicz<br/>
+ © 2013-2017 Louis Dionne<br/>
+ © 2013-2017 Vinnie Falco<br/>
+ © 2013-2017, 2019 Vinnie Falco<br/>
+ © 2013-2018 Louis Dionne<br/>
+ © 2013-2019 Canonical Ltd<br/>
+ © 2013-2019 Eric Niebler<br/>
+ © 2013-2019 Vinnie Falco<br/>
+ © 2013-2019, 2021 Paul A. Bristow<br/>
+ © 2013-2020 Vinnie Falco<br/>
+ © 2013-2020 Vinnie Falco (vinnie.falco@gmail.com)<br/>
+ © 2013-2021 Oracle and/or its affiliates<br/>
+ © 2013-2021 Rene Ferdinand Rivera Morell<br/>
+ © 2013-2022 Adam Wulkiewicz<br/>
+ © 2013-2022 Antony Polukhin<br/>
+ © 2013-2022 Oracle and/or its affiliates<br/>
+ © 2014 Agustin Berge<br/>
+ © 2014 Ahmed Charles<br/>
+ © 2014 Alexander Lauser<br/>
+ © 2014 Andrey Semashev<br/>
+ © 2014 Anton Bikineev<br/>
+ © 2014 Antony Polukhin<br/>
+ © 2014 Athanasios Iliopoulos<br/>
+ © 2014 Ben Pope<br/>
+ © 2014 Benoit<br/>
+ © 2014 Benoit Dequidt<br/>
+ © 2014 Bill Gallafent<br/>
+ © 2014 Boris Rasin<br/>
+ © 2014 Christoph Weiss<br/>
+ © 2014 Christopher Kormanyos<br/>
+ © 2014 Erik Erlandson<br/>
+ © 2014 Fabian Köhler<br/>
+ © 2014 Franz Detro<br/>
+ © 2014 Glen Joseph Fernandes<br/>
+ © 2014 Ian Forbed<br/>
+ © 2014 Ion Gaztañaga<br/>
+ © 2014 Ion Gazta�aga<br/>
+ © 2014 Jessica Hamilton<br/>
+ © 2014 Jim Bell<br/>
+ © 2014 John Fletcher<br/>
+ © 2014 John Maddock<br/>
+ © 2014 Jorge Lodos<br/>
+ © 2014 LASMEA UMR 6602 CNRS/Univ. Clermont II<br/>
+ © 2014 LRI UMR 8623 CNRS/Univ Paris Sud XI<br/>
+ © 2014 Lee Clagett<br/>
+ © 2014 Marek Kurdej<br/>
+ © 2014 Matei David<br/>
+ © 2014 MetaScale SAS<br/>
+ © 2014 Microsoft Corporation<br/>
+ © 2014 Neil Groves<br/>
+ © 2014 NumScale SAS<br/>
+ © 2014 Oliver Kowalke<br/>
+ © 2014 Paul A. Bristow<br/>
+ © 2014 Peter Dimov<br/>
+ © 2014 Pieter Bastiaan Ober<br/>
+ © 2014 Renato Tegon Forti<br/>
+ © 2014 Riccardo Marcangelo<br/>
+ © 2014 Roshan<br/>
+ © 2014 Samuel Debionne<br/>
+ © 2014 Steven Watanabe<br/>
+ © 2014 Thijs van den Berg<br/>
+ © 2014 Tomoki Imai<br/>
+ © 2014 Vicente J. Botet Escriba<br/>
+ © 2014 iamvfx@gmail.com<br/>
+ © 2014, 2016-2017 T. Zachary Laine<br/>
+ © 2014, 2017-2019 Glen Joseph Fernandes<br/>
+ © 2014, 2017-2022 Peter Dimov<br/>
+ © 2014, 2018 Glen Joseph Fernandes<br/>
+ © 2014, 2020, 2022 Andrey Semashev<br/>
+ © 2014-2015 AlainMiniussi<br/>
+ © 2014-2015 Antony Polukhin<br/>
+ © 2014-2015 John Fletcher<br/>
+ © 2014-2015 Rene Rivera<br/>
+ © 2014-2015 Samuel Debionne<br/>
+ © 2014-2015, 2017-2018 Peter Dimov<br/>
+ © 2014-2015, 2018 Kohei Takahashi<br/>
+ © 2014-2017 Adam Wulkiewicz<br/>
+ © 2014-2017 Vicente J. Botet Escriba<br/>
+ © 2014-2018 Adam Wulkiewicz<br/>
+ © 2014-2018 Kohei Takahashi<br/>
+ © 2014-2018, 2020-2021 Andrey Semashev<br/>
+ © 2014-2019 John Maddock<br/>
+ © 2014-2019 Peter Dimov<br/>
+ © 2014-2019 Raffi Enficiaud<br/>
+ © 2014-2020 Oracle and/or its affiliates<br/>
+ © 2014-2021 Andrzej Krzemieński<br/>
+ © 2014-2021 Boris Rasin<br/>
+ © 2014-2021 Oracle and/or its affiliates<br/>
+ © 2014-2022 Andrzej Krzemieński<br/>
+ © 2014-2022 Antony Polukhin<br/>
+ © 2014-2022 Oracle and/or its affiliates<br/>
+ © 2015 Aaron Boman<br/>
+ © 2015 Agustin K-ballo Berge<br/>
+ © 2015 Ahmed Charles<br/>
+ © 2015 Andrey Semashev<br/>
+ © 2015 Artur Shepilko<br/>
+ © 2015 Beman Dawes<br/>
+ © 2015 Bruno Dutra<br/>
+ © 2015 Catherine Morton<br/>
+ © 2015 Charly Chevalier<br/>
+ © 2015 Deniz Bahadir<br/>
+ © 2015 Edward Nevill<br/>
+ © 2015 Francisco Jose Tapia"<br/>
+ © 2015 Glen Joseph Fernandes<br/>
+ © 2015 Gonzalo Brito Gadeschi<br/>
+ © 2015 Gregor de Cillia<br/>
+ © 2015 Ion Gaztañaga<br/>
+ © 2015 Ion Gazta�aga<br/>
+ © 2015 Jakub Pola<br/>
+ © 2015 Jeremy William Murphy<br/>
+ © 2015 Joel Falcou<br/>
+ © 2015 John Fletcher<br/>
+ © 2015 Klemens Morgenstern<br/>
+ © 2015 Kohei Takahashi<br/>
+ © 2015 LRI UMR 8623 CNRS/University Paris Sud XI<br/>
+ © 2015 Lingxi Li<br/>
+ © 2015 Louis Dionne<br/>
+ © 2015 Mario Lang<br/>
+ © 2015 Mario Mulansky<br/>
+ © 2015 Markus J. Weber<br/>
+ © 2015 Muhammad Junaid Muzammil<br/>
+ © 2015 Nat Goodspeed<br/>
+ © 2015 NumScale SAS<br/>
+ © 2015 Nuxi<br/>
+ © 2015 Oliver Kowalke<br/>
+ © 2015 Oracle and/or its affiliates<br/>
+ © 2015 Orson Peters<br/>
+ © 2015 Peter Dimov<br/>
+ © 2015 Rene Rivera<br/>
+ © 2015 Robert Ramey<br/>
+ © 2015 Robin Eckert<br/>
+ © 2015 Seth Heeren<br/>
+ © 2015 Stefan Hammer<br/>
+ © 2015 Stefan Seefeld<br/>
+ © 2015, 2017 Andrey Semashev<br/>
+ © 2015, 2017 Orson Peters<br/>
+ © 2015, 2017 Wind River Inc<br/>
+ © 2015, 2018 Kohei Takahashi<br/>
+ © 2015, 2018-2020 Peter Dimov<br/>
+ © 2015, 2020 Andrey Semashev<br/>
+ © 2015-2016 Andrey Semashev<br/>
+ © 2015-2016 Benedek Thaler<br/>
+ © 2015-2016 Jeremy Murphy<br/>
+ © 2015-2016 Rene Rivera<br/>
+ © 2015-2016, 2020 Jason Rice<br/>
+ © 2015-2017 Barrett Adair<br/>
+ © 2015-2017 Francisco José Tapia<br/>
+ © 2015-2017 Oracle and/or its affiliates<br/>
+ © 2015-2018 Adam Wulkiewicz<br/>
+ © 2015-2018 Jakub Szuppe<br/>
+ © 2015-2018 Kohei Takahashi<br/>
+ © 2015-2019 Hans P. Dembinski<br/>
+ © 2015-2019 Rene Rivera<br/>
+ © 2015-2019, 2021-2022 Klemens Morgenstern<br/>
+ © 2015-2020 Oracle and/or its affiliates<br/>
+ © 2015-2020, Kevin Wojniak<br/>
+ © 2015-2021 Barrett Adair<br/>
+ © 2015-2021 Hans P. Dembinski<br/>
+ © 2015-2021 John Maddock<br/>
+ © 2015-2021 Oracle and/or its affiliates<br/>
+ © 2015-2021 Peter Dimov<br/>
+ © 2016 Abel Sinkovics<br/>
+ © 2016 Adam Wulkiewicz<br/>
+ © 2016 Andrey Semashev<br/>
+ © 2016 Arnaud Kapp<br/>
+ © 2016 Ashish Sadanandan<br/>
+ © 2016 Barrett Adair<br/>
+ © 2016 Bogumił Chojnowski<br/>
+ © 2016 Chris Glover<br/>
+ © 2016 Frank Hein<br/>
+ © 2016 Giel van Schijndel<br/>
+ © 2016 Jason Rhinelander<br/>
+ © 2016 Jeffrey E. Trull<br/>
+ © 2016 Jeremy William Murphy<br/>
+ © 2016 John Maddock<br/>
+ © 2016 Jorge Lodos<br/>
+ © 2016 K. Noel Belcourt<br/>
+ © 2016 Karolin Varner<br/>
+ © 2016 Klemens Morgenstern<br/>
+ © 2016 Kohei Takahashi<br/>
+ © 2016 Lee Clagett<br/>
+ © 2016 Mikhail Maximov<br/>
+ © 2016 Nicholas Thompson<br/>
+ © 2016 Norbert Wenzel<br/>
+ © 2016 Oliver Kowalke<br/>
+ © 2016 Paul A. Bristow<br/>
+ © 2016 Peter Dimov<br/>
+ © 2016 Robert Ramey<br/>
+ © 2016 Sergey Nizovtsev<br/>
+ © 2016 Stefan Seefeld<br/>
+ © 2016 Steven Watanabe<br/>
+ © 2016 Szabolcs Toth<br/>
+ © 2016 Thomas Kent<br/>
+ © 2016 Thomas Luu<br/>
+ © 2016 Tony Lewis<br/>
+ © 2016 Vladimir Prus<br/>
+ © 2016 arett Adair<br/>
+ © 2016, 2018 Kohei Takahashi<br/>
+ © 2016-2017 Alexander Zaitsev<br/>
+ © 2016-2017 Andrey Semashev<br/>
+ © 2016-2017 Brian Kuhl<br/>
+ © 2016-2017 Jason Rice<br/>
+ © 2016-2017 Joaquín M López Muñoz<br/>
+ © 2016-2017 Klemens Morgenstern<br/>
+ © 2016-2017 Mikhail Maximov<br/>
+ © 2016-2017 Peter Dimov<br/>
+ © 2016-2017 Vinnie Falco<br/>
+ © 2016-2017, 2020-2021 Peter Dimov<br/>
+ © 2016-2018 Paul A. Bristow<br/>
+ © 2016-2018 Peter Dimov<br/>
+ © 2016-2018 Rene Rivera<br/>
+ © 2016-2019 Damian Jarek<br/>
+ © 2016-2019 Hans P. Dembinski<br/>
+ © 2016-2019 Klemens Morgenstern<br/>
+ © 2016-2019 Nikita Kniazev<br/>
+ © 2016-2019 Vinnie Falco<br/>
+ © 2016-2021 Hans P. Dembinski<br/>
+ © 2016-2021 Oracle and/or its affiliates<br/>
+ © 2016-2021 Peter Dimov<br/>
+ © 2016-2021 Vinnie Falco<br/>
+ © 2016-2022 Antony Polukhin<br/>
+ © 2016-2022 Nikita Kniazev<br/>
+ © 2016-2022 T. Zachary Laine<br/>
+ © 2017 ARM Limited<br/>
+ © 2017 Adam Wulkiewicz<br/>
+ © 2017 Alain Miniussi<br/>
+ © 2017 Albert Sverdlov<br/>
+ © 2017 Alexander Karzhenkov<br/>
+ © 2017 Andrey Semashev<br/>
+ © 2017 Austin J. Beer<br/>
+ © 2017 Balint Cserni<br/>
+ © 2017 Cromwell D. Enage<br/>
+ © 2017 Daniel James<br/>
+ © 2017 Daniela Engert<br/>
+ © 2017 Dynatrace<br/>
+ © 2017 Edward Diener<br/>
+ © 2017 Felix Salfelder<br/>
+ © 2017 Francisco José Tapia<br/>
+ © 2017 James E. King III<br/>
+ © 2017 John Maddock<br/>
+ © 2017 Kohei Takahashi<br/>
+ © 2017 Kristian Popov<br/>
+ © 2017 Levon Tarakchyan<br/>
+ © 2017 Michel Morin<br/>
+ © 2017 NVIDIA CORPORATION<br/>
+ © 2017 Orson Peters<br/>
+ © 2017 Peter Dimov<br/>
+ © 2017 Rene Rivera<br/>
+ © 2017 Ruslan Baratov<br/>
+ © 2017 Samuli-Petrus Korhonen<br/>
+ © 2017 Sergey Krivonos<br/>
+ © 2017 Shreyans Doshi<br/>
+ © 2017 Stefan Seefeld<br/>
+ © 2017 Steffen Hirschmann<br/>
+ © 2017 Steven Ross<br/>
+ © 2017 Steven Watanabe<br/>
+ © 2017 Tom Westerhout<br/>
+ © 2017 Valentin Noah Hartmann<br/>
+ © 2017 Vincent Chabannes<br/>
+ © 2017 Vinnie Falco<br/>
+ © 2017 think-cell GmbH<br/>
+ © 2017, 2019 Cromwell D. Enage<br/>
+ © 2017, 2019-2021 Nick Thompson<br/>
+ © 2017, 2020 Bjorn Reese<br/>
+ © 2017, 2020-2021 John Maddock<br/>
+ © 2017, 2020-2021 Peter Dimov<br/>
+ © 2017, 2021 Orson Peters<br/>
+ © 2017-2018 Alexandr Poltavsky<br/>
+ © 2017-2018 Chris Beck<br/>
+ © 2017-2018 Cromwell D. Enage<br/>
+ © 2017-2018 Ion Gaztañaga<br/>
+ © 2017-2018 Ion Gazta�aga<br/>
+ © 2017-2018 Nicholas Thompson<br/>
+ © 2017-2018 Tom Hughes<br/>
+ © 2017-2019 James E. King III<br/>
+ © 2017-2019 Kohei Takahashi<br/>
+ © 2017-2019 Nikita Kniazev<br/>
+ © 2017-2019 Oracle and/or its affiliates<br/>
+ © 2017-2020 Mateusz Loskot<br/>
+ © 2017-2021 Nick Thompson<br/>
+ © 2017-2021 Peter Dimov<br/>
+ © 2017-2021 Rene Ferdinand Rivera Morell<br/>
+ © 2017-2022 Andrzej Krzemieński<br/>
+ © 2017-2022 Antony Polukhin<br/>
+ © 2017-2022 James E. King III<br/>
+ © 2017-2022 Luke Peterson<br/>
+ © 2017-2022 Mateusz Loskot<br/>
+ © 2017-2022 Niall Douglas<br/>
+ © 2017-2022 Oracle and/or its affiliates<br/>
+ © 2018 Adam Butcher<br/>
+ © 2018 Adeel Ahmad<br/>
+ © 2018 Alexander Grund<br/>
+ © 2018 Andrzej Krzemieński<br/>
+ © 2018 Antony Polukhin<br/>
+ © 2018 Benjamin Worpitz<br/>
+ © 2018 Damian Jarek<br/>
+ © 2018 Dmitry Arkhipov<br/>
+ © 2018 Evgeny Shulgin<br/>
+ © 2018 Fady Essam<br/>
+ © 2018 Glen Joseph Fernandes<br/>
+ © 2018 Ion Gaztañaga<br/>
+ © 2018 Ion Gazta�aga<br/>
+ © 2018 James E. King III<br/>
+ © 2018 Jiaxun Yang<br/>
+ © 2018 Kohei Takahashi<br/>
+ © 2018 Louis Dionne<br/>
+ © 2018 Mario Suvajac<br/>
+ © 2018 Mateusz Loskot<br/>
+ © 2018 Mike Dev<br/>
+ © 2018 Oxford Nanopore Technologies<br/>
+ © 2018 Peter Dimov<br/>
+ © 2018 Rasmus Ahlberg<br/>
+ © 2018 Reimar Döffinger<br/>
+ © 2018 Rene Rivera<br/>
+ © 2018 Robin Linden<br/>
+ © 2018 Sergei Fedorov<br/>
+ © 2018 Stefan Seefeld<br/>
+ © 2018 Tim Blechmann<br/>
+ © 2018 Tobias Loew<br/>
+ © 2018 Vicente J. Botet Escriba<br/>
+ © 2018 Yaghyavardhan Singh Khangarot<br/>
+ © 2018 Yi Ji<br/>
+ © 2018, 2020 Peter Dimov<br/>
+ © 2018, 2020 Richard Hodges<br/>
+ © 2018, 2020 Steffen Hirschmann<br/>
+ © 2018-2019 Cem Bassoy<br/>
+ © 2018-2019 James E. King III<br/>
+ © 2018-2019 Mateusz Loskot<br/>
+ © 2018-2019 Matthew Pulver<br/>
+ © 2018-2019 Mike Dev<br/>
+ © 2018-2019 Peter Dimov<br/>
+ © 2018-2019 agate-pris<br/>
+ © 2018-2020 Emil Dotchevski<br/>
+ © 2018-2020 Giovanni Mascellani &lt;gio@debian.org&gt;<br/>
+ © 2018-2020 Hans P. Dembinski<br/>
+ © 2018-2020 Mateusz Loskot<br/>
+ © 2018-2020 Rene Rivera<br/>
+ © 2018-2021 Oracle and/or its affiliates<br/>
+ © 2018-2021 René Ferdinand Rivera Morell<br/>
+ © 2018-2022 Alexander Grund<br/>
+ © 2018-2022 Andrey Semashev<br/>
+ © 2018-2022 Antony Polukhin<br/>
+ © 2018-2022 Emil Dotchevski<br/>
+ © 2018-2022 Niall Douglas<br/>
+ © 2018-2022 Nick Thompson<br/>
+ © 2018-2022 Rene Rivera<br/>
+ © 2018-2022 Reverge Studios, Inc<br/>
+ © 2019 Andreas Schwab<br/>
+ © 2019 Andrey Semashev<br/>
+ © 2019 Austin J. Beer<br/>
+ © 2019 Banco Santander<br/>
+ © 2019 Christian Mazakas<br/>
+ © 2019 Dario Menendez<br/>
+ © 2019 Glen Joseph Fernandes<br/>
+ © 2019 Hans P. Dembinski<br/>
+ © 2019 Henry Schreiner<br/>
+ © 2019 Ilya Kiselev<br/>
+ © 2019 James E. King III<br/>
+ © 2019 Joel de Guzman<br/>
+ © 2019 Kris Jusiak<br/>
+ © 2019 Lichao Xia<br/>
+ © 2019 Mateusz Loskot<br/>
+ © 2019 Michał Janiszewski<br/>
+ © 2019 Mika Fischer (mika.fischer@zoopnet.de)<br/>
+ © 2019 Miral Shah<br/>
+ © 2019 Nick Thompson<br/>
+ © 2019 Nikita Kniazev<br/>
+ © 2019 Olzhas Zhumabek<br/>
+ © 2019 Paul A. Bristow<br/>
+ © 2019 Paul A. Bristow additions for more control of serif-italic font etc<br/>
+ © 2019 Paul Dreik<br/>
+ © 2019 Paul Keir<br/>
+ © 2019 Peter Dimov<br/>
+ © 2019 Peter Dimov (pdimov at gmail dot com)<br/>
+ © 2019 Przemyslaw Bartosik<br/>
+ © 2019 Ramil Gauss<br/>
+ © 2019 Rene Rivera<br/>
+ © 2019 Richard Hodges (hodges dot r at gmail dot com)<br/>
+ © 2019 Sorin Fetche<br/>
+ © 2019 T. Zachary Laine<br/>
+ © 2019 Tinko Bartels<br/>
+ © 2019 Tom Tan<br/>
+ © 2019 Vicente J. Botet Escriba<br/>
+ © 2019 Vinnie Falco (vinnie.falco@gmail.com)<br/>
+ © 2019-2020 Christopher Kormanyos<br/>
+ © 2019-2020 Dmitry Arkhipov<br/>
+ © 2019-2020 Glen Joseph Fernandes<br/>
+ © 2019-2020 Ion Gaztañaga<br/>
+ © 2019-2020 Ion Gazta�aga<br/>
+ © 2019-2020 Krystian Stasiowski (sdkrystian at gmail dot com)<br/>
+ © 2019-2020 Madhur Chauhan<br/>
+ © 2019-2020 Olzhas Zhumabek<br/>
+ © 2019-2020 Oracle and/or its affiliates<br/>
+ © 2019-2021 Andrey Semashev<br/>
+ © 2019-2021 Olzhas Zhumabek<br/>
+ © 2019-2021 Oracle and/or its affiliates<br/>
+ © 2019-2021 Pranam Lashkari<br/>
+ © 2019-2021 René Ferdinand Rivera Morell<br/>
+ © 2019-2021 Ruslan Arutyunyan<br/>
+ © 2019-2022 Alexander Grund<br/>
+ © 2019-2022 Andrey Semashev<br/>
+ © 2019-2022 Antony Polukhin<br/>
+ © 2019-2022 Pranam Lashkari<br/>
+ © 2019-2022 Vinnie Falco<br/>
+ © 2019-2023 Ruben Perez Hidalgo<br/>
+ © 2020 Aditya Mohan<br/>
+ © 2020 Alexander Karzhenkov<br/>
+ © 2020 Baidyanath Kundu<br/>
+ © 2020 Barrett Adair<br/>
+ © 2020 Bjorn Reese<br/>
+ © 2020 Brazil<br/>
+ © 2020 Caian Benedicto<br/>
+ © 2020 Campinas<br/>
+ © 2020 Debabrata Mandal<br/>
+ © 2020 Digvijay Janartha<br/>
+ © 2020 Dmitry Arkhipov<br/>
+ © 2020 Edward Diener<br/>
+ © 2020 Evan Miller<br/>
+ © 2020 Haldia<br/>
+ © 2020 Hamirpur<br/>
+ © 2020 India<br/>
+ © 2020 Ion Gaztañaga<br/>
+ © 2020 Ion Gazta�aga<br/>
+ © 2020 John Maddock<br/>
+ © 2020 Krystian Stasiowski (sdkrystian at gmail dot com)<br/>
+ © 2020 Krystian Stasiowski (sdkrystian@gmail.com)<br/>
+ © 2020 Madhur Chauhan<br/>
+ © 2020 Mateusz Loskot<br/>
+ © 2020 Nikita Kniazev<br/>
+ © 2020 Oracle and/or its affiliates<br/>
+ © 2020 Paul Dreik (github@pauldreik.se)<br/>
+ © 2020 Peter Dimov<br/>
+ © 2020 Peter Dimov (pdimov at gmail dot com)<br/>
+ © 2020 Rene Ferdinand Rivera Morell<br/>
+ © 2020 Rene Rivera<br/>
+ © 2020 René Ferdinand Rivera Morell<br/>
+ © 2020 Richard Hodges<br/>
+ © 2020 Roman Savchenko<br/>
+ © 2020 Samuel Debionne<br/>
+ © 2020, 2022 Jeff Trull<br/>
+ © 2020, 2022 René Ferdinand Rivera Morell<br/>
+ © 2020-2021 Alexander Grund<br/>
+ © 2020-2021 Evan Lenz (evan@lenzconsulting.com)<br/>
+ © 2020-2021 Nikita Kniazev<br/>
+ © 2020-2021 Oracle and/or its affiliates<br/>
+ © 2020-2021 Peter Dimov<br/>
+ © 2020-2021 Richard Hodges (hodges.r@gmail.com)<br/>
+ © 2020-2022 Alexander Grund<br/>
+ © 2020-2022 Andrey Semashev<br/>
+ © 2020-2022 Antony Polukhin<br/>
+ © 2020-2022 Matt Borland<br/>
+ © 2020-2023 Peter Dimov<br/>
+ © 2021 Alan Freitas<br/>
+ © 2021 Alan de Freitas (alandefreitas@gmail.com)<br/>
+ © 2021 Andrey Semashev<br/>
+ © 2021 Antony Polukhin<br/>
+ © 2021 Berlin<br/>
+ © 2021 DMitry Arkhipov (grisumbras@gmail.com)<br/>
+ © 2021 Daniel Kruegler<br/>
+ © 2021 Daniel Steck<br/>
+ © 2021 Denis Mikhailov<br/>
+ © 2021 Dmitry Arkhipov (grisumbras@gmail.com)<br/>
+ © 2021 Germany<br/>
+ © 2021 Heiko Hund (heiko at openvpn dot net)<br/>
+ © 2021 Ion Gaztañaga<br/>
+ © 2021 Ion Gazta�aga<br/>
+ © 2021 Iskandarov Lev<br/>
+ © 2021 Ivan Matek<br/>
+ © 2021 John Maddock<br/>
+ © 2021 Klemens D. Morgenstern (klemens dot morgenstern at gmx dot net)<br/>
+ © 2021 Konstantin Ivlev<br/>
+ © 2021 Marshall Clow<br/>
+ © 2021 Matt Borland<br/>
+ © 2021 Nikita Kniazev<br/>
+ © 2021 Oracle and/or its affiliates<br/>
+ © 2021 Paul A. Bristow<br/>
+ © 2021 Peter Dimov<br/>
+ © 2021 Pranam Lashkari<br/>
+ © 2021 Prathamesh Tagore<br/>
+ © 2021 Rene Ferdinand Rivera Morell<br/>
+ © 2021 Richard Hodges (hodges.r@gmail.com)<br/>
+ © 2021 Scramjet911<br/>
+ © 2021 Tinko Bartels<br/>
+ © 2021 Victor Ananyev<br/>
+ © 2021-2022 Alexander Grund<br/>
+ © 2021-2022 Andrey Semashev<br/>
+ © 2021-2022 Christian Mazakas<br/>
+ © 2021-2022 Dmitry Arkhipov (grisumbras@gmail.com)<br/>
+ © 2022 Alan de Freitas<br/>
+ © 2022 Andrey Semashev<br/>
+ © 2022 Christian Mazakas<br/>
+ © 2022 Christopher Kormanyos<br/>
+ © 2022 Dmitry Arkhipov (grisumbras@yandex.ru)<br/>
+ © 2022 Dvir Yitzchaki<br/>
+ © 2022 Evan Lenz<br/>
+ © 2022 James Folberth<br/>
+ © 2022 Joaquín M López Muñoz<br/>
+ © 2022 Joaqu�n M Lopez Munoz<br/>
+ © 2022 John Maddock<br/>
+ © 2022 Khalil Estell<br/>
+ © 2022 Klemens Morgenstern<br/>
+ © 2022 Marco Langer<br/>
+ © 2022 Oracle and/or its affiliates<br/>
+ © 2022 René Ferdinand Rivera Morell<br/>
+ © 2022 Zhang Na<br/>
+ © 2022 niXman (github dot nixman at pm.me)<br/>
+ © 2023 Christian Mazakas<br/>
+ © 2023 Oracle and/or its affiliates<br/>
+ © Abel Sinkovics<br/>
+ © Adam Wulkiewicz<br/>
+ © Alain Miniussi<br/>
+ © Aleksey Gurtovoy<br/>
+ © Alexander Grund<br/>
+ © Alexander Nasonov<br/>
+ © Andreas Huber<br/>
+ © Andreas Huber Dönni<br/>
+ © Andrew Lumsdaine<br/>
+ © Andrey Semashev<br/>
+ © Andrii Sydorchuk<br/>
+ © Andrzej Krzemieński<br/>
+ © Andy Tompkins<br/>
+ © Anthony Williams<br/>
+ © Antony Polukhin<br/>
+ © Arkadiy Vertleyb<br/>
+ © Artyom Beilis<br/>
+ © Barend Gehrels<br/>
+ © Barrett Adair<br/>
+ © Beman Dawes<br/>
+ © Boost project contributors<br/>
+ © Boris Schaeling<br/>
+ © Brandon Kohn<br/>
+ © Bruno Lalande<br/>
+ © Bryce Lelbach<br/>
+ © Chris Kohlhoff<br/>
+ © Christian Henning<br/>
+ © Christophe Henry<br/>
+ © Christopher Kormanyos<br/>
+ © Chuck Allison<br/>
+ © Dan Marsden<br/>
+ © Dan Nuffer<br/>
+ © Daniel Frey<br/>
+ © Daniel James<br/>
+ © Daniel Walker<br/>
+ © Daniel Wallin<br/>
+ © Darin Adler<br/>
+ © Daryle Walker<br/>
+ © David Abrahams<br/>
+ © David Bellot<br/>
+ © Doug Gregor<br/>
+ © Douglas Gregor<br/>
+ © Edward Diener<br/>
+ © Emil Dotchevski<br/>
+ © Eric Friedman<br/>
+ © Eric Niebler<br/>
+ © Felipe Tanus<br/>
+ © Fernando Cacciola<br/>
+ © Frank Mori Hess<br/>
+ © Gary Powell<br/>
+ © Gennadiy Rozental<br/>
+ © Glen Joseph Fernandes<br/>
+ © Greg Colvin<br/>
+ © Guillaume Melquiond<br/>
+ © Hailin Jin<br/>
+ © Hans P. Dembinski<br/>
+ © Hartmut Kaiser<br/>
+ © Helge Bahmann<br/>
+ © Hervé Brönnimann<br/>
+ © Howard Hinnant<br/>
+ © Hubert Holin<br/>
+ © Ilya Sokolov<br/>
+ © Ion Gaztanaga<br/>
+ © Ion Gaztañaga<br/>
+ © Ion Gazta�aga<br/>
+ © Itay Maman<br/>
+ © Jaakko Järvi<br/>
+ © Jaakko J�rvi<br/>
+ © Jaako Järvi<br/>
+ © James E. King III<br/>
+ © Jan Gaspar<br/>
+ © Jeff Flinn<br/>
+ © Jeff Garland<br/>
+ © Jeffrey Lee Hellrung Jr.<br/>
+ © Jens Maurer<br/>
+ © Jeremiah Willcock<br/>
+ © Jeremy G. Siek<br/>
+ © Joachim Faulhaber<br/>
+ © Joaquín M López Muñoz<br/>
+ © Joaqu�n M Lopez Munoz<br/>
+ © Joel de Guzman<br/>
+ © Joerg Walter<br/>
+ © John Bandela<br/>
+ © John Fletcher<br/>
+ © John Maddock<br/>
+ © John R. Bandela<br/>
+ © Jonathan Turkanis<br/>
+ © Joseph Gauterin<br/>
+ © Jürgen Hunold<br/>
+ © K. Noel Belcourt<br/>
+ © Karsten Ahnert<br/>
+ © Kevlin Henney<br/>
+ © Klemens Morgenstern<br/>
+ © Krystian Stasiowski<br/>
+ © Kyle Lutz<br/>
+ © Lorenzo Caminiti<br/>
+ © Louis Dionne<br/>
+ © Lubomir Bourdev<br/>
+ © Lucanus Simonson<br/>
+ © Marcin Kalicinski<br/>
+ © Mario Mulansky<br/>
+ © Mark Rodgers<br/>
+ © Marshall Clow<br/>
+ © Mateusz Loskot<br/>
+ © Mathias Koch<br/>
+ © Matias Capeletto<br/>
+ © Matthias Schabel<br/>
+ © Matthias Troyer<br/>
+ © Menelaos Karavelas<br/>
+ © Merino Vidal<br/>
+ © Nathan Ridge<br/>
+ © Neil Groves<br/>
+ © Niall Douglas<br/>
+ © Nicolai Josuttis<br/>
+ © Oliver Kowalke<br/>
+ © Paul A. Bristow<br/>
+ © Paul Fultz II<br/>
+ © Paul Mensonides<br/>
+ © Paul Moore<br/>
+ © Pavol Droba<br/>
+ © Peder Holt<br/>
+ © Peter Dimov<br/>
+ © Pranam Lashkari<br/>
+ © Raffi Enficiaud<br/>
+ © Ralf Grosse-Kunstleve<br/>
+ © Renato Tegon Forti<br/>
+ © Rene Rivera<br/>
+ © René Ferdinand Rivera Morell<br/>
+ © Richard Hodges<br/>
+ © Robert Ramey<br/>
+ © Ron Garcia<br/>
+ © Ronald Garcia<br/>
+ © Samuel Krempp<br/>
+ © Sebastian Redl<br/>
+ © Stefan Seefeld<br/>
+ © Stephen Cleary<br/>
+ © Steven Ross<br/>
+ © Steven Watanabe<br/>
+ © Sylvain Pion<br/>
+ © T. Zachary Laine<br/>
+ © Thomas Heller<br/>
+ © Thomas Jarosch<br/>
+ © Thomas Witt<br/>
+ © Thorsten Ottosen<br/>
+ © Tim Blechmann<br/>
+ © Tobias Schwinger<br/>
+ © Vesa Karvonen<br/>
+ © Vicente J. Botet Escriba<br/>
+ © Vinnie Falco<br/>
+ © Vladimir Batov<br/>
+ © Vladimir Prus<br/>
+ © Xiaogang Zhang<br/>
+ © christopher Kormanyos<br/>
+ © various
+</p></div>
+<div class='fossLicense' tag='BSL-1.0'>
+<p class=spdxName>BSL-1.0 License</p>
+<p>Boost Software License - Version 1.0 - August 17th, 2003 </p>
+<p>Permission is hereby granted, free of charge, to any person or organization obtaining a copy of the software and accompanying documentation covered by this license (the "Software") to use, reproduce, display, distribute, execute, and transmit the Software, and to prepare derivative works of the Software, and to permit third-parties to whom the Software is furnished to do so, all subject to the following: </p>
+<p>The copyright notices in the Software and this entire statement, including the above license grant, this restriction and the following disclaimer, must be included in all copies of the Software, in whole or in part, and all derivative works of the Software, unless such copies or derivative works are solely in the form of machine-executable object code generated by a source language processor. </p>
+<p>THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDERS OR ANYONE DISTRIBUTING THE SOFTWARE BE LIABLE FOR ANY DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 2003 Bitstream, Inc.<br/>
+ © 2006-2010 Google Corp.<br/>
+ © 2009-2011 Understanding Limited<br/>
+ © 2010-2011 Jakub Steiner<br/>
+ © 2012-2018 Dave Gandy<br/>
+ © 2013-2017 Google Inc.<br/>
+ © Arjen Nienhuis<br/>
+ © Khaled Hosny<br/>
+ © Sebastian Kosch
+</p></div>
+<div class='fossLicense' tag='Bitstream-Vera'>
+<p class=spdxName>Bitstream-Vera License</p>
+<p>Permission is hereby granted, free of charge, to any person obtaining a copy of the fonts accompanying this license ("Fonts") and associated documentation files (the "Font Software"), to reproduce and distribute the Font Software, including without limitation the rights to use, copy, merge, publish, distribute, and/or sell copies of the Font Software, and to permit persons to whom the Font Software is furnished to do so, subject to the following conditions: </p>
+<p>The above copyright and trademark notices and this permission notice shall be included in all copies of one or more of the Font Software typefaces. </p>
+<p>The Font Software may be modified, altered, or added to, and in particular the designs of glyphs or characters in the Fonts may be modified and additional glyphs or characters may be added to the Fonts, only if the fonts are renamed to names not containing either the words "Bitstream" or the word "Vera". </p>
+<p>This License becomes null and void to the extent applicable to Fonts or Font Software that has been modified and is distributed under the "Bitstream Vera" names. </p>
+<p>The Font Software may be sold as part of a larger software package but no copy of one or more of the Font Software typefaces may be sold by itself. </p>
+<p>THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL BITSTREAM OR THE GNOME FOUNDATION BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE. </p>
+<p>Except as contained in this notice, the names of Gnome, the Gnome Foundation, and Bitstream Inc., shall not be used in advertising or otherwise to promote the sale, use or other dealings in this Font Software without prior written authorization from the Gnome Foundation or Bitstream Inc., respectively. For further information, contact: fonts at gnome dot org. </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 1995-2017 Jean-loup Gailly<br/>
+ © 1995-2017 Mark Adler<br/>
+ © 2005-2011 David Schultz<br/>
+ © 2006-2009 Graydon Hoare<br/>
+ © 2009-2013 Mozilla Foundation<br/>
+ © 2009-2016 compiler-builtins Developers<br/>
+ © 2010-2011 Dmitry Vyukov<br/>
+ © 2010-2020 The Rust Project Developers<br/>
+ © 2012-2018 Free Software Foundation, Inc.<br/>
+ © 2013 Koka El Kiwi<br/>
+ © 2013-2014 The Algebra Developers<br/>
+ © 2013-2018 The Gtk-rs Project Developers<br/>
+ © 2013-2018 The Servo Project Developers<br/>
+ © 2013-2019 Sébastien Crozet<br/>
+ © 2014 Alex Crichton<br/>
+ © 2014 Armin Ronacher<br/>
+ © 2014 Benjamin Sago<br/>
+ © 2014 Ning Sun<br/>
+ © 2014 Paho Lurie-Gregg<br/>
+ © 2014-2016 Simon Sapin<br/>
+ © 2014-2017 Kang Seonghoon and contributors<br/>
+ © 2014-2018 Jorge Aparicio<br/>
+ © 2014-2020 Optimal Computing (NZ) Ltd<br/>
+ © 2015 Alex Daniel Jones<br/>
+ © 2015 Bartłomiej Kamiński<br/>
+ © 2015 Brendan Zabarauskas<br/>
+ © 2015 Brian Vincent<br/>
+ © 2015 Connor Hilarides<br/>
+ © 2015 Corey Richardson<br/>
+ © 2015 Danny Guo<br/>
+ © 2015 Dmitry Roschin<br/>
+ © 2015 Gigih Aji Ibrahim<br/>
+ © 2015 Johann Hofmann<br/>
+ © 2015 John Nagle<br/>
+ © 2015 Jordan Miner<br/>
+ © 2015 Marvin Löbel<br/>
+ © 2015 Milo Yip<br/>
+ © 2015 Pyfisch<br/>
+ © 2015 Sean McArthur<br/>
+ © 2015 Steven Allen<br/>
+ © 2015 THL A29 Limited, a Tencent company<br/>
+ © 2015 The assert_cli Developers<br/>
+ © 2015 The quick-error Developers<br/>
+ © 2015 The rust-unreachable Developers<br/>
+ © 2015 arcnmx<br/>
+ © 2015 const-cstr developers<br/>
+ © 2015 grabbag contributors<br/>
+ © 2015 nwin<br/>
+ © 2015 skdltmxn<br/>
+ © 2015-2016 Kevin B. Knapp<br/>
+ © 2015-2016 Peter Atashian<br/>
+ © 2015-2016 Victor Brekenfeld<br/>
+ © 2015-2016 clap-rs contributors<br/>
+ © 2015-2017 Andrew Gallant<br/>
+ © 2015-2017 Doug Tangren<br/>
+ © 2015-2018 Guillaume Gomez<br/>
+ © 2015-2018 winapi-rs developers<br/>
+ © 2015-2020 Ashish Myles and contributors<br/>
+ © 2015-2021 Ulrik Sverdrup (bluss)<br/>
+ © 2016 A.J. Gardner<br/>
+ © 2016 FullContact, Inc.<br/>
+ © 2016 Itoa Developers<br/>
+ © 2016 Jan Hudec<br/>
+ © 2016 Junfeng Liu<br/>
+ © 2016 Kathryn Long<br/>
+ © 2016 Martin Geisler<br/>
+ © 2016 Nika Layzell<br/>
+ © 2016 Oleksii Rudenko<br/>
+ © 2016 Remi Rampin and adler32-rs contributors<br/>
+ © 2016 The multipart Crate Developers<br/>
+ © 2016 Ticki<br/>
+ © 2016 Titus Wormer<br/>
+ © 2016 base-x contributors<br/>
+ © 2016 bitbegin<br/>
+ © 2016 lazy-static.rs Developers<br/>
+ © 2016 oyvindln<br/>
+ © 2016-2017 The Fuchsia Authors<br/>
+ © 2016-2018 Nuxi<br/>
+ © 2017 Aaron Power<br/>
+ © 2017 Frommi<br/>
+ © 2017 Jan Bujak<br/>
+ © 2017 Nick Stevens<br/>
+ © 2017 Redox OS Developers<br/>
+ © 2017 Robert Grosse<br/>
+ © 2017 Serde Developers<br/>
+ © 2017 Tim Visée<br/>
+ © 2017 proc-macro-nested contributors<br/>
+ © 2017-2018 Amanieu d'Antras<br/>
+ © 2017-2018 Jason Lingle<br/>
+ © 2017-2018 Sergio Benitez<br/>
+ © 2017-2019 The proptest developers<br/>
+ © 2017-2020 Gilad Naaman<br/>
+ © 2018 Dragoș Tiselice<br/>
+ © 2018 R. Janis Goldschmidt<br/>
+ © 2018 Sam Rijs, Alex Crichton and contributors<br/>
+ © 2018 Syn Developers<br/>
+ © 2018 The predicates-rs Project Developers<br/>
+ © 2018 Ulf Adams<br/>
+ © 2018-2021 Developers of the Rand project<br/>
+ © 2019 Embark Studios<br/>
+ © 2019 Hao Hou<br/>
+ © 2019 Jacob Pratt<br/>
+ © 2019 Peter Glotfelty<br/>
+ © 2019-2020 CreepySkeleton<br/>
+ © 2019-2020 Daniel Gee<br/>
+ © 2020 Ralf Jung<br/>
+ © 2021 DutchGhost<br/>
+ © 2021 matrixmultiply authors<br/>
+ © Aaron Trent<br/>
+ © Alexander Huszagh<br/>
+ © Alexis Beingessner<br/>
+ © Andreas Longva<br/>
+ © Bastian Köcher<br/>
+ © Brook Heisler<br/>
+ © Darin Morrison<br/>
+ © David Tolnay<br/>
+ © Jonas Schievink<br/>
+ © Jonathan Reem<br/>
+ © Josh Triplett<br/>
+ © Michael Layzell<br/>
+ © Ryan Scheel<br/>
+ © Steven Fackler<br/>
+ © Sun Microsystems, Inc.<br/>
+ © Wadelma<br/>
+ © Without Boats
+</p></div>
+<div class='fossLicense' tag='Boost-1.0'>
+<p class=spdxName>Boost-1.0 License</p>
+<p>Permission is hereby granted, free of charge, to any person or organization obtaining a copy of the software and accompanying documentation covered by this license (the "Software") to use, reproduce, display, distribute, execute, and transmit the Software, and to prepare derivative works of the Software, and to permit third-parties to whom the Software is furnished to do so, all subject to the following: </p>
+<p>The copyright notices in the Software and this entire statement, including the above license grant, this restriction and the following disclaimer, must be included in all copies of the Software, in whole or in part, and all derivative works of the Software, unless such copies or derivative works are solely in the form of machine-executable object code generated by a source language processor. </p>
+<p>THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDERS OR ANYONE DISTRIBUTING THE SOFTWARE BE LIABLE FOR ANY DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © Myles C. Maxfield<br/>
+ © Todd Fahrner
+</p></div>
+<div class='fossLicense' tag='CC-zero-waive-1.0-us'>
+<p class=spdxName>CC-zero-waive-1.0-us License</p>
+<p>https://www.creativecommons.org/licenses/zero-waive/1.0/us/legalcode </p>
+<p>Affirmation and Waiver </p>
+<p>The person who has associated a work with this document (the "Work") affirms that he or she (the "Affirmer") is the/an author or owner of the Work. The Work may be any work of authorship, including a database. </p>
+<p>The Affirmer hereby fully, permanently and irrevocably waives and relinquishes all of her or his copyright and related or neighboring legal rights in the Work available under any federal or state law, treaty or contract, including but not limited to moral rights, publicity and privacy rights, rights protecting against unfair competition and any rights protecting the extraction, dissemination and reuse of data, whether such rights are present or future, vested or contingent (the "Waiver"). The Affirmer makes the Waiver for the benefit of the public at large and to the detriment of the Affirmer's heirs or successors. </p>
+<p>The Affirmer understands and intends that the Waiver has the effect of eliminating and entirely removing from the Affirmer's control all the copyright and related or neighboring legal rights previously held by the Affirmer in the Work, to that extent making the Work freely available to the public for any and all uses and purposes without restriction of any kind, including commercial use and uses in media and formats or by methods that have not yet been invented or conceived. Should the Waiver for any reason be judged legally ineffective in any jurisdiction, the Affirmer hereby grants a free, full, permanent, irrevocable, nonexclusive and worldwide license for all her or his copyright and related or neighboring legal rights in the Work. </p>
+<p>The Affirmer understands and acknowledges that Creative Commons is not a party to the Waiver and has no duty or obligation with respect to the Waiver or use of the Work. </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 2000-2001 University of Notre Dame<br/>
+ © 2002-2003 Trustees of Indiana University
+</p></div>
+<div class='fossLicense' tag='Caramel'>
+<p class=spdxName>Caramel License</p>
+<p>Indiana University has the exclusive rights to license this product under the following license. </p>
+<p>Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met: </p>
+<ul><li>All redistributions of source code must retain the above copyright notice, the list of authors in the original source code, this list of conditions and the disclaimer listed in this license; </li></ul>
+<ul><li>All redistributions in binary form must reproduce the above copyright notice, this list of conditions and the disclaimer listed in this license in the documentation and/or other materials provided with the distribution; </li></ul>
+<ul><li>Any documentation included with all redistributions must include the following acknowledgement: </li></ul>
+<p>"This product includes software developed at the University of Notre Dame and the Pervasive Technology Labs at Indiana University. For technical information contact Andrew Lumsdaine at the Pervasive Technology Labs at Indiana University.  For administrative and license questions contact the Advanced Research and Technology Institute at 351 West 10th Street.  Indianapolis, Indiana 46202, phone 317-278-4100, fax 317-274-5902." </p>
+<p>Alternatively, this acknowledgement may appear in the software itself, and wherever such third-party acknowledgments normally appear. </p>
+<ul><li>The name Indiana University, the University of Notre Dame or "Caramel" shall not be used to endorse or promote products derived from this software without prior written permission from Indiana University.  For written permission, please contact Indiana University Advanced Research &amp; Technology Institute. </li></ul>
+<ul><li>Products derived from this software may not be called "Caramel", nor may Indiana University, the University of Notre Dame or "Caramel" appear in their name, without prior written permission of Indiana University Advanced Research &amp; Technology Institute. </li></ul>
+<p>Indiana University provides no reassurances that the source code provided does not infringe the patent or any other intellectual property rights of any other entity.  Indiana University disclaims any liability to any recipient for claims brought by any other entity based on infringement of intellectual property rights or otherwise. </p>
+<p>LICENSEE UNDERSTANDS THAT SOFTWARE IS PROVIDED "AS IS" FOR WHICH NO WARRANTIES AS TO CAPABILITIES OR ACCURACY ARE MADE. INDIANA UNIVERSITY GIVES NO WARRANTIES AND MAKES NO REPRESENTATION THAT SOFTWARE IS FREE OF INFRINGEMENT OF THIRD PARTY PATENT, COPYRIGHT, OR OTHER PROPRIETARY RIGHTS. INDIANA UNIVERSITY MAKES NO WARRANTIES THAT SOFTWARE IS FREE FROM "BUGS", "VIRUSES", "TROJAN HORSES", "TRAP DOORS", "WORMS", OR OTHER HARMFUL CODE. LICENSEE ASSUMES THE ENTIRE RISK AS TO THE PERFORMANCE OF SOFTWARE AND/OR ASSOCIATED MATERIALS, AND TO THE PERFORMANCE AND VALIDITY OF INFORMATION GENERATED USING SOFTWARE. </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 2018 The Chromium Authors
+</p></div>
+<div class='fossLicense' tag='Chromium-BSD-style'>
+<p class=spdxName>Chromium-BSD-style License</p>
+<p>Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met: </p>
+<ul><li>Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer. </li>
+<li>Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution. </li>
+<li>Neither the name of Google Inc. nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission. </li></ul>
+<p>THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE. </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 2002-2006 CrystalClear Software, Inc
+</p></div>
+<div class='fossLicense' tag='CrystalClear'>
+<p class=spdxName>CrystalClear License</p>
+<p>Permission to use, copy, modify, distribute and sell this software and its documentation for any purpose is hereby granted without fee, provided that the above copyright notice appear in all copies and that both that copyright notice and this permission notice appear in supporting documentation. CrystalClear Software makes no representations about the suitability of this software for any purpose.  It is provided "as is" without express or implied warranty. </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 2006-2007 Behdad Esfahbod
+</p></div>
+<div class='fossLicense' tag='Example'>
+<p class=spdxName>Example License</p>
+<p>Permission to use, copy, modify, distribute, and sell this example for any purpose is hereby granted without fee. It is provided "as is" without express or implied warranty. </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 1995-2017 Jean-loup Gailly<br/>
+ © 1995-2017 Mark Adler<br/>
+ © 2003-2008 Christopher Schmidt &lt;crschmidt@crschmidt.net&gt;<br/>
+ © 2005-2008 Uldis Bojars &lt;uldis.bojars@deri.org&gt;<br/>
+ © 2005-2011 David Schultz<br/>
+ © 2006-2009 Graydon Hoare<br/>
+ © 2007-2008 Sergio Fernández &lt;sergio.fernandez@fundacionctic.org&gt;<br/>
+ © 2007-2012, David Robillard &lt;http://drobilla.net&gt;<br/>
+ © 2008, 2009, Bjoern Hoehrmann &lt;bjoern@hoehrmann.de&gt;<br/>
+ © 2009, Thomas Robinson &lt;280north.com&gt;<br/>
+ © 2009-2013 Mozilla Foundation<br/>
+ © 2009-2016 compiler-builtins Developers<br/>
+ © 2010-2011 Dmitry Vyukov<br/>
+ © 2010-2020 The Rust Project Developers<br/>
+ © 2011-2015, Vitaly Puzrin<br/>
+ © 2011-2016, Heather Arthur &lt;fayearthur@gmail.com&gt;<br/>
+ © 2012, 2013, Thorsten Lorenz &lt;thlorenz@gmx.de&gt;<br/>
+ © 2012, James Halliday &lt;mail@substack.net&gt;<br/>
+ © 2012, TJ Holowaychuk &lt;tj@vision-media.ca&gt;<br/>
+ © 2012-2014, Raynos.<br/>
+ © 2012-2017, Ingvar Stepanyan<br/>
+ © 2012-2018 Free Software Foundation, Inc.<br/>
+ © 2012-2022, various contributors (see AUTHORS)<br/>
+ © 2012-2025, Sebastien Rombauts (sebastien.rombauts@gmail.com)<br/>
+ © 2013 Koka El Kiwi<br/>
+ © 2013, 2017, Andrey Sitnik &lt;andrey@sitnik.ru&gt;<br/>
+ © 2013, Dominic Tarr<br/>
+ © 2013, James Halliday &lt;mail@substack.net&gt;<br/>
+ © 2013, Julian Gruber &lt;julian@juliangruber.com&gt;<br/>
+ © 2013, Kael Zhang &lt;i@kael.me&gt;, contributors<br/>
+ © 2013, Thorsten Lorenz.<br/>
+ © 2013-2014 The Algebra Developers<br/>
+ © 2013-2017, 2019, 2024, 2026<br/>
+ © 2013-2018 The Gtk-rs Project Developers<br/>
+ © 2013-2018 The Servo Project Developers<br/>
+ © 2013-2019 Sébastien Crozet<br/>
+ © 2013-2019, Ivan Nikulin (ifaaan@gmail.com, https://github.com/inikulin)<br/>
+ © 2014 Alex Crichton<br/>
+ © 2014 Armin Ronacher<br/>
+ © 2014 Benjamin Sago<br/>
+ © 2014 Ning Sun<br/>
+ © 2014 Paho Lurie-Gregg<br/>
+ © 2014, 2022, Andrey Sitnik &lt;andrey@sitnik.ru&gt; and other contributors<br/>
+ © 2014, Blake Embrey (hello@blakeembrey.com)<br/>
+ © 2014, Call-Em-All<br/>
+ © 2014, Dave Justice<br/>
+ © 2014, Peter Thorson.<br/>
+ © 2014, Stefan Thomas<br/>
+ © 2014-2016 Simon Sapin<br/>
+ © 2014-2016, Jon Schlinkert<br/>
+ © 2014-2017 Kang Seonghoon and contributors<br/>
+ © 2014-2017, 2020, 2021, 2023, Titus Wormer &lt;tituswormer@gmail.com&gt;<br/>
+ © 2014-2017, Jon Schlinkert.<br/>
+ © 2014-2017, TJ Holowaychuk &lt;tj@vision-media.ca&gt;<br/>
+ © 2014-2018 Jorge Aparicio<br/>
+ © 2014-2018, Simon Lydell<br/>
+ © 2014-2020 Optimal Computing (NZ) Ltd<br/>
+ © 2014-2020, Teambition<br/>
+ © 2015 Alex Daniel Jones<br/>
+ © 2015 Bartłomiej Kamiński<br/>
+ © 2015 Brendan Zabarauskas<br/>
+ © 2015 Brian Vincent<br/>
+ © 2015 Connor Hilarides<br/>
+ © 2015 Corey Richardson<br/>
+ © 2015 Danny Guo<br/>
+ © 2015 Dmitry Roschin<br/>
+ © 2015 Gigih Aji Ibrahim<br/>
+ © 2015 Johann Hofmann<br/>
+ © 2015 John Nagle<br/>
+ © 2015 Jordan Miner<br/>
+ © 2015 Marvin Löbel<br/>
+ © 2015 Milo Yip<br/>
+ © 2015 Pyfisch<br/>
+ © 2015 Sean McArthur<br/>
+ © 2015 Steven Allen<br/>
+ © 2015 THL A29 Limited, a Tencent company<br/>
+ © 2015 The assert_cli Developers<br/>
+ © 2015 The quick-error Developers<br/>
+ © 2015 The rust-unreachable Developers<br/>
+ © 2015 arcnmx<br/>
+ © 2015 const-cstr developers<br/>
+ © 2015 grabbag contributors<br/>
+ © 2015 nwin<br/>
+ © 2015 skdltmxn<br/>
+ © 2015, Andres Suarez &lt;zertosh@gmail.com&gt;<br/>
+ © 2015, Brian Donovan<br/>
+ © 2015, David Clark<br/>
+ © 2015, Dmitry Ivanov<br/>
+ © 2015, Eugene Sharygin<br/>
+ © 2015, JD Ballard<br/>
+ © 2015, Jason Quense<br/>
+ © 2015, Javier Blanco<br/>
+ © 2015, Mapbox<br/>
+ © 2015, Matteo Collina &lt;matteo.collina@gmail.com&gt;<br/>
+ © 2015, Microsoft Corporation.<br/>
+ © 2015, Rich Harris<br/>
+ © 2015, Shibao HONG (shibaohong@outlook.com)<br/>
+ © 2015, Titus Wormer &lt;tituswormer@gmail.com&gt;<br/>
+ © 2015, Vitaly Puzrin, Alex Kocharin.<br/>
+ © 2015-2016 Kevin B. Knapp<br/>
+ © 2015-2016 Peter Atashian<br/>
+ © 2015-2016 Victor Brekenfeld<br/>
+ © 2015-2016 clap-rs contributors<br/>
+ © 2015-2017 Andrew Gallant<br/>
+ © 2015-2017 Doug Tangren<br/>
+ © 2015-2017, Evgeny Poberezkin<br/>
+ © 2015-2018 Guillaume Gomez<br/>
+ © 2015-2018 winapi-rs developers<br/>
+ © 2015-2020 Ashish Myles and contributors<br/>
+ © 2015-2020, [these people](https://github.com/Rich-Harris/estree-walker/graphs/contributors)<br/>
+ © 2015-2021 Ulrik Sverdrup (bluss)<br/>
+ © 2015-2025, Sebastien Rombauts (sebastien.rombauts@gmail.com)<br/>
+ © 2016 A.J. Gardner<br/>
+ © 2016 FullContact, Inc.<br/>
+ © 2016 Itoa Developers<br/>
+ © 2016 Jan Hudec<br/>
+ © 2016 Junfeng Liu<br/>
+ © 2016 Kathryn Long<br/>
+ © 2016 Martin Geisler<br/>
+ © 2016 Nika Layzell<br/>
+ © 2016 Oleksii Rudenko<br/>
+ © 2016 Remi Rampin and adler32-rs contributors<br/>
+ © 2016 The multipart Crate Developers<br/>
+ © 2016 Ticki<br/>
+ © 2016 Titus Wormer<br/>
+ © 2016 base-x contributors<br/>
+ © 2016 bitbegin<br/>
+ © 2016 lazy-static.rs Developers<br/>
+ © 2016 oyvindln<br/>
+ © 2016, Paul Dreik (github@pauldreik.se)<br/>
+ © 2016, rhysd<br/>
+ © 2016, tomykaira<br/>
+ © 2016-2017 The Fuchsia Authors<br/>
+ © 2016-2018 Nuxi<br/>
+ © 2016-2020, Sebastien Rombauts (sebastien.rombauts@gmail.com)<br/>
+ © 2016-2025, Sebastien Rombauts (sebastien.rombauts@gmail.com)<br/>
+ © 2017 Aaron Power<br/>
+ © 2017 Frommi<br/>
+ © 2017 Jan Bujak<br/>
+ © 2017 Nick Stevens<br/>
+ © 2017 Redox OS Developers<br/>
+ © 2017 Robert Grosse<br/>
+ © 2017 Serde Developers<br/>
+ © 2017 Tim Visée<br/>
+ © 2017 proc-macro-nested contributors<br/>
+ © 2017, 2018, Fredrik Nicol<br/>
+ © 2017, 2020, Menglin "Mark" Xu &lt;mark@remarkablemark.org&gt;<br/>
+ © 2017, Evgeny Poberezkin<br/>
+ © 2017, Sergey Rubanov (https://github.com/chicoxyzzy)<br/>
+ © 2017, Smooth Code<br/>
+ © 2017, Titus Wormer &lt;tituswormer@gmail.com&gt;<br/>
+ © 2017, Victor Felder &lt;victor@draft.li&gt;<br/>
+ © 2017-2018 Amanieu d'Antras<br/>
+ © 2017-2018 Jason Lingle<br/>
+ © 2017-2018 Sergio Benitez<br/>
+ © 2017-2019 The proptest developers<br/>
+ © 2017-2020 Gilad Naaman<br/>
+ © 2018 Dragoș Tiselice<br/>
+ © 2018 R. Janis Goldschmidt<br/>
+ © 2018 Reizner Evgeniy<br/>
+ © 2018 Sam Rijs, Alex Crichton and contributors<br/>
+ © 2018 Syn Developers<br/>
+ © 2018 The predicates-rs Project Developers<br/>
+ © 2018 Ulf Adams<br/>
+ © 2018, Logan Smyth &lt;loganfsmyth@gmail.com&gt;<br/>
+ © 2018, Made With MOXY Lda &lt;hello@moxy.studio&gt;<br/>
+ © 2018, Toru Nagashima<br/>
+ © 2018-2021 Developers of the Rand project<br/>
+ © 2018-2021, Josh Junon<br/>
+ © 2019 Embark Studios<br/>
+ © 2019 Hao Hou<br/>
+ © 2019 Jacob Pratt<br/>
+ © 2019 Peter Glotfelty<br/>
+ © 2019, 2021, typescript-eslint and other contributors<br/>
+ © 2019, 2022, Justin Ridgewell &lt;jridgewell@google.com&gt;<br/>
+ © 2019, Alexander Reardon<br/>
+ © 2019, Jared Lunde<br/>
+ © 2019, Maximilian Bachmann (contact@maxbachmann.de)<br/>
+ © 2019, Maximilian Bachmann (github@maxbachmann)<br/>
+ © 2019, RollupJS Plugin Contributors (https://github.com/rollup/plugins/graphs/contributors)<br/>
+ © 2019-2020 CreepySkeleton<br/>
+ © 2019-2020 Daniel Gee<br/>
+ © 2019-2025, Sebastien Rombauts (sebastien.rombauts@gmail.com)<br/>
+ © 2020 Ralf Jung<br/>
+ © 2020, Christian Murphy<br/>
+ © 2020, Filament (Anomalous Technologies Limited)<br/>
+ © 2020, GitHub user u/garronej<br/>
+ © 2020, Kelvin Hammond (hammond.kelvin@gmail.com)<br/>
+ © 2020, Kent C. Dodds<br/>
+ © 2020-2025, Sebastien Rombauts (sebastien.rombauts@gmail.com)<br/>
+ © 2021 DutchGhost<br/>
+ © 2021 matrixmultiply authors<br/>
+ © 2021, Rongjian Zhang<br/>
+ © 2022, Inspect JS<br/>
+ © 2022, Robin E. R. Davies<br/>
+ © 2022-2026, Robin Davies<br/>
+ © 2023, Abdullah Atta<br/>
+ © 2023, Boshen<br/>
+ © 2024, Madeline Gurriarán<br/>
+ © Aaron Trent<br/>
+ © Alexander Huszagh<br/>
+ © Alexis Beingessner<br/>
+ © Andreas Longva<br/>
+ © Arnaud Barré (https://github.com/ArnaudBarre)<br/>
+ © Bastian Köcher<br/>
+ © Brook Heisler<br/>
+ © Darin Morrison<br/>
+ © David Tolnay<br/>
+ © Denis Malinochkin<br/>
+ © Emotion team and other contributors<br/>
+ © Espen Hovlandsdal<br/>
+ © Facebook, Inc. and its affiliates.<br/>
+ © Feross Aboukhadijeh<br/>
+ © Gabriel Hernandez<br/>
+ © George Zahariev<br/>
+ © Jeremy Ashkenas<br/>
+ © Jonas Schievink<br/>
+ © Jonathan Reem<br/>
+ © Jordan Harband and contributors<br/>
+ © Josh Triplett<br/>
+ © Kevin Mårtensson &lt;kevinmartensson@gmail.com&gt; (github.com/kevva)<br/>
+ © Luke Edwards &lt;luke.edwards05@gmail.com&gt; (lukeed.com)<br/>
+ © Meta Platforms, Inc. and affiliates.<br/>
+ © Michael Layzell<br/>
+ © OpenJS Foundation and other contributors &lt;https://openjsf.org/&gt;<br/>
+ © OpenJS Foundation and other contributors, &lt;www.openjsf.org&gt;<br/>
+ © Roberto Figliè<br/>
+ © Robin E.R. Davies<br/>
+ © Roy Riojas &amp; Jared Wray<br/>
+ © Roy Riojas and Jared Wray<br/>
+ © Ryan Scheel<br/>
+ © Sindre Sorhus &lt;sindresorhus@gmail.com&gt; (https://sindresorhus.com)<br/>
+ © Sindre Sorhus &lt;sindresorhus@gmail.com&gt; (sindresorhus.com)<br/>
+ © Steven Fackler<br/>
+ © Sun Microsystems, Inc.<br/>
+ © Wadelma<br/>
+ © Without Boats
+</p></div>
+<div class='fossLicense' tag='Expat'>
+<p class=spdxName>Expat License</p>
+<p>Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: </p>
+<p>The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. </p>
+<p>THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 2008 Tim Toolan
+</p></div>
+<div class='fossLicense' tag='FSFAP'>
+<p class=spdxName>FSFAP License</p>
+<p>Copying and distribution of this file, with or without modification, are permitted in any medium without royalty provided the copyright notice and this notice are preserved. This file is offered as-is, without any warranty. </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 1994 Hewlett-Packard Company<br/>
+ © 1996 Silicon Graphics Computer Systems, Inc<br/>
+ © 1996-1997 Silicon Graphics Computer Systems, Inc<br/>
+ © 1996-1998 Silicon Graphics Computer Systems, Inc<br/>
+ © 2000 David Abrahams<br/>
+ © 2001 Jeremy G. Siek<br/>
+ © 2002 The Trustees of Indiana University<br/>
+ © 2003-2022 Joaquín M López Muñoz<br/>
+ © 2003-2022 Joaqu�n M Lopez Munoz
+</p></div>
+<div class='fossLicense' tag='HP'>
+<p class=spdxName>HP License</p>
+<p>Permission to use, copy, modify, distribute and sell this software and its documentation for any purpose is hereby granted without fee, provided that the above copyright notice appear in all copies and that both that copyright notice and this permission notice appear in supporting documentation. Hewlett-Packard Company makes no representations about the suitability of this software for any purpose.  It is provided "as is" without express or implied warranty. </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 1997-2002 International Business Machines Corporation and others<br/>
+ © 2002 Red Hat
+</p></div>
+<div class='fossLicense' tag='ICU'>
+<p class=spdxName>ICU License</p>
+<p>Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software") to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, provided that the above copyright notice(s) and this permission notice appear in all copies of the Software and that both the above copyright notice(s) and this permission notice appear in supporting documentation. </p>
+<p>THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF THIRD PARTY RIGHTS. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR HOLDERS INCLUDED IN THIS NOTICE BE LIABLE FOR ANY CLAIM, OR ANY SPECIAL INDIRECT OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE. </p>
+<p>Except as contained in this notice, the name of a copyright holder shall not be used in advertising or otherwise to promote the sale, use or other dealings in this Software without prior written authorization of the copyright holder. </p>
+<p>All trademarks and registered trademarks mentioned herein are the property of their respective owners. </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 2000-2002 Richard W.E. Furse, Paul Barton-Davis, Stefan Westerfeld<br/>
+ © 2006-2020 Steve Harris, David Robillard<br/>
+ © 2007-2023 David Robillard &lt;https://drobilla.net&gt;<br/>
+ © 2008 Krzysztof Foltman<br/>
+ © 2009, Lars Luthman &lt;lars.luthman@gmail.com&gt;<br/>
+ © 2011-2014 Alessio Treglia &lt;alessio@debian.org&gt;<br/>
+ © 2011-2023, Isaac Z. Schlueter and Contributors<br/>
+ © 2012-2022, David Robillard &lt;d@drobilla.net&gt;<br/>
+ © 2013-2016 Jaromír Mikeš &lt;mira.mikes@seznam.cz&gt;<br/>
+ © 2015, 2019, Elan Shanker<br/>
+ © 2015, 2019, Elan Shanker, 2021, Blaine Bublitz &lt;blaine.bublitz@gmail.com&gt;, Eric Schoffstall &lt;yo@contra.io&gt; and other contributors<br/>
+ © 2015-2020, Matteo Collina &lt;matteo.collina@gmail.com&gt;<br/>
+ © 2018, Eemeli Aro &lt;eemeli@gmail.com&gt;<br/>
+ © 2018, Kilian Valkhof<br/>
+ © 2018-2025, Andrea Giammarchi, @WebReflection<br/>
+ © 2020-2022 Dennis Braun &lt;d_braun@kabelmail.de&gt;<br/>
+ © 2021-2024, Oleksii Raspopov, Kostiantyn Denysov, Anton Verinov<br/>
+ © Felix Böhm
+</p></div>
+<div class='fossLicense' tag='ISC'>
+<p class=spdxName>ISC License</p>
+<p>Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby granted, provided that the above copyright notice and this permission notice appear in all copies. </p>
+<p>THIS SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE. </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 1993, 1995 Christopher Seiwald<br/>
+ © 1993, 1995, 2000 Christopher Seiwald<br/>
+ © 1993, 2000 Christopher Seiwald<br/>
+ © 1993-1995 Christopher Seiwald<br/>
+ © 1993-1995, 2000 Christopher Seiwald<br/>
+ © 1993-2002 Christopher Seiwald<br/>
+ © 1993-2002 Perforce Software, Inc<br/>
+ © 2001-2004 David Abrahams<br/>
+ © 2001-2006 David Abrahams<br/>
+ © 2002-2006 Rene Rivera<br/>
+ © 2003-2006 Vladimir Prus<br/>
+ © 2005 Reece H. Dunn<br/>
+ © 2005 Rene Rivera<br/>
+ © 2005, 2007 Rene Rivera<br/>
+ © 2005, 2018 Rene Rivera<br/>
+ © 2007 Noel Belcourt<br/>
+ © 2011 Steven Watanabe<br/>
+ © 2015 Artur Shepilko<br/>
+ © 2018-2022 Rene Rivera<br/>
+ © 2020 Nikita Kniazev<br/>
+ © 2020 René Ferdinand Rivera Morell<br/>
+ © 2020, 2022 René Ferdinand Rivera Morell<br/>
+ © 2022 René Ferdinand Rivera Morell
+</p></div>
+<div class='fossLicense' tag='Jam'>
+<p class=spdxName>Jam License</p>
+<p>License is hereby granted to use this software and distribute it freely, as long as this copyright notice is retained and modifications are clearly marked.  ALL WARRANTIES ARE HEREBY DISCLAIMED. </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 2001-2003 William E. Kempf<br/>
+ © 2004-2012 Ion Gaztañaga<br/>
+ © 2004-2012 Ion Gazta�aga
+</p></div>
+<div class='fossLicense' tag='Kempf'>
+<p class=spdxName>Kempf License</p>
+<p>Permission to use, copy, modify, distribute and sell this software and its documentation for any purpose is hereby granted without fee, provided that the above copyright notice appear in all copies and that both that copyright notice and this permission notice appear in supporting documentation.  William E. Kempf makes no representations about the suitability of this software for any purpose.  It is provided "as is" without express or implied warranty. </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 1997-2002 International Business Machines Corporation and others<br/>
+ © 1998 - 2000, 2005 Red Hat, Inc.<br/>
+ © 1999 - 2003 Ximian, Inc.<br/>
+ © 1999 Michael Zucchi<br/>
+ © 1999-2006  Red Hat Software<br/>
+ © 1999-2019  Red Hat<br/>
+ © 2000       SuSE Linux Ltd<br/>
+ © 2000 Eazel, Inc.<br/>
+ © 2000 Red Hat<br/>
+ © 2000, 2005 Keith Packard<br/>
+ © 2000-2002  Tor Lillqvist<br/>
+ © 2001       Alexander Larsson<br/>
+ © 2001       Hans Breuer<br/>
+ © 2001       Sun Microsystems<br/>
+ © 2001, 2002, 2006 Behdad Esfahbod<br/>
+ © 2002 - 2005 Dom Lachowicz &lt;cinamod@hotmail.com&gt;<br/>
+ © 2002 Matthias Clasen<br/>
+ © 2002 Red Hat<br/>
+ © 2002-2020  Matthias Clasen<br/>
+ © 2003       Noah Levitt<br/>
+ © 2003 - 2005 Caleb Moore &lt;c.moore@student.unsw.edu.au&gt;<br/>
+ © 2003 Theppitak Karoonboonyanan<br/>
+ © 2005       Amit Aronovitch<br/>
+ © 2005-2007  Imendio AB<br/>
+ © 2006 Red Hat<br/>
+ © 2006 Robert Staudinger &lt;robert.staudinger@gmail.com&gt;<br/>
+ © 2006 Sharif FarsiWeb, Inc.<br/>
+ © 2007       Novell, Inc<br/>
+ © 2008       Jürg Billeter<br/>
+ © 2010 - 2012 Christian Persch<br/>
+ © 2010 Igalia, S.L.<br/>
+ © 2010, 2012 Kristian Rietveld<br/>
+ © 2012       Emmanuele Bassi<br/>
+ © 2012       Ryan Lortie<br/>
+ © 2013, Canonical Ltd.<br/>
+ © 2015 The Chromium Authors<br/>
+ © 2016       Chun-wei Fan<br/>
+ © 2017 Google, Inc.<br/>
+ © 2018 Google<br/>
+ © 2021       Benjamin Otte<br/>
+ © 2021       GNOME Foundation<br/>
+ © 2021       Jordi Mas i Hernàndez<br/>
+ © 2021       Red Hat, Inc.<br/>
+ © Abigail Brady<br/>
+ © Changwoo Ryu<br/>
+ © Chookij Vanatham<br/>
+ © Havoc Pennington<br/>
+ © Karl Koehler<br/>
+ © Owen Taylor<br/>
+ © Regents of the University of California<br/>
+ © Roozbeh Pournader<br/>
+ © Sivaraj Doddannan<br/>
+ © Sun Microsystems, Inc., and other parties
+</p></div>
+<div class='fossLicense' tag='LGPL-2+'>
+<p class=spdxName>LGPL-2+ License</p>
+<p>This library is free software; you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version. </p>
+<p>This library is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU Lesser General Public License for more details. </p>
+<p>On Debian systems, the complete text of the GNU Lesser General Public License version 2 can be found in "/usr/share/common-licenses/LGPL-2". </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 1991, 1999, Free Software Foundation, Inc.
+</p></div>
+<div class='fossLicense' tag='LGPL-2.1'>
+<p class=spdxName>LGPL-2.1 License</p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 1999-2006  Red Hat Software<br/>
+ © 1999-2019  Red Hat<br/>
+ © 2000       SuSE Linux Ltd<br/>
+ © 2000, 2005 Keith Packard<br/>
+ © 2000-2002  Tor Lillqvist<br/>
+ © 2001       Alexander Larsson<br/>
+ © 2001       Hans Breuer<br/>
+ © 2001       Sun Microsystems<br/>
+ © 2001, 2002, 2006 Behdad Esfahbod<br/>
+ © 2002-2020  Matthias Clasen<br/>
+ © 2003       Noah Levitt<br/>
+ © 2005       Amit Aronovitch<br/>
+ © 2005-2007  Imendio AB<br/>
+ © 2007       Novell, Inc<br/>
+ © 2008       Jürg Billeter<br/>
+ © 2009-2011 Jaromír Mikeš &lt;mira.mikes@seznam.cz&gt;<br/>
+ © 2010, 2012 Kristian Rietveld<br/>
+ © 2010-2012 Alessio Treglia &lt;alessio@debian.org&gt;<br/>
+ © 2012       Emmanuele Bassi<br/>
+ © 2012       Ryan Lortie<br/>
+ © 2016       Chun-wei Fan<br/>
+ © 2016-2021, KISTLER INSTRUMENTE AG, Winterthur, Switzerland<br/>
+ © 2016-2024, Stanislav Angelovic &lt;stanislav.angelovic@protonmail.com&gt;<br/>
+ © 2020-2022 Dennis Braun &lt;d_braun@kabelmail.de&gt;<br/>
+ © 2021       Benjamin Otte<br/>
+ © 2021       GNOME Foundation<br/>
+ © 2021       Jordi Mas i Hernàndez<br/>
+ © 2021       Red Hat, Inc.<br/>
+ © Abigail Brady<br/>
+ © Changwoo Ryu<br/>
+ © Chookij Vanatham<br/>
+ © Havoc Pennington<br/>
+ © Karl Koehler<br/>
+ © Owen Taylor<br/>
+ © Roozbeh Pournader<br/>
+ © Sivaraj Doddannan
+</p></div>
+<div class='fossLicense' tag='LGPL-2.1+'>
+<p class=spdxName>LGPL-2.1+ License</p>
+<p>This library is free software; you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation; either version 2.1 of the License, or (at your option) any later version. </p>
+<p>This library is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU Lesser General Public License for more details. </p>
+<p>On Debian systems, the complete text of the GNU Lesser General Public License version 2.1 can be found in "/usr/share/common-licenses/LGPL-2.1". </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © (no info) Igor Sysoev<br/>
+ © (no info) Joyent, Inc.<br/>
+ © 1995 Gerald I. Evenden<br/>
+ © 1995, 2003, 2006, 2008 Gerald I. Evenden<br/>
+ © 2000 Frank Warmerdam<br/>
+ © 2000, 2002 Frank Warmerdam<br/>
+ © 2001 Thomas Flemming<br/>
+ © 2004 Gerald I. Evenden<br/>
+ © 2006 Stephan Diederich<br/>
+ © 2007-2015 Barend Gehrels<br/>
+ © 2008-2012 Barend Gehrels<br/>
+ © 2008-2015 Barend Gehrels<br/>
+ © 2011 Hannes Hofmann<br/>
+ © 2011-2012 Martin Lambers<br/>
+ © 2012 Martin Raspaud<br/>
+ © 2014 Feng Qiang<br/>
+ © 2017-2019 Oracle and/or its affiliates<br/>
+ © 2017-2022 Oracle and/or its affiliates
+</p></div>
+<div class='fossLicense' tag='MIT'>
+<p class=spdxName>MIT License</p>
+<p>Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: </p>
+<p>The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. </p>
+<p>THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 1995-2017 Jean-loup Gailly<br/>
+ © 1995-2017 Mark Adler<br/>
+ © 2005-2011 David Schultz<br/>
+ © 2006-2009 Graydon Hoare<br/>
+ © 2009-2011, Mozilla Foundation and contributors<br/>
+ © 2009-2013 Mozilla Foundation<br/>
+ © 2009-2016 compiler-builtins Developers<br/>
+ © 2010-2011 Dmitry Vyukov<br/>
+ © 2010-2020 The Rust Project Developers<br/>
+ © 2012-2018 Free Software Foundation, Inc.<br/>
+ © 2013 Koka El Kiwi<br/>
+ © 2013-2014 The Algebra Developers<br/>
+ © 2013-2018 The Gtk-rs Project Developers<br/>
+ © 2013-2018 The Servo Project Developers<br/>
+ © 2013-2019 Sébastien Crozet<br/>
+ © 2014 Alex Crichton<br/>
+ © 2014 Armin Ronacher<br/>
+ © 2014 Benjamin Sago<br/>
+ © 2014 Ning Sun<br/>
+ © 2014 Paho Lurie-Gregg<br/>
+ © 2014-2016 Simon Sapin<br/>
+ © 2014-2017 Kang Seonghoon and contributors<br/>
+ © 2014-2018 Jorge Aparicio<br/>
+ © 2014-2020 Optimal Computing (NZ) Ltd<br/>
+ © 2015 Alex Daniel Jones<br/>
+ © 2015 Bartłomiej Kamiński<br/>
+ © 2015 Brendan Zabarauskas<br/>
+ © 2015 Brian Vincent<br/>
+ © 2015 Connor Hilarides<br/>
+ © 2015 Corey Richardson<br/>
+ © 2015 Danny Guo<br/>
+ © 2015 Dmitry Roschin<br/>
+ © 2015 Gigih Aji Ibrahim<br/>
+ © 2015 Johann Hofmann<br/>
+ © 2015 John Nagle<br/>
+ © 2015 Jordan Miner<br/>
+ © 2015 Marvin Löbel<br/>
+ © 2015 Milo Yip<br/>
+ © 2015 Pyfisch<br/>
+ © 2015 Sean McArthur<br/>
+ © 2015 Steven Allen<br/>
+ © 2015 THL A29 Limited, a Tencent company<br/>
+ © 2015 The assert_cli Developers<br/>
+ © 2015 The quick-error Developers<br/>
+ © 2015 The rust-unreachable Developers<br/>
+ © 2015 arcnmx<br/>
+ © 2015 const-cstr developers<br/>
+ © 2015 grabbag contributors<br/>
+ © 2015 nwin<br/>
+ © 2015 skdltmxn<br/>
+ © 2015-2016 Kevin B. Knapp<br/>
+ © 2015-2016 Peter Atashian<br/>
+ © 2015-2016 Victor Brekenfeld<br/>
+ © 2015-2016 clap-rs contributors<br/>
+ © 2015-2017 Andrew Gallant<br/>
+ © 2015-2017 Doug Tangren<br/>
+ © 2015-2018 Guillaume Gomez<br/>
+ © 2015-2018 winapi-rs developers<br/>
+ © 2015-2020 Ashish Myles and contributors<br/>
+ © 2015-2021 Ulrik Sverdrup (bluss)<br/>
+ © 2016 A.J. Gardner<br/>
+ © 2016 FullContact, Inc.<br/>
+ © 2016 Itoa Developers<br/>
+ © 2016 Jan Hudec<br/>
+ © 2016 Junfeng Liu<br/>
+ © 2016 Kathryn Long<br/>
+ © 2016 Martin Geisler<br/>
+ © 2016 Nika Layzell<br/>
+ © 2016 Oleksii Rudenko<br/>
+ © 2016 Remi Rampin and adler32-rs contributors<br/>
+ © 2016 The multipart Crate Developers<br/>
+ © 2016 Ticki<br/>
+ © 2016 Titus Wormer<br/>
+ © 2016 base-x contributors<br/>
+ © 2016 bitbegin<br/>
+ © 2016 lazy-static.rs Developers<br/>
+ © 2016 oyvindln<br/>
+ © 2016-2017 The Fuchsia Authors<br/>
+ © 2016-2018 Nuxi<br/>
+ © 2017 Aaron Power<br/>
+ © 2017 Frommi<br/>
+ © 2017 Jan Bujak<br/>
+ © 2017 Nick Stevens<br/>
+ © 2017 Redox OS Developers<br/>
+ © 2017 Robert Grosse<br/>
+ © 2017 Serde Developers<br/>
+ © 2017 Tim Visée<br/>
+ © 2017 proc-macro-nested contributors<br/>
+ © 2017-2018 Amanieu d'Antras<br/>
+ © 2017-2018 Jason Lingle<br/>
+ © 2017-2018 Sergio Benitez<br/>
+ © 2017-2019 The proptest developers<br/>
+ © 2017-2020 Gilad Naaman<br/>
+ © 2018 Dragoș Tiselice<br/>
+ © 2018 R. Janis Goldschmidt<br/>
+ © 2018 Sam Rijs, Alex Crichton and contributors<br/>
+ © 2018 Syn Developers<br/>
+ © 2018 The predicates-rs Project Developers<br/>
+ © 2018 Ulf Adams<br/>
+ © 2018-2021 Developers of the Rand project<br/>
+ © 2019 Embark Studios<br/>
+ © 2019 Hao Hou<br/>
+ © 2019 Jacob Pratt<br/>
+ © 2019 Peter Glotfelty<br/>
+ © 2019-2020 CreepySkeleton<br/>
+ © 2019-2020 Daniel Gee<br/>
+ © 2020 Ralf Jung<br/>
+ © 2021 DutchGhost<br/>
+ © 2021 matrixmultiply authors<br/>
+ © Aaron Trent<br/>
+ © Alexander Huszagh<br/>
+ © Alexis Beingessner<br/>
+ © Andreas Longva<br/>
+ © Bastian Köcher<br/>
+ © Brook Heisler<br/>
+ © Darin Morrison<br/>
+ © David Tolnay<br/>
+ © Jonas Schievink<br/>
+ © Jonathan Reem<br/>
+ © Josh Triplett<br/>
+ © Michael Layzell<br/>
+ © Ryan Scheel<br/>
+ © Steven Fackler<br/>
+ © Sun Microsystems, Inc.<br/>
+ © Wadelma<br/>
+ © Without Boats<br/>
+ © under Patent Claims infringedCovered Software in the absence of
+</p></div>
+<div class='fossLicense' tag='MPL-2.0'>
+<p class=spdxName>MPL-2.0 License</p>
+<p>This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not distributed with this file, You can obtain one at http://mozilla.org/MPL/2.0/. </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 2004 Jeremy G. Siek
+</p></div>
+<div class='fossLicense' tag='NIST'>
+<p class=spdxName>NIST License</p>
+<p>Permission to use, copy, modify, and distribute this software and its documentation for any purpose and without fee is hereby granted provided that the above copyright notice appear in all copies and that both the copyright notice and this permission notice appear in supporting documentation. </p>
+<p>Neither the Author nor the Institution (National Institute of Standards and Technology) make any representations about the suitability of this software for any purpose. This software is provided "as is" without expressed or implied warranty. </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 2003 Bitstream, Inc.<br/>
+ © 2006-2010 Google Corp.<br/>
+ © 2009-2011 Understanding Limited<br/>
+ © 2010,2012-2020, Google Inc.<br/>
+ © 2010-2011 Jakub Steiner<br/>
+ © 2012-2018 Dave Gandy<br/>
+ © 2013-2017 Google Inc.<br/>
+ © 2015-2020, Google LLC.<br/>
+ © Arjen Nienhuis<br/>
+ © Khaled Hosny<br/>
+ © Sebastian Kosch
+</p></div>
+<div class='fossLicense' tag='OFL-1.1'>
+<p class=spdxName>OFL-1.1 License</p>
+<p>This Font Software is licensed under the SIL Open Font License, Version 1.1. </p>
+<p>This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL </p>
+<hr/>
+<p>SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007 </p>
+<hr/>
+<p>PREAMBLE </p>
+<p>The goals of the Open Font License (OFL) are to stimulate worldwide development of collaborative font projects, to support the font creation efforts of academic and linguistic communities, and to provide a free and open framework in which fonts may be shared and improved in partnership with others. </p>
+<p>The OFL allows the licensed fonts to be used, studied, modified and redistributed freely as long as they are not sold by themselves. The fonts, including any derivative works, can be bundled, embedded, redistributed and/or sold with any software provided that any reserved names are not used by derivative works. The fonts and derivatives, however, cannot be released under any other type of license. The requirement for fonts to remain under this license does not apply to any document created using the fonts or their derivatives. </p>
+<p>DEFINITIONS </p>
+<p>"Font Software" refers to the set of files released by the Copyright Holder(s) under this license and clearly marked as such. This may include source files, build scripts and documentation. </p>
+<p>"Reserved Font Name" refers to any names specified as such after the copyright statement(s). </p>
+<p>"Original Version" refers to the collection of Font Software components as distributed by the Copyright Holder(s). </p>
+<p>"Modified Version" refers to any derivative made by adding to,deleting, or substituting -- in part or in whole -- any of the components of the Original Version, by changing formats or by porting the Font Software to a new environment. </p>
+<p>"Author" refers to any designer, engineer, programmer, technical writer or other person who contributed to the Font Software. </p>
+<p>PERMISSION &amp; CONDITIONS </p>
+<p>Permission is hereby granted, free of charge, to any person obtaining a copy of the Font Software, to use, study, copy, merge, embed, modify, redistribute, and sell modified and unmodified copies of the Font Software, subject to the following conditions: </p>
+<p>1) Neither the Font Software nor any of its individual components, in Original or Modified Versions, may be sold by itself. </p>
+<p>2) Original or Modified Versions of the Font Software may be bundled, redistributed and/or sold with any software, provided that each copy contains the above copyright notice and this license. These can be included either as stand-alone text files, human-readable headers or in the appropriate machine-readable metadata fields within text or binary files as long as those fields can be easily viewed by the user. </p>
+<p>3) No Modified Version of the Font Software may use the Reserved Font Name(s) unless explicit written permission is granted by the corresponding Copyright Holder. This restriction only applies to the primary font name as presented to the users. </p>
+<p>4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font Software shall not be used to promote, endorse or advertise any Modified Version, except to acknowledge the contribution(s) of the Copyright Holder(s) and the Author(s) or with their explicit written permission. </p>
+<p>5) The Font Software, modified or unmodified, in part or in whole, must be distributed entirely under this license, and must not be distributed under any other license. The requirement for fonts to remain under this license does not apply to any document created using the Font Software. </p>
+<p>TERMINATION </p>
+<p>This license becomes null and void if any of the above conditions are not met. </p>
+<p>DISCLAIMER </p>
+<p>THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE. </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 2007 Alexandre Courpron<br/>
+ © 2009-2013 Ion Gaztañaga<br/>
+ © 2009-2013 Ion Gazta�aga
+</p></div>
+<div class='fossLicense' tag='OldBoost1'>
+<p class=spdxName>OldBoost1 License</p>
+<p>Permission to use, copy, modify, redistribute and sell this software, provided that this copyright notice appears on all copies of the software. </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 1999 Paul Moore<br/>
+ © 2001 Stephen Silver<br/>
+ © 2001-2002 Ronald Garcia<br/>
+ © 2003 Andre Hentz<br/>
+ © 2003 Christopher Currie<br/>
+ © 2003 David Abrahams<br/>
+ © 2003 Douglas Gregor<br/>
+ © 2004 Ralf Mattethat<br/>
+ © 2006 Rene Rivera<br/>
+ © 2007 Andy Tompkins<br/>
+ © 2007-2011 Andy Tompkins<br/>
+ © 2007-2014 Ion Gaztañaga<br/>
+ © 2007-2014 Ion Gazta�aga<br/>
+ © 2015 Robert Ramey<br/>
+ © 2018-2019 James E. King III<br/>
+ © 2019 James E. King III
+</p></div>
+<div class='fossLicense' tag='OldBoost2'>
+<p class=spdxName>OldBoost2 License</p>
+<p>Permission to copy, use, modify, sell and distribute this software is granted provided this copyright notice appears in all copies.  This software is provided "as is" without express or implied warranty, and with no claim as to its suitability for any purpose. </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 2001-2003 Douglas Gregor
+</p></div>
+<div class='fossLicense' tag='OldBoost3'>
+<p class=spdxName>OldBoost3 License</p>
+<p>Permission to copy, use, sell and distribute this software is granted provided this copyright notice appears in all copies. Permission to modify the code and to distribute modified code is granted provided this copyright notice appears in all copies, and a notice that the code was modified is included with the copyright notice. </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 2000 Steven Knight<br/>
+ © 2002-2003 David Abrahams<br/>
+ © 2002-2003 Vladimir Prus<br/>
+ © 2006 Rene Rivera
+</p></div>
+<div class='fossLicense' tag='Python'>
+<p class=spdxName>Python License</p>
+<p>This module is free software, and you may redistribute it and/or modify it under the same terms as Python itself, so long as this copyright message and disclaimer are retained in their original form. </p>
+<p>IN NO EVENT SHALL THE AUTHOR BE LIABLE TO ANY PARTY FOR DIRECT, INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES ARISING OUT OF THE USE OF THIS CODE, EVEN IF THE AUTHOR HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGE. </p>
+<p>THE AUTHOR SPECIFICALLY DISCLAIMS ANY WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE.  THE CODE PROVIDED HEREUNDER IS ON AN "AS IS" BASIS, AND THERE IS NO OBLIGATION WHATSOEVER TO PROVIDE MAINTENANCE, SUPPORT, UPDATES, ENHANCEMENTS, OR MODIFICATIONS. </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 1994 Hewlett-Packard Company<br/>
+ © 1996 Silicon Graphics Computer Systems, Inc<br/>
+ © 1996-1997 Silicon Graphics Computer Systems, Inc<br/>
+ © 1996-1998 Silicon Graphics Computer Systems, Inc<br/>
+ © 1998 Silicon Graphics Computer Systems, Inc<br/>
+ © 2000 David Abrahams<br/>
+ © 2001 Jeremy G. Siek<br/>
+ © 2002 The Trustees of Indiana University<br/>
+ © 2003-2022 Joaquín M López Muñoz<br/>
+ © 2003-2022 Joaqu�n M Lopez Munoz<br/>
+ © 2005-2012 Ion Gaztañaga<br/>
+ © 2005-2012 Ion Gazta�aga
+</p></div>
+<div class='fossLicense' tag='SGI'>
+<p class=spdxName>SGI License</p>
+<p>Permission to use, copy, modify, distribute and sell this software and its documentation for any purpose is hereby granted without fee, provided that the above copyright notice appear in all copies and that both that copyright notice and this permission notice appear in supporting documentation. Silicon Graphics makes no representations about the suitability of this software for any purpose. It is provided "as is" without express or implied warranty. </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 1986 University of Toronto
+</p></div>
+<div class='fossLicense' tag='Spencer'>
+<p class=spdxName>Spencer License</p>
+<p>Permission is granted to anyone to use this software for any purpose on any computer system, and to redistribute it freely, subject to the following restrictions: </p>
+<ol><li>The author is not responsible for the consequences of use of
+this software, no matter how awful, even if they arise from defects in it. </li></ol>
+<p>2. The origin of this software must not be misrepresented, either by explicit claim or by omission. </p>
+<p>3. Altered versions must be plainly marked as such, and must not be misrepresented as being the original software. </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 1995-2017 Jean-loup Gailly<br/>
+ © 1995-2017 Mark Adler<br/>
+ © 2005-2011 David Schultz<br/>
+ © 2006-2009 Graydon Hoare<br/>
+ © 2009-2013 Mozilla Foundation<br/>
+ © 2009-2016 compiler-builtins Developers<br/>
+ © 2010-2011 Dmitry Vyukov<br/>
+ © 2010-2020 The Rust Project Developers<br/>
+ © 2012-2018 Free Software Foundation, Inc.<br/>
+ © 2013 Koka El Kiwi<br/>
+ © 2013-2014 The Algebra Developers<br/>
+ © 2013-2018 The Gtk-rs Project Developers<br/>
+ © 2013-2018 The Servo Project Developers<br/>
+ © 2013-2019 Sébastien Crozet<br/>
+ © 2014 Alex Crichton<br/>
+ © 2014 Armin Ronacher<br/>
+ © 2014 Benjamin Sago<br/>
+ © 2014 Ning Sun<br/>
+ © 2014 Paho Lurie-Gregg<br/>
+ © 2014-2016 Simon Sapin<br/>
+ © 2014-2017 Kang Seonghoon and contributors<br/>
+ © 2014-2018 Jorge Aparicio<br/>
+ © 2014-2020 Optimal Computing (NZ) Ltd<br/>
+ © 2015 Alex Daniel Jones<br/>
+ © 2015 Bartłomiej Kamiński<br/>
+ © 2015 Brendan Zabarauskas<br/>
+ © 2015 Brian Vincent<br/>
+ © 2015 Connor Hilarides<br/>
+ © 2015 Corey Richardson<br/>
+ © 2015 Danny Guo<br/>
+ © 2015 Dmitry Roschin<br/>
+ © 2015 Gigih Aji Ibrahim<br/>
+ © 2015 Johann Hofmann<br/>
+ © 2015 John Nagle<br/>
+ © 2015 Jordan Miner<br/>
+ © 2015 Marvin Löbel<br/>
+ © 2015 Milo Yip<br/>
+ © 2015 Pyfisch<br/>
+ © 2015 Sean McArthur<br/>
+ © 2015 Steven Allen<br/>
+ © 2015 THL A29 Limited, a Tencent company<br/>
+ © 2015 The assert_cli Developers<br/>
+ © 2015 The quick-error Developers<br/>
+ © 2015 The rust-unreachable Developers<br/>
+ © 2015 arcnmx<br/>
+ © 2015 const-cstr developers<br/>
+ © 2015 grabbag contributors<br/>
+ © 2015 nwin<br/>
+ © 2015 skdltmxn<br/>
+ © 2015-2016 Kevin B. Knapp<br/>
+ © 2015-2016 Peter Atashian<br/>
+ © 2015-2016 Victor Brekenfeld<br/>
+ © 2015-2016 clap-rs contributors<br/>
+ © 2015-2017 Andrew Gallant<br/>
+ © 2015-2017 Doug Tangren<br/>
+ © 2015-2018 Guillaume Gomez<br/>
+ © 2015-2018 winapi-rs developers<br/>
+ © 2015-2020 Ashish Myles and contributors<br/>
+ © 2015-2021 Ulrik Sverdrup (bluss)<br/>
+ © 2016 A.J. Gardner<br/>
+ © 2016 FullContact, Inc.<br/>
+ © 2016 Itoa Developers<br/>
+ © 2016 Jan Hudec<br/>
+ © 2016 Junfeng Liu<br/>
+ © 2016 Kathryn Long<br/>
+ © 2016 Martin Geisler<br/>
+ © 2016 Nika Layzell<br/>
+ © 2016 Oleksii Rudenko<br/>
+ © 2016 Remi Rampin and adler32-rs contributors<br/>
+ © 2016 The multipart Crate Developers<br/>
+ © 2016 Ticki<br/>
+ © 2016 Titus Wormer<br/>
+ © 2016 base-x contributors<br/>
+ © 2016 bitbegin<br/>
+ © 2016 lazy-static.rs Developers<br/>
+ © 2016 oyvindln<br/>
+ © 2016-2017 The Fuchsia Authors<br/>
+ © 2016-2018 Nuxi<br/>
+ © 2017 Aaron Power<br/>
+ © 2017 Frommi<br/>
+ © 2017 Jan Bujak<br/>
+ © 2017 Nick Stevens<br/>
+ © 2017 Redox OS Developers<br/>
+ © 2017 Robert Grosse<br/>
+ © 2017 Serde Developers<br/>
+ © 2017 Tim Visée<br/>
+ © 2017 proc-macro-nested contributors<br/>
+ © 2017-2018 Amanieu d'Antras<br/>
+ © 2017-2018 Jason Lingle<br/>
+ © 2017-2018 Sergio Benitez<br/>
+ © 2017-2019 The proptest developers<br/>
+ © 2017-2020 Gilad Naaman<br/>
+ © 2018 Dragoș Tiselice<br/>
+ © 2018 R. Janis Goldschmidt<br/>
+ © 2018 Sam Rijs, Alex Crichton and contributors<br/>
+ © 2018 Syn Developers<br/>
+ © 2018 The predicates-rs Project Developers<br/>
+ © 2018 Ulf Adams<br/>
+ © 2018-2021 Developers of the Rand project<br/>
+ © 2019 Embark Studios<br/>
+ © 2019 Hao Hou<br/>
+ © 2019 Jacob Pratt<br/>
+ © 2019 Peter Glotfelty<br/>
+ © 2019-2020 CreepySkeleton<br/>
+ © 2019-2020 Daniel Gee<br/>
+ © 2020 Ralf Jung<br/>
+ © 2021 DutchGhost<br/>
+ © 2021 matrixmultiply authors<br/>
+ © Aaron Trent<br/>
+ © Alexander Huszagh<br/>
+ © Alexis Beingessner<br/>
+ © Andreas Longva<br/>
+ © Bastian Köcher<br/>
+ © Brook Heisler<br/>
+ © Darin Morrison<br/>
+ © David Tolnay<br/>
+ © Jonas Schievink<br/>
+ © Jonathan Reem<br/>
+ © Josh Triplett<br/>
+ © Michael Layzell<br/>
+ © Ryan Scheel<br/>
+ © Steven Fackler<br/>
+ © Sun Microsystems, Inc.<br/>
+ © Wadelma<br/>
+ © Without Boats
+</p></div>
+<div class='fossLicense' tag='Sun-permissive'>
+<p class=spdxName>Sun-permissive License</p>
+<p>Permission to use, copy, modify, and distribute this software is freely granted, provided that this notice is preserved. </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 2000 Red Hat<br/>
+ © Regents of the University of California<br/>
+ © Sun Microsystems, Inc., and other parties
+</p></div>
+<div class='fossLicense' tag='TCL'>
+<p class=spdxName>TCL License</p>
+<p>This software is copyrighted by the Regents of the University of California, Sun Microsystems, Inc., and other parties. The following terms apply to all files associated with the software unless explicitly disclaimed in individual files. </p>
+<p>The authors hereby grant permission to use, copy, modify, distribute, and license this software and its documentation for any purpose, provided that existing copyright notices are retained in all copies and that this notice is included verbatim in any distributions. No written agreement, license, or royalty fee is required for any of the authorized uses. Modifications to this software may be copyrighted by their authors and need not follow the licensing terms described here, provided that the new terms are clearly indicated on the first page of each file where they apply. </p>
+<p>IN NO EVENT SHALL THE AUTHORS OR DISTRIBUTORS BE LIABLE TO ANY PARTY FOR DIRECT, INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES ARISING OUT OF THE USE OF THIS SOFTWARE, ITS DOCUMENTATION, OR ANY DERIVATIVES THEREOF, EVEN IF THE AUTHORS HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGE. </p>
+<p>THE AUTHORS AND DISTRIBUTORS SPECIFICALLY DISCLAIM ANY WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. THIS SOFTWARE IS PROVIDED ON AN "AS IS" BASIS, AND THE AUTHORS AND DISTRIBUTORS HAVE NO OBLIGATION TO PROVIDE MAINTENANCE, SUPPORT, UPDATES, ENHANCEMENTS, OR MODIFICATIONS. </p>
+<p>GOVERNMENT USE: If you are acquiring this software on behalf of the U.S. government, the Government shall have only "Restricted Rights" in the software and related documentation as defined in the Federal Acquisition Regulations (FARs) in Clause 52.227.19 (c) (2). If you are acquiring the software on behalf of the Department of Defense, the software shall be classified as "Commercial Computer Software" and the Government shall have only "Restricted Rights" as defined in Clause 252.227-7013 (c) (1) of DFARs. Notwithstanding the foregoing, the authors grant the U.S. Government and others acting in its behalf permission to use and distribute the software in accordance with the terms specified in this license. </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 2016-2021 Unicode, Inc.
+</p></div>
+<div class='fossLicense' tag='Unicode'>
+<p class=spdxName>Unicode License</p>
+<p>Unicode Data Files include all data files under the directories http://www.unicode.org/Public/, http://www.unicode.org/reports/, http://www.unicode.org/cldr/data/, http://source.icu-project.org/repos/icu/, and http://www.unicode.org/utility/trac/browser/. </p>
+<p>Unicode Data Files do not include PDF online code charts under the directory http://www.unicode.org/Public/. </p>
+<p>Software includes any source code published in the Unicode Standard or under the directories http://www.unicode.org/Public/, http://www.unicode.org/reports/, http://www.unicode.org/cldr/data/, http://source.icu-project.org/repos/icu/, and http://www.unicode.org/utility/trac/browser/. </p>
+<p>NOTICE TO USER: Carefully read the following legal agreement. BY DOWNLOADING, INSTALLING, COPYING OR OTHERWISE USING UNICODE INC.'S DATA FILES ("DATA FILES"), AND/OR SOFTWARE ("SOFTWARE"), YOU UNEQUIVOCALLY ACCEPT, AND AGREE TO BE BOUND BY, ALL OF THE TERMS AND CONDITIONS OF THIS AGREEMENT. IF YOU DO NOT AGREE, DO NOT DOWNLOAD, INSTALL, COPY, DISTRIBUTE OR USE THE DATA FILES OR SOFTWARE. </p>
+<p>COPYRIGHT AND PERMISSION NOTICE Permission is hereby granted, free of charge, to any person obtaining a copy of the Unicode data files and any associated documentation (the "Data Files") or Unicode software and any associated documentation (the "Software") to deal in the Data Files or Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, and/or sell copies of the Data Files or Software, and to permit persons to whom the Data Files or Software are furnished to do so, provided that either (a) this copyright and permission notice appear with all copies of the Data Files or Software, or (b) this copyright and permission notice appear in associated Documentation. </p>
+<p>THE DATA FILES AND SOFTWARE ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF THIRD PARTY RIGHTS. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR HOLDERS INCLUDED IN THIS NOTICE BE LIABLE FOR ANY CLAIM, OR ANY SPECIAL INDIRECT OR CONSEQUENTIAL DAMAGES, OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THE DATA FILES OR SOFTWARE. </p>
+<p>Except as contained in this notice, the name of a copyright holder shall not be used in advertising or otherwise to promote the sale, use or other dealings in these Data Files or Software without prior written authorization of the copyright holder. </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 1995-2017 Jean-loup Gailly<br/>
+ © 1995-2017 Mark Adler<br/>
+ © 2005-2011 David Schultz<br/>
+ © 2006-2009 Graydon Hoare<br/>
+ © 2009-2013 Mozilla Foundation<br/>
+ © 2009-2016 compiler-builtins Developers<br/>
+ © 2010-2011 Dmitry Vyukov<br/>
+ © 2010-2020 The Rust Project Developers<br/>
+ © 2012-2018 Free Software Foundation, Inc.<br/>
+ © 2013 Koka El Kiwi<br/>
+ © 2013-2014 The Algebra Developers<br/>
+ © 2013-2018 The Gtk-rs Project Developers<br/>
+ © 2013-2018 The Servo Project Developers<br/>
+ © 2013-2019 Sébastien Crozet<br/>
+ © 2014 Alex Crichton<br/>
+ © 2014 Armin Ronacher<br/>
+ © 2014 Benjamin Sago<br/>
+ © 2014 Ning Sun<br/>
+ © 2014 Paho Lurie-Gregg<br/>
+ © 2014-2016 Simon Sapin<br/>
+ © 2014-2017 Kang Seonghoon and contributors<br/>
+ © 2014-2018 Jorge Aparicio<br/>
+ © 2014-2020 Optimal Computing (NZ) Ltd<br/>
+ © 2015 Alex Daniel Jones<br/>
+ © 2015 Bartłomiej Kamiński<br/>
+ © 2015 Brendan Zabarauskas<br/>
+ © 2015 Brian Vincent<br/>
+ © 2015 Connor Hilarides<br/>
+ © 2015 Corey Richardson<br/>
+ © 2015 Danny Guo<br/>
+ © 2015 Dmitry Roschin<br/>
+ © 2015 Gigih Aji Ibrahim<br/>
+ © 2015 Johann Hofmann<br/>
+ © 2015 John Nagle<br/>
+ © 2015 Jordan Miner<br/>
+ © 2015 Marvin Löbel<br/>
+ © 2015 Milo Yip<br/>
+ © 2015 Pyfisch<br/>
+ © 2015 Sean McArthur<br/>
+ © 2015 Steven Allen<br/>
+ © 2015 THL A29 Limited, a Tencent company<br/>
+ © 2015 The assert_cli Developers<br/>
+ © 2015 The quick-error Developers<br/>
+ © 2015 The rust-unreachable Developers<br/>
+ © 2015 arcnmx<br/>
+ © 2015 const-cstr developers<br/>
+ © 2015 grabbag contributors<br/>
+ © 2015 nwin<br/>
+ © 2015 skdltmxn<br/>
+ © 2015-2016 Kevin B. Knapp<br/>
+ © 2015-2016 Peter Atashian<br/>
+ © 2015-2016 Victor Brekenfeld<br/>
+ © 2015-2016 clap-rs contributors<br/>
+ © 2015-2017 Andrew Gallant<br/>
+ © 2015-2017 Doug Tangren<br/>
+ © 2015-2018 Guillaume Gomez<br/>
+ © 2015-2018 winapi-rs developers<br/>
+ © 2015-2020 Ashish Myles and contributors<br/>
+ © 2015-2021 Ulrik Sverdrup (bluss)<br/>
+ © 2016 A.J. Gardner<br/>
+ © 2016 FullContact, Inc.<br/>
+ © 2016 Itoa Developers<br/>
+ © 2016 Jan Hudec<br/>
+ © 2016 Junfeng Liu<br/>
+ © 2016 Kathryn Long<br/>
+ © 2016 Martin Geisler<br/>
+ © 2016 Nika Layzell<br/>
+ © 2016 Oleksii Rudenko<br/>
+ © 2016 Remi Rampin and adler32-rs contributors<br/>
+ © 2016 The multipart Crate Developers<br/>
+ © 2016 Ticki<br/>
+ © 2016 Titus Wormer<br/>
+ © 2016 base-x contributors<br/>
+ © 2016 bitbegin<br/>
+ © 2016 lazy-static.rs Developers<br/>
+ © 2016 oyvindln<br/>
+ © 2016-2017 The Fuchsia Authors<br/>
+ © 2016-2018 Nuxi<br/>
+ © 2017 Aaron Power<br/>
+ © 2017 Frommi<br/>
+ © 2017 Jan Bujak<br/>
+ © 2017 Nick Stevens<br/>
+ © 2017 Redox OS Developers<br/>
+ © 2017 Robert Grosse<br/>
+ © 2017 Serde Developers<br/>
+ © 2017 Tim Visée<br/>
+ © 2017 proc-macro-nested contributors<br/>
+ © 2017-2018 Amanieu d'Antras<br/>
+ © 2017-2018 Jason Lingle<br/>
+ © 2017-2018 Sergio Benitez<br/>
+ © 2017-2019 The proptest developers<br/>
+ © 2017-2020 Gilad Naaman<br/>
+ © 2018 Dragoș Tiselice<br/>
+ © 2018 R. Janis Goldschmidt<br/>
+ © 2018 Sam Rijs, Alex Crichton and contributors<br/>
+ © 2018 Syn Developers<br/>
+ © 2018 The predicates-rs Project Developers<br/>
+ © 2018 Ulf Adams<br/>
+ © 2018-2021 Developers of the Rand project<br/>
+ © 2019 Embark Studios<br/>
+ © 2019 Hao Hou<br/>
+ © 2019 Jacob Pratt<br/>
+ © 2019 Peter Glotfelty<br/>
+ © 2019-2020 CreepySkeleton<br/>
+ © 2019-2020 Daniel Gee<br/>
+ © 2020 Ralf Jung<br/>
+ © 2021 DutchGhost<br/>
+ © 2021 matrixmultiply authors<br/>
+ © Aaron Trent<br/>
+ © Alexander Huszagh<br/>
+ © Alexis Beingessner<br/>
+ © Andreas Longva<br/>
+ © Bastian Köcher<br/>
+ © Brook Heisler<br/>
+ © Darin Morrison<br/>
+ © David Tolnay<br/>
+ © Jonas Schievink<br/>
+ © Jonathan Reem<br/>
+ © Josh Triplett<br/>
+ © Michael Layzell<br/>
+ © Ryan Scheel<br/>
+ © Steven Fackler<br/>
+ © Sun Microsystems, Inc.<br/>
+ © Wadelma<br/>
+ © Without Boats
+</p></div>
+<div class='fossLicense' tag='Unlicense'>
+<p class=spdxName>Unlicense License</p>
+<p>This is free and unencumbered software released into the public domain. </p>
+<p>Anyone is free to copy, modify, publish, use, compile, sell, or distribute this software, either in source code form or as a compiled binary, for any purpose, commercial or non-commercial, and by any means. </p>
+<p>In jurisdictions that recognize copyright laws, the author or authors of this software dedicate any and all copyright interest in the software to the public domain. We make this dedication for the benefit of the public at large and to the detriment of our heirs and successors. We intend this dedication to be an overt act of relinquishment in perpetuity of all present and future rights to this software under copyright law. </p>
+<p>THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. </p>
+<p>For more information, please refer to &lt;http://unlicense.org/&gt; </p>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 1995-2013 Jean-loup Gailly<br/>
+ © 1995-2013 Mark Adler<br/>
+ © 1999, 2002, Aladdin Enterprises.<br/>
+ © 1999-2000, 2002 Aladdin Enterprises<br/>
+ © 2001 Daniel C. Nuffer<br/>
+ © 2002 Robert Ramey<br/>
+ © 2004-2008 Rene Nyffenegger<br/>
+ © 2014, Peter Thorson.<br/>
+ © 2015 Orson Peters<br/>
+ © 2015, 2017 Orson Peters<br/>
+ © 2016-2019 Vinnie Falco<br/>
+ © 2017-2018 Ion Gaztañaga<br/>
+ © 2017-2018 Ion Gazta�aga
+</p></div>
+<div class='fossLicense' tag='Zlib'>
+<p class=spdxName>Zlib License</p>
+<p>This software is provided 'as-is', without any express or implied warranty.  In no event will the authors be held liable for any damages arising from the use of this software. </p>
+<p>Permission is granted to anyone to use this software for any purpose, including commercial applications, and to alter it and redistribute it freely, subject to the following restrictions: </p>
+<ol><li>The origin of this software must not be misrepresented; you
+must not claim that you wrote the original software. If you use this software in a product, an acknowledgment in the product documentation would be appreciated but is not required. </li>
+<li>Altered source versions must be plainly marked as such, and
+must not be misrepresented as being the original software. </li>
+<li>This notice may not be removed or altered from any source
+distribution. </li></ol>
+</div>
+<div class='fossCopyrights'>
+<p>
+ © 1995-2017 Jean-loup Gailly<br/>
+ © 1995-2017 Mark Adler<br/>
+ © 2005-2011 David Schultz<br/>
+ © 2006-2009 Graydon Hoare<br/>
+ © 2009-2013 Mozilla Foundation<br/>
+ © 2009-2016 compiler-builtins Developers<br/>
+ © 2010-2011 Dmitry Vyukov<br/>
+ © 2010-2020 The Rust Project Developers<br/>
+ © 2012-2018 Free Software Foundation, Inc.<br/>
+ © 2013 Koka El Kiwi<br/>
+ © 2013-2014 The Algebra Developers<br/>
+ © 2013-2018 The Gtk-rs Project Developers<br/>
+ © 2013-2018 The Servo Project Developers<br/>
+ © 2013-2019 Sébastien Crozet<br/>
+ © 2014 Alex Crichton<br/>
+ © 2014 Armin Ronacher<br/>
+ © 2014 Benjamin Sago<br/>
+ © 2014 Ning Sun<br/>
+ © 2014 Paho Lurie-Gregg<br/>
+ © 2014-2016 Simon Sapin<br/>
+ © 2014-2017 Kang Seonghoon and contributors<br/>
+ © 2014-2018 Jorge Aparicio<br/>
+ © 2014-2020 Optimal Computing (NZ) Ltd<br/>
+ © 2015 Alex Daniel Jones<br/>
+ © 2015 Bartłomiej Kamiński<br/>
+ © 2015 Brendan Zabarauskas<br/>
+ © 2015 Brian Vincent<br/>
+ © 2015 Connor Hilarides<br/>
+ © 2015 Corey Richardson<br/>
+ © 2015 Danny Guo<br/>
+ © 2015 Dmitry Roschin<br/>
+ © 2015 Gigih Aji Ibrahim<br/>
+ © 2015 Johann Hofmann<br/>
+ © 2015 John Nagle<br/>
+ © 2015 Jordan Miner<br/>
+ © 2015 Marvin Löbel<br/>
+ © 2015 Milo Yip<br/>
+ © 2015 Pyfisch<br/>
+ © 2015 Sean McArthur<br/>
+ © 2015 Steven Allen<br/>
+ © 2015 THL A29 Limited, a Tencent company<br/>
+ © 2015 The assert_cli Developers<br/>
+ © 2015 The quick-error Developers<br/>
+ © 2015 The rust-unreachable Developers<br/>
+ © 2015 arcnmx<br/>
+ © 2015 const-cstr developers<br/>
+ © 2015 grabbag contributors<br/>
+ © 2015 nwin<br/>
+ © 2015 skdltmxn<br/>
+ © 2015-2016 Kevin B. Knapp<br/>
+ © 2015-2016 Peter Atashian<br/>
+ © 2015-2016 Victor Brekenfeld<br/>
+ © 2015-2016 clap-rs contributors<br/>
+ © 2015-2017 Andrew Gallant<br/>
+ © 2015-2017 Doug Tangren<br/>
+ © 2015-2018 Guillaume Gomez<br/>
+ © 2015-2018 winapi-rs developers<br/>
+ © 2015-2020 Ashish Myles and contributors<br/>
+ © 2015-2021 Ulrik Sverdrup (bluss)<br/>
+ © 2016 A.J. Gardner<br/>
+ © 2016 FullContact, Inc.<br/>
+ © 2016 Itoa Developers<br/>
+ © 2016 Jan Hudec<br/>
+ © 2016 Junfeng Liu<br/>
+ © 2016 Kathryn Long<br/>
+ © 2016 Martin Geisler<br/>
+ © 2016 Nika Layzell<br/>
+ © 2016 Oleksii Rudenko<br/>
+ © 2016 Remi Rampin and adler32-rs contributors<br/>
+ © 2016 The multipart Crate Developers<br/>
+ © 2016 Ticki<br/>
+ © 2016 Titus Wormer<br/>
+ © 2016 base-x contributors<br/>
+ © 2016 bitbegin<br/>
+ © 2016 lazy-static.rs Developers<br/>
+ © 2016 oyvindln<br/>
+ © 2016-2017 The Fuchsia Authors<br/>
+ © 2016-2018 Nuxi<br/>
+ © 2017 Aaron Power<br/>
+ © 2017 Frommi<br/>
+ © 2017 Jan Bujak<br/>
+ © 2017 Nick Stevens<br/>
+ © 2017 Redox OS Developers<br/>
+ © 2017 Robert Grosse<br/>
+ © 2017 Serde Developers<br/>
+ © 2017 Tim Visée<br/>
+ © 2017 proc-macro-nested contributors<br/>
+ © 2017-2018 Amanieu d'Antras<br/>
+ © 2017-2018 Jason Lingle<br/>
+ © 2017-2018 Sergio Benitez<br/>
+ © 2017-2019 The proptest developers<br/>
+ © 2017-2020 Gilad Naaman<br/>
+ © 2018 Dragoș Tiselice<br/>
+ © 2018 R. Janis Goldschmidt<br/>
+ © 2018 Sam Rijs, Alex Crichton and contributors<br/>
+ © 2018 Syn Developers<br/>
+ © 2018 The predicates-rs Project Developers<br/>
+ © 2018 Ulf Adams<br/>
+ © 2018-2021 Developers of the Rand project<br/>
+ © 2019 Embark Studios<br/>
+ © 2019 Hao Hou<br/>
+ © 2019 Jacob Pratt<br/>
+ © 2019 Peter Glotfelty<br/>
+ © 2019-2020 CreepySkeleton<br/>
+ © 2019-2020 Daniel Gee<br/>
+ © 2020 Ralf Jung<br/>
+ © 2021 DutchGhost<br/>
+ © 2021 matrixmultiply authors<br/>
+ © Aaron Trent<br/>
+ © Alexander Huszagh<br/>
+ © Alexis Beingessner<br/>
+ © Andreas Longva<br/>
+ © Bastian Köcher<br/>
+ © Brook Heisler<br/>
+ © Darin Morrison<br/>
+ © David Tolnay<br/>
+ © Jonas Schievink<br/>
+ © Jonathan Reem<br/>
+ © Josh Triplett<br/>
+ © Michael Layzell<br/>
+ © Ryan Scheel<br/>
+ © Steven Fackler<br/>
+ © Sun Microsystems, Inc.<br/>
+ © Wadelma<br/>
+ © Without Boats
+</p></div>
+<div class='fossLicense' tag='zlib'>
+<p class=spdxName>zlib License</p>
+<p>This software is provided 'as-is', without any express or implied warranty. In no event will the authors be held liable for any damages arising from the use of this software. </p>
+<p>Permission is granted to anyone to use this software for any purpose, including commercial applications, and to alter it and redistribute it freely, subject to the following restrictions: </p>
+<ol><li>The origin of this software must not be misrepresented; you must not
+claim that you wrote the original software. If you use this software in a product, an acknowledgment in the product documentation would be appreciated but is not required. </li></ol>
+<p>2. Altered source versions must be plainly marked as such, and must not be misrepresented as being the original software. </p>
+<p>3. This notice may not be removed or altered from any source distribution. </p>
+</div>
+
+```
+sdbus-c++ LGPL Exception version 1.0
+
+As an additional permission to the GNU Lesser General Public License version
+2.1, the object code form of a "work that uses the Library" may incorporate
+material from a header file that is part of the Library.  You may distribute
+such object code under terms of your choice, provided that:
+    (i)   the header files of the Library have not been modified; and
+    (ii)  the incorporated material is limited to numerical parameters, data
+          structure layouts, accessors, macros, inline functions and
+          templates; and
+    (iii) you comply with the terms of Section 6 of the GNU Lesser General
+          Public License version 2.1.
+
+Moreover, you may apply this exception to a modified version of the Library,
+provided that such modification does not involve copying material from the
+Library into the modified Library's header files unless such material is
+limited to (i) numerical parameters; (ii) data structure layouts;
+(iii) accessors; and (iv) small macros, templates and inline functions of
+five lines or less in length.
+
+Furthermore, you are not required to apply this additional permission to a
+modified version of the Library.
+```

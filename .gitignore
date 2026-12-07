@@ -1,0 +1,16 @@
+#build files
+build/
+core
+#VS Code config files.
+# .vscode/  Sort this out later. .gitignore-ing an already tracked file doesn't actually work.
+#settings
+
+Testing/
+
+react/package-lock.json
+
+src/dbus/bluez_adaptor.h
+src/dbus/bluez_proxy.h
+
+CMakeFiles
+vg.output
