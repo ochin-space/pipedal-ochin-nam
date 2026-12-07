@@ -1,0 +1,446 @@
+From 4a0da725b18b8d6499f78c1c0d2dba7d34008f61 Mon Sep 17 00:00:00 2001
+From: perniciousflier <perniciousflier@gmail.com>
+Date: Sun, 6 Dec 2026 23:58:25 +0100
+Subject: [PATCH] Add Ochin NAM audio interface support
+
+---
+ PiPedalCommon/src/AlsaSequencer.cpp           |   4 +-
+ README.md                                     | 160 ++++--------------
+ .../device-tree/ochin-codecs-overlay.dts      | 113 +++++++++++++
+ src/AlsaDriver.cpp                            |  15 +-
+ src/PiPedalAlsa.cpp                           |   7 +-
+ vite/src/pipedal/AudioDeviceDialog.tsx        |   1 -
+ 6 files changed, 162 insertions(+), 138 deletions(-)
+ create mode 100644 hardware/ochin-nam/device-tree/ochin-codecs-overlay.dts
+
+diff --git a/PiPedalCommon/src/AlsaSequencer.cpp b/PiPedalCommon/src/AlsaSequencer.cpp
+index 1dd11b6..5802583 100644
+--- a/PiPedalCommon/src/AlsaSequencer.cpp
++++ b/PiPedalCommon/src/AlsaSequencer.cpp
+@@ -91,11 +91,11 @@ namespace pipedal
+ 
+             int myClientId = -1;
+             int32_t midiChannel()  { 
+-                std::lock_guard lock { connectionsMutex};
++                std::lock_guard<std::mutex> lock(connectionsMutex);
+                 return midiChannel_;
+             }
+             void midiChannel(uint32_t value) { 
+-                std::lock_guard lock { connectionsMutex};
++                std::lock_guard<std::mutex> lock(connectionsMutex);
+                 midiChannel_ = value; 
+             }
+ 
+diff --git a/README.md b/README.md
+index b625af8..f252ecd 100644
+--- a/README.md
++++ b/README.md
+@@ -1,143 +1,51 @@
++# PiPedal Ochin NAM
+ 
+-<img src='docs/GithubBanner.png' width="100%" /><br/>
++A custom Raspberry Pi-based guitar amplifier platform built around PiPedal, with dedicated audio hardware and support for Neural Amp Modeler (NAM).
+ 
+-a href="https://rerdavies.github.io/pipedal/ReleaseNotes"><img src="https://img.shields.io/github/v/release/rerdavies/pipedal?color=%23808080"/></a>
+-<a href="https://rerdavies.github.io/pipedal/download"><img src="https://img.shields.io/badge/Download-008060" /></a>
+-<a href="https://rerdavies.github.io/pipedal/Documentation"><img src="https://img.shields.io/badge/Docmentation-0060d0"/></a>
+-<a href="https://rerdavies.github.io/pipedal/LicensePiPedal.html"><img src="https://img.shields.io/badge/MIT-MIT?label=license&color=%23808080"/></a>
+-<a href="https://github.com/rerdavies/pipedal/actions"><img src="https://img.shields.io/github/actions/workflow/status/rerdavies/pipedal/cmake.yml?branch=main"/></a>
+-<img src="https://img.shields.io/github/downloads/rerdavies/pipedal/total?color=%23808080&link=https%3A%2F%2Frerdavies.github.io%2Fpipedal%2Fdownload.html"/>
++## Project overview
+ 
++PiPedal Ochin NAM integrates a custom audio interface with Raspberry Pi Compute Module 4 and PiPedal.
+ 
+-Download:&nbsp;<a href='https://rerdavies.github.io/pipedal/download.html'>v2.0.111</a> 
+-Website:&nbsp;[https://rerdavies.github.io/pipedal](https://rerdavies.github.io/pipedal).
+-Documentation:&nbsp;[https://rerdavies.github.io/pipedal/Documentation.html](https://rerdavies.github.io/pipedal/Documentation.html).
++The project extends PiPedal to support separate ALSA capture and playback PCM devices, allowing independent ADC and DAC devices to operate together as a full-duplex audio interface.
+ 
+-#### Announcing PiPedal 2.0 (2.0.111)&mdash;a major update to PiPedal, including exciting new features. See the Pipedal website [documentation](https://rerdavies.github.io/pipedal/) for more information.
++## Hardware
+ 
+-&nbsp;
++- Raspberry Pi Compute Module 4
++- PCM1864 ADC for audio input
++- PCM5242 DAC for audio output
++- I2S digital audio interface
++- Custom Ochin carrier board
+ 
+-Use your Raspberry Pi, or Ubuntu amd/x86-64 computer as a guitar effects pedal. Configure and control PiPedal remotedly, with your phone or tablet, or via a web browser.
++## Software modifications
+ 
+-PiPedal running on a Raspberry Pi 4 or Pi 5 provides stable super-low-latency audio via external USB audio devices, or internal Raspberry Pi audio hats.
++Based on PiPedal 2.0.111.
+ 
+-PiPedal runs on Raspbery Pi OS (Bookworm or Trixie), or Ubuntu 24.x or later (amd64/x86-64 and aarch64). Make sure you follow the [Ubuntu post-install 
+-instructions](https://rerdavies.github.io/pipedal/Configuring.html) to make sure your Ubuntu OS is using a  realtime-capable kernel.
++- Separate ALSA input and output devices.
++- Individual ALSA PCM device enumeration.
++- Support for the custom I2S audio interface in the device selector.
+ 
+-<img src="docs/gallery/dark-sshot1.png"></img>
++## ALSA configuration
+ 
+-<img src="docs/gallery/nam_models.png" width="45%"></img> <img src="docs/gallery/hotspot.png" width="45%"></img> <img src="docs/gallery/tuner.png" width="45%"></img><img src="docs/gallery/rig.jpg" width="45%"></img>
++| Function | ALSA device |
++|---|---|
++| Input / ADC | `hw:NAM` |
++| Output / DAC | `hw:NAM,1` |
+ 
+-https://github.com/user-attachments/assets/6ff585ff-69fa-4b54-8009-50ad071e328e
++Full-duplex input and output operation has been tested.
+ 
+-&nbsp;
++## Development roadmap
+ 
+-New in PiPedal v2.0:
++- [x] PCM1864 and PCM5242 integration
++- [x] Full-duplex audio operation
++- [x] Separate ALSA input/output device support
++- [x] ALSA PCM enumeration
++- [ ] Device Tree overlay documentation
++- [ ] Relative MIDI encoder support
++- [ ] Hardware controls integration
++- [ ] Installation guide
+ 
+-- Support for Neural Amp Modeler (NAM) A2 models.
+-- Direct single-step downloads of NAM A2 models to the Pipedal server using web services provided by <a href="https://tone3000.com/">Tone3000.com</a>.
+-- Install PiPedal as a Progressive Web App (PWA) on your Windows or Apple desktop or laptop in order to run PiPedal as a native application, without the clutter of browser chrome, address bars, and needless decorations.
+-- A new Channel Routing dialog which allows you to pass through Auxilliary audio channels, or unprocessed guitar inputs for later re-amping in a DAW or external hardware. 
+-- New NAM A2-based Factory Presets, and a small selection of NAM A2 models pre-installed and ready to use.
+-
+-PiPedal includes state-of-the-art AI-based guitar amp emulation, using the TooB Neural Amp Modeler technology. And PiPedal 2.0 now includes support for the brand new NAM A2 technology, which provides event more accurate amp simulations than NAM A1, while using even less CPU. Experience the ground-breaking quality of NAM A2 models now, with PiPedal's low-latency audio engine running on your Raspberry Pi or Ubuntu computer.
+-
+-NAM changes everything! Simulations that not only sound like the real thing, but also respond to your playing dynamics in the same way as the real amp. NAM amp simulations are demonstrably and measurably better than amp simulations from competing commercial vendors.
+-
+-![Model Comparisons](docs/img/model_comparison.png)
+-
+-<p style="margin-left: 64px; margin-right: 64px; font-size: 0.8em;">
+-    <strong>Fig 1:</strong> Unscreened ratings from a large-scale blind MUSHRA listening test evaluating
+-    NAM A2 amp/effect modeling against other commercial
+-    modelers. 105,842 ratings from
+-    1,184 participants across 37 tones. Data provided by <a href="https://www.tone3000.com" target="_blank" rel="noreferrer">TONE3000</a> and <a href="https://www.neuralampmodeler.com/">Steve Atkinson</a> under a CC-BY 4.0 license. 
+-    <sup><a id="fnref1" href="#fn1">1</a></sup>
+-</p>
+-
+-PiPedal 2.0 integrates with Tone3000.com's web services, allowing you to directly install new NAM A2 models on the pipedal server without ever leaving the PiPedal user interface. Or download and install commercially-developed NAM models from a rich ecosystem of model providers.
+-
+-
+-
+-PiPedal can be remotely controlled via a web interface over Ethernet, or Wi-Fi. If you don't have access to a Wi-Fi router, PiPedal can be configured to 
+-start a Wi-Fi hotspot automatically, whenever your Raspberry Pi can't connect to your home network.
+-
+-Install the [PiPedal Remote Android app](https://play.google.com/store/apps/details?id=com.twoplay.pipedal) to get one-click access to PiPedal via Wi-Fi networks, or Wi-Fi hotspots. If you are using PiPedal away from home, you can configure PiPedal to automatically start a Wi-Fi hotspot whenever Pipedal is unable to detect your home network (Raspberry Pi OS only). The PiPedal Client Android app will allow to connect by simply launching the app, whether you are at home, or using a Wi-Fi auto-hotspot at a gig, when away from home.
+-
+-PiPedal's user interface has been specifically designed to work well on small form-factor touch devices like phones or tablets. Clip a phone or tablet on your microphone stand on stage, and you're ready to play! Or connect via a desktop browser, for a slightly more luxurious experience. The PiPedal user-interface adapts to the screen size and orientation of your device, providing easy control of your guitar effects across a broad variety devices and screen sizes.
+-
+-PiPedal includes a pre-installed selection of LV2 plugins from the ToobAmp collection of plugins; but it works with most LV2 Audio plugins. There are literally hundreds of free high-quality LV2 audio plugins that will work with PiPedal. Just install them on your Raspberry Pi, and they will show up in PiPedal.
+-
+-If your USB audio adapter has MIDI connectors, you can use MIDI devices (keyboards, controllers, or midi floor boards) to control PiPedal while performing. A simple interface allows you to select how you would like to bind PiPedal controls to midi messages. 
+-
+-
+-
+-#### [System Requirements](https://rerdavies.github.io/pipedal/SystemRequirements.html)
+-
+-----
+-&nbsp;
+-
+-#### [System Requirements](https://rerdavies.github.io/pipedal/SystemRequirements.html)
+-&nbsp;
+-
+-#### [Installing PiPedal](https://rerdavies.github.io/pipedal/Installing.html)
+-#### [Installing PiPedal on Ubuntu](https://rerdavies.github.io/pipedal/Ubuntu.html)
+-#### [Headless Operation](https://rerdavies.github.io/pipedal/HeadlessOperation.html)
+-#### [Configuring PiPedal After Installation](https://rerdavies.github.io/pipedal/Configuring.html)  
+-&nbsp;
+-#### [What PiPedal Is](https://rerdavies.github.io/pipedal/WhatPiPedalIs.html)
+-#### [Machine Learning in PiPedal (A History)](https://rerdavies.github.io/pipedal/PiPedalHistory.html)
+-&nbsp;
+-#### [How to Use PiPedal](https://rerdavies.github.io/pipedal/HowToUsePiPedal.html)
+-#### [How to Build Presets With PiPedal](https://rerdavies.github.io/pipedal/BuildingPresets.html)
+-#### [Using MIDI with PiPedal](https://rerdavies.github.io/pipedal/UsingMidi.html)
+-#### [An Intro to Snapshots](https://rerdavies.github.io/pipedal/Snapshots.html)  
+-#### [Neural Amp Modeler Calibration](https://rerdavies.github.io/pipedal/NamCalibration.html)  
+-#### [Choosing a USB Audio Adapter](https://rerdavies.github.io/pipedal/ChoosingAUsbAudioAdapter.html)  
+-#### [Optimizing Audio Latency](https://rerdavies.github.io/pipedal/AudioLatency.html)  
+-#### [Command-Line Configuration of PiPedal](https://rerdavies.github.io/pipedal/CommandLine.html)
+-#### [Changing the Web Server Port](https://rerdavies.github.io/pipedal/ChangingTheWebServerPort.html)
+-
+-&nbsp;
+-#### [Using LV2 Audio Plugins](https://rerdavies.github.io/pipedal/UsingLv2Plugins.html)
+-#### [Which LV2 Plugins does PiPedal support?](https://rerdavies.github.io/pipedal/WhichLv2PluginsAreSupported.html)
+-#### [LV2 Plugins with MOD User Interfaces](https://rerdavies.github.io/pipedal/ModUiSupport.html)
+-
+-&nbsp;
+-
+-#### [Frequently Asked Questions](https://rerdavies.github.io/pipedal/FAQ.html)
+-
+-&nbsp;
+-
+-#### [Building PiPedal from Source](https://rerdavies.github.io/pipedal/BuildingPiPedalFromSource.html)
+-#### [Build Prerequisites](https://rerdavies.github.io/pipedal/BuildPrerequisites.html)
+-#### [The Build Systems](https://rerdavies.github.io/pipedal/TheBuildSystem.html)
+-#### [How to Debug PiPedal](https://rerdavies.github.io/pipedal/Debugging.html)
+-#### [PiPedal Architecture](https://rerdavies.github.io/pipedal/Architecture.html)
+-
+-&nbsp;
+-
+-#### [Appendix A: MIDI Implementation](https://rerdavies.github.io/pipedal/MidiImplementation.html)
+-
+-
+-&nbsp;
+- 
+-<hr style="margin-top: 32px; margin-left: 32px; width: 50%;" />
+-<p id="fn1" style="margin-left: 32px; margin-right: 32px; font-size: 0.8em;">
+-    <sup><a href="#fnref1" aria-label="Back to figure note reference">1</a></sup> TONE3000, &amp; Atkinson, S. (2026). <em>A2 MUSHRA Listening
+-        Test Raw Data</em> [Data set].
+-    Tone3000. <a href="https://www.tone3000.com/guides/nam-a2-the-complete-guide" target="_blank" rel="noreferrer">
+-        https://www.tone3000.com/guides/nam-a2-the-complete-guide
+-    </a>
+-    . Repository:
+-    <a href="https://github.com/tone-3000/a2-mushra-data" target="_blank" rel="noreferrer">
+-        https://github.com/tone-3000/a2-mushra-data
+-    </a>
+-    . License: CC BY 4.0. <a href="#fnref1" aria-label="Back to figure note reference">↩</a>
+-</p>
+-
+-
+-
+-
+- 
++## Credits
+ 
++Based on PiPedal by Robin E. Davies.
+ 
++Ochin NAM hardware and software integration by ochin-space.
+diff --git a/hardware/ochin-nam/device-tree/ochin-codecs-overlay.dts b/hardware/ochin-nam/device-tree/ochin-codecs-overlay.dts
+new file mode 100644
+index 0000000..02be61d
+--- /dev/null
++++ b/hardware/ochin-nam/device-tree/ochin-codecs-overlay.dts
+@@ -0,0 +1,113 @@
++/dts-v1/;
++/plugin/;
++
++/ {
++    compatible = "brcm,bcm2711";
++
++    /* Fixed 3.3 V rail: always present, not controlled by Linux. */
++    fragment@0 {
++        target-path = "/";
++        __overlay__ {
++            ochin_3v3: regulator-ochin-3v3 {
++                compatible = "regulator-fixed";
++                regulator-name = "ochin-3v3-always-on";
++                regulator-min-microvolt = <3300000>;
++                regulator-max-microvolt = <3300000>;
++                regulator-always-on;
++                regulator-boot-on;
++            };
++        };
++    };
++
++    /* Raspberry Pi I2C1: SDA GPIO2, SCL GPIO3 (/dev/i2c-1). */
++    fragment@1 {
++        target = <&i2c1>;
++        __overlay__ {
++            #address-cells = <1>;
++            #size-cells = <0>;
++            status = "okay";
++
++            pcm1864: audio-codec@4a {
++                compatible = "ti,pcm1864";
++                reg = <0x4a>;
++                #sound-dai-cells = <0>;
++
++                avdd-supply = <&ochin_3v3>;
++                dvdd-supply = <&ochin_3v3>;
++                iovdd-supply = <&ochin_3v3>;
++            };
++
++            pcm5242: audio-codec@4d {
++                compatible = "ti,pcm5242";
++                reg = <0x4d>;
++                #sound-dai-cells = <0>;
++
++                /* These names are intentionally uppercase per TI binding. */
++                AVDD-supply = <&ochin_3v3>;
++                DVDD-supply = <&ochin_3v3>;
++                CPVDD-supply = <&ochin_3v3>;
++            };
++        };
++    };
++
++    fragment@2 {
++        target = <&i2s>;
++
++        __overlay__ {
++            status = "okay";
++        };
++    };
++
++    /* One ALSA card: PCM5242 playback + PCM1864 capture. */
++    fragment@3 {
++        target-path = "/";
++
++        __overlay__ {
++            sound {
++                compatible = "simple-audio-card";
++                simple-audio-card,name = "Ochin NAM";
++
++                #address-cells = <1>;
++                #size-cells = <0>;
++
++                /* Playback: Raspberry Pi -> PCM5242 */
++                simple-audio-card,dai-link@0 {
++                    reg = <0>;
++                    format = "i2s";
++
++                    bitclock-master = <&cpu_playback>;
++                    frame-master = <&cpu_playback>;
++
++                    playback-only;
++
++                    cpu_playback: cpu {
++                        sound-dai = <&i2s>;
++                    };
++
++                    codec {
++                        sound-dai = <&pcm5242>;
++                    };
++                };
++
++                /* Capture: PCM1864 -> Raspberry Pi */
++                simple-audio-card,dai-link@1 {
++                    reg = <1>;
++                    format = "i2s";
++
++                    bitclock-master = <&cpu_capture>;
++                    frame-master = <&cpu_capture>;
++
++                    capture-only;
++
++                    cpu_capture: cpu {
++                        sound-dai = <&i2s>;
++                    };
++
++                    codec {
++                        sound-dai = <&pcm1864>;
++                    };
++                };
++            };
++        };
++    };
++};
+diff --git a/src/AlsaDriver.cpp b/src/AlsaDriver.cpp
+index a610c19..4bb3dd7 100644
+--- a/src/AlsaDriver.cpp
++++ b/src/AlsaDriver.cpp
+@@ -2380,7 +2380,8 @@ namespace pipedal
+                 }
+             }};
+ 
+-        std::string alsaDeviceName = jackServerSettings.GetAlsaInputDevice();
++        std::string inputDeviceName = jackServerSettings.GetAlsaInputDevice();
++        std::string outputDeviceName = jackServerSettings.GetAlsaOutputDevice();
+         bool result = false;
+ 
+         try
+@@ -2388,7 +2389,7 @@ namespace pipedal
+             int err;
+             for (int retry = 0; retry < 4; ++retry)
+             {
+-                err = snd_pcm_open(&playbackHandle, alsaDeviceName.c_str(), SND_PCM_STREAM_PLAYBACK, SND_PCM_NONBLOCK);
++                err = snd_pcm_open(&playbackHandle, outputDeviceName.c_str(), SND_PCM_STREAM_PLAYBACK, SND_PCM_NONBLOCK);
+                 if (err < 0) // field report of a device that is present, but won't immediately open.
+                 {
+                     sleep(1);
+@@ -2398,13 +2399,13 @@ namespace pipedal
+             }
+             if (err < 0)
+             {
+-                throw PiPedalStateException(SS(alsaDeviceName << " playback device not found. "
++                throw PiPedalStateException(SS(outputDeviceName << " playback device not found. "
+                                                               << "(" << snd_strerror(err) << ")"));
+             }
+ 
+             for (int retry = 0; retry < 15; ++retry)
+             {
+-                err = snd_pcm_open(&captureHandle, alsaDeviceName.c_str(), SND_PCM_STREAM_CAPTURE, SND_PCM_NONBLOCK);
++                err = snd_pcm_open(&captureHandle, inputDeviceName.c_str(), SND_PCM_STREAM_CAPTURE, SND_PCM_NONBLOCK);
+                 if (err == -EBUSY)
+                 {
+                     sleep(1);
+@@ -2413,7 +2414,7 @@ namespace pipedal
+                 break;
+             }
+             if (err < 0)
+-                throw PiPedalStateException(SS(alsaDeviceName << " capture device not found."));
++                throw PiPedalStateException(SS(inputDeviceName << " capture device not found."));
+ 
+             if (snd_pcm_hw_params_malloc(&playbackHwParams) < 0)
+             {
+@@ -2427,8 +2428,8 @@ namespace pipedal
+             snd_pcm_hw_params_any(playbackHandle, playbackHwParams);
+             snd_pcm_hw_params_any(captureHandle, captureHwParams);
+ 
+-            SetPreferredAlsaFormat(alsaDeviceName, "capture", captureHandle, captureHwParams);
+-            SetPreferredAlsaFormat(alsaDeviceName, "output", playbackHandle, playbackHwParams);
++            SetPreferredAlsaFormat(inputDeviceName, "capture", captureHandle, captureHwParams);
++            SetPreferredAlsaFormat(outputDeviceName, "output", playbackHandle, playbackHwParams);
+ 
+             unsigned int sampleRate = jackServerSettings.GetSampleRate();
+             err = snd_pcm_hw_params_set_rate_near(playbackHandle, playbackHwParams, &sampleRate, 0);
+diff --git a/src/PiPedalAlsa.cpp b/src/PiPedalAlsa.cpp
+index a82e207..080d703 100644
+--- a/src/PiPedalAlsa.cpp
++++ b/src/PiPedalAlsa.cpp
+@@ -177,6 +177,7 @@ std::vector<AlsaDeviceInfo> PiPedalAlsaDevices::GetAlsaDevices()
+         ss << "hw:" << procAlsaDevice.cardId;
+ 
+         std::string cardId = ss.str();
++        std::string pcmDevice = cardId + "," + std::to_string(procAlsaDevice.subdeviceId);
+ 
+         snd_ctl_t *hDevice = nullptr;
+ 
+@@ -205,6 +206,8 @@ std::vector<AlsaDeviceInfo> PiPedalAlsaDevices::GetAlsaDevices()
+             AlsaDeviceInfo info;
+             info.cardId_ = procAlsaDevice.cardId;
+             info.id_ = std::string("hw:") + snd_ctl_card_info_get_id(alsaInfo);
++            if (procAlsaDevice.subdeviceId > 0)
++                info.id_ += "," + std::to_string(procAlsaDevice.subdeviceId);
+             const char *driver = snd_ctl_card_info_get_driver(alsaInfo);
+             (void)driver;
+ 
+@@ -273,14 +276,14 @@ std::vector<AlsaDeviceInfo> PiPedalAlsaDevices::GetAlsaDevices()
+ 
+             snd_pcm_t *captureDevice = nullptr;
+             snd_pcm_t *playbackDevice = nullptr;
+-            auto rc = snd_pcm_open(&captureDevice, cardId.c_str(), SND_PCM_STREAM_CAPTURE, SND_PCM_NONBLOCK);
++            auto rc = snd_pcm_open(&captureDevice, pcmDevice.c_str(), SND_PCM_STREAM_CAPTURE, SND_PCM_NONBLOCK);
+             bool captureOk =  rc == 0;
+ 
+             Finally ffCaptureDevice{
+                 [captureDevice]
+                 { if (captureDevice) snd_pcm_close(captureDevice); }};
+ 
+-            rc  = snd_pcm_open(&playbackDevice, cardId.c_str(), SND_PCM_STREAM_PLAYBACK, SND_PCM_NONBLOCK);
++            rc  = snd_pcm_open(&playbackDevice, pcmDevice.c_str(), SND_PCM_STREAM_PLAYBACK, SND_PCM_NONBLOCK);
+             bool playbackOk = rc == 0;
+ 
+             Finally ffPlaybackDevice{
+diff --git a/vite/src/pipedal/AudioDeviceDialog.tsx b/vite/src/pipedal/AudioDeviceDialog.tsx
+index d96151b..2b70af0 100644
+--- a/vite/src/pipedal/AudioDeviceDialog.tsx
++++ b/vite/src/pipedal/AudioDeviceDialog.tsx
+@@ -51,7 +51,6 @@ function filterDevices(devices: AlsaDeviceInfo[]): AlsaDeviceInfo[] {
+     return devices.filter(d => {
+         const name = (d.name + ' ' + d.longName).toLowerCase();
+         return !(name.includes('hdmi') 
+-            || name.includes('bcm2835') // Pi 4 headphones out.
+             );
+     });
+ }
+-- 
+2.47.3
+
