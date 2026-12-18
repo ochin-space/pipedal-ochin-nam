@@ -1,12 +1,12 @@
 # Ochin NAM – procedura rapida di installazione
 
-Questa guida riassume la replica dell'interfaccia audio Ochin NAM su Raspberry Pi Compute Module 4 con Raspberry Pi OS e PiPedal 2.0.111.
+Questa guida riassume la replica dell'interfaccia audio Ochin NAM su Raspberry Pi Compute Module 4 con Raspberry Pi OS e PiPedal 2.1.113.
 
 ## 1. Prerequisiti
 
 - Raspberry Pi Compute Module 4 e carrier Ochin NAM.
 - Raspberry Pi OS a 64 bit, con kernel che includa il supporto ASoC per `ti,pcm1864`, `ti,pcm5242`, `simple-audio-card` e I²S BCM2711.
-- Sorgenti PiPedal 2.0.111.
+- Sorgenti PiPedal 2.1.113.
 - Toolchain di compilazione PiPedal e Device Tree Compiler (`dtc`).
 - Interfaccia I²C abilitata.
 
@@ -109,18 +109,18 @@ I due endpoint rappresentano i link PCM separati definiti nell'overlay: playback
 
 ## 4. Compilare e installare PiPedal modificato
 
-Applicare la patch del progetto alla versione PiPedal compatibile (vedere `docs/patches/README.md`), quindi compilare secondo le istruzioni upstream di PiPedal.
+Nel ramo `ochin/v2.1.113` le modifiche Ochin sono già integrate. Compilare secondo le istruzioni upstream di PiPedal senza applicare la patch storica.
 
 Nel progetto verificato è stato prodotto:
 
 ```text
-pipedal_2.0.111_arm64.deb
+pipedal_2.1.113_arm64.deb
 ```
 
 Installare il pacchetto creato, ad esempio:
 
 ```bash
-sudo apt install ./build/pipedal_2.0.111_arm64.deb
+sudo apt install ./build/pipedal_2.1.113_arm64.deb
 ```
 
 Adeguare il percorso al punto in cui è stato generato il pacchetto.

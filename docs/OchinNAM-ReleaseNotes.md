@@ -1,6 +1,6 @@
 # Ochin NAM Release Notes
 
-## Next release — based on PiPedal 2.0.111
+## Next release — based on PiPedal 2.1.113
 
 ### Added
 

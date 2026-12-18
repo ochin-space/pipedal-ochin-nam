@@ -2,7 +2,7 @@
 
 ## 1. Versione di riferimento e repository
 
-- Base software: PiPedal `2.0.111`.
+- Base software: PiPedal `2.1.113`.
 - Commit delle modifiche Ochin NAM: `4a0da725b18b8d6499f78c1c0d2dba7d34008f61`.
 - Messaggio: `Add Ochin NAM audio interface support`.
 - Repository del progetto: <https://github.com/ochin-space/pipedal-ochin-nam>.
@@ -117,10 +117,10 @@ Metadati verificati:
 Installazione del pacchetto costruito:
 
 ```bash
-sudo apt install ./build/pipedal_2.0.111_arm64.deb
+sudo apt install ./build/pipedal_2.1.113_arm64.deb
 ```
 
-La procedura completa di compilazione dipende dalle dipendenze e dalle istruzioni della release PiPedal 2.0.111; fare riferimento alle istruzioni upstream per predisporre l'ambiente.
+La procedura completa di compilazione dipende dalle dipendenze e dalle istruzioni della release PiPedal 2.1.113; fare riferimento alle istruzioni upstream per predisporre l'ambiente.
 
 ## 6. Verifiche funzionali eseguite
 

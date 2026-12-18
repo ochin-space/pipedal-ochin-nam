@@ -18,12 +18,13 @@ The project extends PiPedal to support separate ALSA capture and playback PCM de
 
 ## Software modifications
 
-Based on PiPedal 2.0.111.
+Based on [PiPedal v2.1.113](https://github.com/rerdavies/pipedal/releases/tag/v2.1.113).
 
 - Separate ALSA input and output devices.
 - Individual ALSA PCM device enumeration.
 - Support for the custom I2S audio interface in the device selector.
-- Relative MIDI CC encoder support for Dial bindings.
+- Relative MIDI CC encoder support for Dial bindings. CC values 63 and 65 increase and decrease the parameter by 0.1% of its normalized range. See the [encoder guide](docs/development/relative-midi-encoders.md).
+- Automatic upstream updates are disabled to preserve the Ochin modifications.
 
 ## ALSA configuration
 
@@ -32,18 +33,18 @@ Based on PiPedal 2.0.111.
 | Input / ADC | `hw:NAM` |
 | Output / DAC | `hw:NAM,1` |
 
-Full-duplex input and output operation has been tested.
+Full-duplex operation was verified on PiPedal 2.0.111. Hardware validation on 2.1.113 is pending.
 
-## Development roadmap
+## Getting started
 
-- [x] PCM1864 and PCM5242 integration
-- [x] Full-duplex audio operation
-- [x] Separate ALSA input/output device support
-- [x] ALSA PCM enumeration
-- [ ] Device Tree overlay documentation
-- [x] Relative MIDI encoder support
-- [ ] Hardware controls integration
-- [ ] Installation guide
+```bash
+git clone --branch ochin/v2.1.113 --recurse-submodules https://github.com/ochin-space/pipedal-ochin-nam.git
+cd pipedal-ochin-nam
+```
+
+Follow the [installation guide](docs/INSTALLATION-QUICK.md) for the audio overlay and PiPedal setup. The Ochin changes are already included in this branch. Skip the historical patch for 2.0.111.
+
+See the [hardware notes](docs/hardware/ochin-nam-audio-interface.md) and [release notes](docs/OchinNAM-ReleaseNotes.md) for details.
 
 ## Credits
 
